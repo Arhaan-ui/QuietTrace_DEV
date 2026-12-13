@@ -1,0 +1,49 @@
+QUIET TRACE — MOUNTAIN REPAIR / FINAL 26.3 STATIC QA
+Pack format: [121, 0] to [121, 0]
+User latest.log: 114 Failed-to-load entries across 57 unique functions; unknown block types: 8; parser errors: 228
+Representative log failure: quiet_trace:story/visit/surveyor_infirmary — Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 5: Incorrect argument for command at position 48: ...matches 1 <--[HERE]
+Function files: 891; missing internal function refs: 0; remaining missing-run patterns: 0
+JSON errors: 0; malformed fill coordinates: 0; fill commands: 45071; >32768 fills: 0; largest fill volume: 32193
+Known invalid block placements remaining: 0
+Progressive builder map entries: 28; marker mismatches: 0
+Install steps present: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]; stage-28 surface handoff: ['execute if score #build_step qt matches 28 as @e[type=minecraft:marker,tag=qt_surface_return,limit=1] at @s run function quiet_trace:install/site/28']; place-27 builds surface return platform: True; retry-28 uses surface marker: True
+Concrete route links referenced: 281; links without height-adaptive ramp dispatch: 0
+Underground place calls at -40: 303; surface foundation place stages: 4
+Cave screening (stage, count-increment commands, threshold): [(14, 75, '14..'), (15, 75, '14..'), (16, 75, '14..'), (17, 75, '14..'), (18, 75, '14..'), (19, 75, '14..'), (20, 75, '14..'), (21, 75, '14..'), (22, 75, '14..'), (23, 255, '36..'), (24, 255, '36..'), (25, 255, '36..'), (26, 255, '36..'), (27, 255, '36..')]
+Structure build functions: 30
+Block-by-block structure map/support pass: No concise structure-support summary found; inspect the attached transcript.
+Crossroads warning present: True; left/forward interaction script present: True; scanner references Crossroads: True
+Audio selectors (random roll, sound lock, exists): {'events/field/choose.mcfunction': (True, True, True), 'events/site_choose.mcfunction': (True, True, True), 'events/watcher/choose.mcfunction': (True, True, True)}
+Watcher finale helper: True; finale tick calls helper: True; cleanup tags: True
+
+FUNCTION MARKER MAP:
+  4 cabin -> builder tag qt_cabin / place check None
+  5 cairn -> builder tag qt_cairn / place check None
+  6 station -> builder tag qt_station / place check None
+  7 tower -> builder tag qt_tower / place check None
+  8 quarry -> builder tag qt_quarry / place check None
+  9 pump -> builder tag qt_pump / place check None
+  10 settlement -> builder tag qt_settlement / place check None
+  11 camp -> builder tag qt_camp / place check None
+  12 archive -> builder tag qt_archive / place check None
+  13 listening -> builder tag qt_listening / place check None
+  14 crossroads -> builder tag qt_crossroads / place check qt_crossroads
+  15 dormitory -> builder tag qt_dormitory / place check qt_dormitory
+  16 relay_exchange -> builder tag qt_relay_exchange / place check qt_relay_exchange
+  17 pressure_works -> builder tag qt_pressure_works / place check qt_pressure_works
+  18 copy_vault -> builder tag qt_copy_vault / place check qt_copy_vault
+  19 switchyard -> builder tag qt_switchyard / place check qt_switchyard
+  20 carriage_hall -> builder tag qt_carriage_hall / place check qt_carriage_hall
+  21 freight_lift -> builder tag qt_freight_lift / place check qt_freight_lift
+  22 signal_lab -> builder tag qt_signal_lab / place check qt_signal_lab
+  23 surveyor_infirmary -> builder tag qt_surveyor_infirmary / place check qt_surveyor_infirmary
+  24 false_platform -> builder tag qt_false_platform / place check qt_false_platform
+  25 flood_gauge_hall -> builder tag qt_flood_gauge_hall / place check qt_flood_gauge_hall
+  26 fifth_ledger -> builder tag qt_fifth_ledger / place check qt_fifth_ledger
+  27 last_underground_terminus -> builder tag qt_last_underground_terminus / place check qt_last_underground_terminus
+  28 return_beacon -> builder tag qt_return_beacon / place check qt_return_beacon
+  29 relay_hamlet -> builder tag qt_relay_hamlet / place check qt_relay_hamlet
+  30 mirror_observatory -> builder tag qt_mirror_observatory / place check qt_mirror_observatory
+  31 last_survey_gate -> builder tag qt_last_survey_gate / place check qt_last_survey_gate
+
+LIMITATIONS: Static analysis cannot prove in-game appearance, terrain-specific placement, sound playback, or multiplayer behavior. A backed-up live 26.3 test is required before publication.

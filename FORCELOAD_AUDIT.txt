@@ -1,0 +1,9 @@
+FORCELOAD COMMAND AUDIT — MINECRAFT JAVA 26.3
+
+Minecraft Java /forceload uses 2D X/Z column coordinates. The previous candidate contained 1,560 six-coordinate X/Y/Z/X/Y/Z commands; these were converted to X/Z/X/Z.
+
+Final counts: {('add', 2): 191, ('add', 4): 1061, ('remove', 4): 1070, ('remove', 2): 21}
+Invalid argument counts: 0
+Unmatched rectangular add/remove pairs: 0
+Largest conservative single rectangle: 218 chunks (below the 256-chunk command limit).
+Maximum command: ('rail/link/underground_false_platform_1824.mcfunction', 1, 'forceload add ~-1776 ~-4 ~-49 ~4')

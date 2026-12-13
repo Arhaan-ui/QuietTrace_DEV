@@ -1,0 +1,19 @@
+# underground up 2-block transition; solid deepslate embankment, powered rail and framed clearance.
+fill ~0 ~-3 ~-3 ~0 ~-1 ~3 minecraft:deepslate_bricks
+fill ~0 ~-2 ~-3 ~0 ~-2 ~3 minecraft:polished_deepslate
+setblock ~0 ~-2 ~0 minecraft:redstone_block
+setblock ~0 ~1 ~0 minecraft:air
+fill ~0 ~0 ~-2 ~0 ~4 ~2 minecraft:air
+fill ~0 ~-1 ~-3 ~0 ~3 ~-3 minecraft:deepslate_bricks
+fill ~0 ~-1 ~3 ~0 ~3 ~3 minecraft:deepslate_bricks
+fill ~0 ~4 ~-3 ~0 ~4 ~3 minecraft:deepslate_tiles
+setblock ~0 ~-1 ~0 minecraft:powered_rail[shape=ascending_east,powered=true]
+fill ~1 ~-2 ~-3 ~1 ~-1 ~3 minecraft:deepslate_bricks
+fill ~1 ~-1 ~-3 ~1 ~-1 ~3 minecraft:polished_deepslate
+setblock ~1 ~-1 ~0 minecraft:redstone_block
+setblock ~1 ~1 ~0 minecraft:air
+fill ~1 ~1 ~-2 ~1 ~4 ~2 minecraft:air
+fill ~1 ~0 ~-3 ~1 ~3 ~-3 minecraft:deepslate_bricks
+fill ~1 ~0 ~3 ~1 ~3 ~3 minecraft:deepslate_bricks
+fill ~1 ~4 ~-3 ~1 ~4 ~3 minecraft:deepslate_tiles
+setblock ~1 ~0 ~0 minecraft:powered_rail[shape=ascending_east,powered=true]

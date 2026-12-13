@@ -1,0 +1,11 @@
+AUDIO / WATCHER AUDIT — MINECRAFT JAVA 26.3
+
+- 34 distinct vanilla sound events are referenced by the campaign.
+- Field and site events use random selection rather than running every sound in sequence.
+- Shared sound locks and group-shared timers prevent nearby players from triggering overlapping cue chains.
+- Guidance intervals shorten as players approach the opening camp; site ambience evolves with discovered records.
+- The ambient test function plays exactly one randomly selected sample per invocation.
+- Six opening breadcrumb placements replace the dry top surface block below the heightmap position; no breadcrumb is placed in the air above the ground.
+- The Watcher is harmless and stationary. Its black silhouette uses a separate black head display and two white eye displays; the reveal is story-gated and its cooldown increases in frequency as the campaign advances.
+
+Sound attenuation, actual audibility on the server's sound settings, and the rendered Watcher appearance still require live play-testing on a 26.3 client/server.

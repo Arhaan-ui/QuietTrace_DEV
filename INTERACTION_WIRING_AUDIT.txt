@@ -1,0 +1,7 @@
+PUZZLE / INTERACTION WIRING AUDIT — MINECRAFT JAVA 26.3
+
+102 interaction block predicates were compared against the generated structure maps. 99 static coordinates match their expected blocks. The remaining 3 are intentional freight-lift states created dynamically: two platform buttons move with the cloned lift car, and the upper return lever is created by the arrival function. Their positions are confirmed in the clone/arrival/return functions.
+
+28 visit-ledger functions are present; every one sets its unique visit flag and increments the shared discovery counter. 33 interaction functions and 46 mechanism functions are present. All function references resolve.
+
+Crossroads progression remains intentional: the right branch returns to the junction; only the left branch advances the campaign.

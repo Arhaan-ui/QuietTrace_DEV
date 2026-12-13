@@ -1,0 +1,11 @@
+STRUCTURE BLOCK-BY-BLOCK AUDIT — MINECRAFT JAVA 26.3
+
+30 build functions were simulated, including nested detail functions. The opening complex consists of the field camp and origin case; the remaining 28 builders map one-to-one to the 28 progressive sites.
+
+Literal block placements simulated: 367,340.
+Critical support checks: 0 flags. Checks cover rail families, lanterns, floor controls, doors, beds, barrels and other fixtures, ladders, fences, walls, panes, trapdoors, chains, slabs and stairs.
+Command parse issues in structure block maps: 0.
+
+Roof/shell review: 51 hollow-shell build volumes were inspected. The only top-shell openings are deliberate design features: the open-cut quarry pit, the cairn's doorway, and the Last Underground Terminus return shaft. No unintended roof gaps were found in the other closed shells. The return shaft now has a matching surface tree-clear envelope, an unobstructed iron hatch, and a tall supported return mast.
+
+This is source-level block simulation, not a live rendered-world inspection.

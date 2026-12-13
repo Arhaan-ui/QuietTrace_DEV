@@ -1,0 +1,29 @@
+QUIET TRACE — MOUNTAIN / MINECRAFT JAVA 26.3 REPAIR NOTES
+
+ROOT CAUSES FOUND IN THE USER'S UPLOADED IMAGE AND LATEST.LOG
+- The screenshot shows the opening camp in snow-covered mountainous terrain. The distant cairns are not in that aerial frame; their planned line is east-southeast, not due east.
+- The visible log identifies a 26.3 Minecraft process and reports failed Quiet Trace function loads. A representative parser error is an execute score condition missing `run` before its following command.
+- Invalid block placements used minecraft:clock (an item, not a block) and minecraft:oak_bed (not a valid bed block).
+- The status screen reports stages 14–31 missing. The first underground stage was screened at a shallow -30 datum and rejected candidates for isolated air/cave samples; downstream rail sites also expected exact Y equality, so mountain elevation changes caused a cascade.
+- Stage 23, 25 and 27 placement marker checks did not match their builder tags. Stage 28 was also starting from the underground terminus marker instead of a surface-height handoff marker.
+
+REPAIRS APPLIED
+- Fixed execute/run syntax in all affected functions and corrected the two invalid block identifiers.
+- Moved new underground site placement to 40 blocks below surface and extended the entry staircase by ten supported steps.
+- Cave screening now samples the actual build datum; stages 23–27 also sample upper and lower bands. It rejects broad cavities, not one isolated air cell.
+- Underground and surface route connectors accept up to eight blocks of Y drift and dispatch to powered rail ramps with full deepslate embankments, sidewalls and roof framing.
+- Surface finale structures receive a 57x57, 18-block-deep foundation plinth. Local slope screening allows small rises and fills lower-side gaps within the footing depth; water and lava checks remain.
+- The three trail cairns are taller copper-banded stone pylons. The first cabin is underground and gains a tall visible surface beacon. Field notes now say east-southeast.
+- Corrected three builder/placement marker mismatches and created a surface-return marker/platform before stage 28.
+- Corrected False Platform's missing ticket control, the Freight Lift's stale scanner check, the terminus hatch interaction coordinate, and the North Cut bell's bracket. The Crossroads through-rail is restored and the Watcher finale uses a full-size black silhouette with white eyes and explicit display cleanup.
+
+EXISTING-WORLD REPAIR COMMANDS (RUN NEAR THE OPENING CAMP AS OP)
+/function quiet_trace:admin/repair_field_markers
+/function quiet_trace:admin/repair_entry_beacon
+/function quiet_trace:admin/retry_missing
+/function quiet_trace:status
+
+`retry_missing` retries one earliest missing site per invocation. Run again after each attempt completes; stop if the same stage remains missing. Do not use `/function quiet_trace:install` on an existing world.
+
+LIVE TEST LIMIT
+This candidate has static source audits only. It has not been executed in a live Minecraft Java 26.3 server here. Terrain rendering, actual command behavior, minecart navigation, sound audibility and multiplayer timing still need a backed-up in-game test.

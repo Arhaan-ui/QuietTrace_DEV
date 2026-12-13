@@ -1,0 +1,9 @@
+ROOF / SHELL OPENING AUDIT — MINECRAFT JAVA 26.3
+
+51 hollow-shell volumes were traversed through their build functions and nested detail calls. The top-boundary scan found openings in only three designed structures:
+
+1. Morrow Cut Quarry — the 23x23 opening at the top is the intended open-cut quarry pit, not a roofed room with missing blocks. Its stone floor, walls and access stair remain built below the rim.
+2. Four Marks Ring / cairn shelter detail — the single opening is the shelter's doorway clearance, not a roof gap.
+3. Last Underground Terminus — the opening in the hall roof is the intentional vertical return shaft. Its shaft walls, ladder, surface hatch and new supported return mast are continuous and aligned.
+
+The other 48 hollow-shell volumes have continuous top boundaries in the final block map. This check is a source-level shell-boundary audit; it does not replace visual inspection in a live Minecraft world.

@@ -1,0 +1,38 @@
+QUIET TRACE — ADMIN INTERACTION REFERENCE | Minecraft Java 26.3 / Data Pack 121.0
+
+This is a fresh-install pack for Minecraft Java 26.3 (data pack format 121.0). Back up the world, choose a large empty Overworld footprint, run /function quiet_trace:install once in-game as an OP, and never run it over an existing Quiet Trace build. On Paper use /minecraft:reload. Do not install over the previous version's structures.
+
+OPENING
+The origin case and opening field camp are built immediately when installation begins. The group can return to its meeting point and run /function quiet_trace:story/arm_start. Players in Survival within 32 blocks are enrolled together. After a shared randomized delay, one sound is played from a point along the actual bearing toward the installed camp; nearby players hear the same sound. Mossy-stone breadcrumbs replace the dry top surface block at irregular intervals; they are not placed in the air above the ground. One shared timer schedules the next cue, so five nearby players do not each emit their own overlapping sequence.
+
+The independent opening clue begins when a Survival player comes within 48 blocks of the origin case; it emits one localized gravel-step sound beyond the case toward the first trail marker. Step on the oak plate beside the case to release the origin marker. The three route stones after the case are pressure plates; activate them in order. The cabin recorder is then available.
+
+MAIN SITES (each awards exactly one discovery only after its mechanism is used)
+1. Field Cabin — press the raised stone key on the central note-block plinth after the three route stones have answered.
+2. Four Marks Ring — press each of the four compass-point buttons once. The centre is deliberately not a fifth key.
+3. North Cut Halt — take the minecart from the station ledger barrel, place it on the westmost platform rail, board it, then pull the small release lever beside the track. Ride over the central detector rail. The bell circuit responds to the cart, not the separate relay-hut hand lever.
+4. Signal Tower — press the summit relay key; both indicator lamps answer.
+5. Morrow Cut Quarry / Line Zero — press the small floor key on the hatch rim to open the iron floor hatch, take the cart from the west locker, place it on the westernmost rail and board it. Pull the small lever mounted on the west end-stop to release the cart, then ride east over the four detector rails. The gap after the fourth plate has no fifth detector.
+6. Low Water Station — switch on both sluice handles together.
+7. Larkfield Settlement — press the low key in front of the dark window to reveal the furnished duplicate room.
+8. Upper Survey Camp — raise both controls beside the upper cartography deck; the paired shutters lift.
+9. Records House — step on the outside entry plate to release the main iron door, descend the ladder inside, then press the black floor key in the lower archive corridor to open the added Copy Bay.
+10. Listening Place — step on the outside entry plate, then press each of the four recording keys in the side alcoves. The central receiver is separate and remains inactive until all ten discoveries are recorded.
+
+AMBIENT INTERACTIONS
+- Routine field ambience uses a group-shared random timer and one sound event at a time. A cue can leave a temporary invisible investigation point; approach it within five blocks for its response. These markers expire after 90 active seconds.
+- Door events open an existing wooden site door; close it to receive the return response. Archive and Listening use iron entrance doors that cannot be closed by hand, so their equivalent event is a localized latch sound with a temporary source to investigate. At the camp, the corresponding roll is an investigable echo because that build has no suitable hinged door at the event point.
+- Candle events extinguish a site candle; relight it for the response. If a chosen site has no target candle, the event falls back to investigable footsteps.
+- The watcher is harmless and stationary. Approaching within eight blocks causes it to vanish and produces a short response.
+
+RAILWAY NOTES
+North Cut Halt's detector/bell, rider-operated west release lever and separate manual relay test remain distinct. Line Zero retains its 41-block continuous track, rider-operated west-end release lever, four paired acceleration zones (eleven powered rails total including the launch section), four detector/note/lamp circuits, and intentionally empty fifth interval. The interaction scanner samples detector-rail powered state every game tick while players are near the quarry marker.
+
+ADMIN CHECKS
+/function quiet_trace:status shows current progress.
+/function quiet_trace:admin/test_finale checks progress and receiver placement without activating the ending.
+/function quiet_trace:admin/test_watcher places a harmless test watcher ahead if space is clear.
+/function quiet_trace:test_ambience and /function quiet_trace:test_site_roll test the ambience helpers.
+
+TEST LIMITATION
+Static verification can catch missing function references, malformed JSON, uninitialized scoreboards, broken block coordinate references, book container coordinate mistakes, and structural ordering errors. It cannot guarantee live Paper behavior, terrain-dependent build results, the actual ride feel of minecarts, timing under server lag, or every multiplayer interaction. Test a disposable fresh world first; do not treat this as runtime certification.

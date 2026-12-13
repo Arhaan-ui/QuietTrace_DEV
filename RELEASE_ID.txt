@@ -1,0 +1,5 @@
+The Vale Survey: Quiet Trace
+Minecraft Java Edition 26.3
+Data Pack format 121.0
+Final release candidate — static QA completed; live 26.3 play-test still required.
+29 major structures: opening complex + 28 progressive sites.

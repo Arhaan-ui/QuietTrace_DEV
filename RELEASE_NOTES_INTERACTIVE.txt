@@ -1,0 +1,18 @@
+QUIET TRACE — INTERACTIVE REFINEMENT | Minecraft Java 26.3 / Data Pack 121.0
+
+This build preserves the original single-finale narrative, four surveyors, the Hollow, the watcher concept, the ten site layout, the railway and its four-note/fifth-gap motif. It adds an active opening cue, physical progression at every main site, temporary investigation points for sound-only disturbances, answers to the door/candle/watcher events, and an archive Copy Bay that connects the older map evidence to the Listening Place.
+
+The ten site mechanisms are intentionally simple: step on a plate, press a key, switch two handles, compare two controls, or ride a cart over existing detector rails. No parkour, combat, crafting grind, rare-item gate, or external client mod is required.
+
+The original world and baseline archive are left untouched. This is a fresh-install ZIP. Static checks were run; live Minecraft/Paper execution remains unverified.
+
+RAILWAY REFINEMENT
+- North Cut Halt and Line Zero now require the rider to load the cart, board, and operate a clearly documented release handle before the cart moves. This prevents the cart from departing while players are still trying to get seated. The station signal-hut test lever remains a separate diagnostic control, not a train control. Line Zero's four detector notes and empty fifth interval are preserved.
+
+- Added a simple physical latch button beside the Line Zero iron hatch so players can actually open the shaft without commands or an impossible iron-trapdoor interaction. The four-detector railway puzzle remains unchanged.
+- Added an outside pressure-plate entry for the Records House. Its lower Copy Bay latch remains a separate interaction, and the Arrival Book now explains the two-step route into the archive.
+- Adjusted the door disturbance at the Archive and Listening Place: because their iron doors cannot be closed by hand, those rolls now create an investigable latch echo instead of asking players to perform an impossible interaction.
+
+
+CURRENT RELEASE NOTE — 13 DECEMBER 2026
+The 26.3 final candidate supersedes earlier 26.3 archives. See START_HERE.txt and FINAL_26_4_QA_REPORT.txt for current scope and verification limits. Static validation is extensive; live Minecraft 26.3 runtime testing is still required before publication.

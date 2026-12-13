@@ -1,0 +1,69 @@
+QUIET TRACE 26.3 — MOUNTAIN REPAIR HANDOFF
+
+BASELINE
+- Source archive: Quiet_Trace_26_3_MOUNTAIN_REPAIR_CANDIDATE.zip (user-designated baseline).
+- Namespace: quiet_trace.
+- Data-pack function paths: data/quiet_trace/function/...
+- Intended environment shown by log: Minecraft 26.3, Fabric, Java 25; user has Sodium/Iris shaders and other client mods.
+- Do not treat client rendering warnings as datapack placement failures.
+
+PROJECT PREMISE / STORY
+- Working title: The Vale Survey / Quiet Trace.
+- Four surveyors investigate an abandoned railway and a sequence of anomalous sites.
+- A fifth presence is repeatedly implied despite the four-person survey team.
+- Maps and records appear to predate the events/people they document.
+- The Hollow is a duplicate or parallel version of the surveyed world; the mystery asks whether the copy is the world, the people, their memories, or their records.
+- The shadow/watcher is tied to the Hollow and the recording/observation motif. Avoid reducing it to a conventional hostile mob.
+- Core themes: existence, identity, memory, unreliable records, duplication, and what makes a person the original.
+
+STRUCTURE PROGRESSION (31 stages as named in installer status)
+1–3: opening/trail progression and origin guidance (trail cairns and opening camp).
+4 Field Cabin; 5 Four Marks Ring; 6 North Cut Halt; 7 Signal Tower — intended surface phase.
+8 Morrow Cut Quarry / Line Zero — transition into underground railway.
+9 Low Water Station; 10 Larkfield Settlement; 11 Upper Survey Camp; 12 Records House; 13 Listening Place; 14 Crossroads Junction; 15 Night Roster Dormitory; 16 Relay Exchange; 17 Pressure Works; 18 Copy Vault; 19 Switchyard; 20 Carriage Hall; 21 Freight Lift; 22 Signal Laboratory; 23 Surveyor's Infirmary; 24 False Platform; 25 Flood Gauge Hall; 26 The Fifth Ledger; 27 Last Underground Terminus; 28 Return Beacon; 29 Relay Hamlet; 30 Mirror Observatory; 31 Last Survey Gate.
+
+IMPORTANT INSTALLER DESIGN
+- Origin marker is the anchor for remote sites. Site files use `execute positioned ~X ~ ~Z` relative to the origin marker/player anchor.
+- Each remote site has a candidate list in install/site/N.mcfunction and terrain checks in install/check_water/N.mcfunction (later stages also use check_surface).
+- The selected candidate is moved to the local surface using `positioned over motion_blocking_no_leaves`; build functions run relative to that surface position.
+- Underground entrance is terrain-relative: sites/underground/entry builds its stair mouth at the surface anchor and the underground cavern/build is invoked at `~ ~-40 ~`. This means the underground level follows local surface height rather than a fixed world Y.
+- The candidate's existing check_water logic rejects water at sampled approach/footprint positions. Candidate fan additions let later candidates be tried after a wet candidate.
+- Stage 8 is the intended surface-to-underground transition. Stages 4–7 were incorrectly invoking the underground entry/cavern and building at -40; patched to build above ground.
+
+REPAIR CHANGES IN THIS ARCHIVE
+1. Stage 4–7 place functions no longer invoke underground/entry or underground/cavern. They build cabin, cairn, station, and tower at the selected surface position.
+2. Stage 8 remains the first underground stage and retains terrain-relative entrance + -40 relative interior.
+3. Trail cairns 1–3 and their upgrade functions now add a real Minecraft beacon block on a 3x3 iron-block base, with a clear vertical beam column.
+4. Added admin/repair_all_markers.mcfunction to upgrade already-existing trail marker entities safely and repeatedly. Run: /function quiet_trace:admin/repair_all_markers
+5. Underground entry now includes a real beacon block beside the stair mouth on a 3x3 iron-block base; it is placed relative to the local surface anchor.
+6. Stages 4–12 have four additional alternating lateral candidate positions, forming a search fan rather than testing only a narrow fixed line. Existing water probes are reused; a wet candidate does not stop later candidates. Stages 13–22 use candidate indices that are coupled to underground rail-link routing, and stages 23–31 preserve rail/surface datum constraints; those later route systems were intentionally not given arbitrary lateral offsets because that could disconnect the railway. They still retain their original multi-candidate search patterns.
+7. Candidate checks and build functions remain in the original namespace; story books, sounds, interactions, rail links, watcher and finale assets are retained.
+
+LOG DIAGNOSIS (latest(1).log)
+- Installer reported 20 placement omissions after recovery. Missing stages listed: 10, 13–31; earlier screenshot also showed missing stages 13–31.
+- /function quiet_trace:status showed records 0/28, final ready 0, placement omissions 20; underground sites Pressure Works, Copy Vault, Switchyard and later batches all 0.
+- The server reported significant tick delays during install (about 3.1 seconds and later about 29.7 seconds behind). This suggests the installer is expensive; do not blindly multiply candidate count further without in-game timing tests.
+- `veinminer is outdated` and minimized-window SurfaceException are client/mod/render warnings, not evidence that the datapack functions themselves failed.
+- The most direct datapack failure shown is terrain candidate exhaustion: “could not find a dry, solid location”. The previous site files tested only five predetermined Z offsets at a single X coordinate.
+
+COMMANDS / DEBUGGING
+- /function quiet_trace:install — fresh installation (destructive to existing placed state; do not rerun casually).
+- /function quiet_trace:status — show progression, record count, omissions, and finale readiness.
+- /function quiet_trace:admin/retry_missing — retry missing sites from origin marker.
+- /function quiet_trace:admin/retry_missing_at_origin — retry missing sites at origin.
+- /function quiet_trace:admin/repair_all_markers — newly added repair for existing trail cairn beacon beams.
+- /function quiet_trace:admin/help — admin command hints.
+
+TEST STATUS / LIMITATIONS
+- Archive-level inspection and static text/structure checks were run here, including checking that stage 4–7 builders execute at the selected surface anchor and that the ZIP remains readable.
+- This patch has NOT been launched inside a live Minecraft 26.3 Fabric world. I cannot honestly claim successful in-game placement, visible beacon beams, or zero omissions without that runtime test.
+- The additional candidate fan increases installer work; test server tick time and `/function quiet_trace:status` after install. If the tick cost is too high, replace the one-shot long installer with staged/tick-delayed candidate attempts rather than removing fallback logic.
+- The relative -40 interior is deliberately terrain-relative, but very low surface elevations can still approach world-height limits; test at lowlands, high mountains, cliffs, coastlines, rivers, lakes, and caves.
+- Large structures may still collide with each other or terrain because current checks are sampled, not full-volume collision scans. A future robust pass should add structure-specific footprint/clearance scoring and route-distance constraints.
+
+INSTALLATION
+- Keep a backup of the world and original datapack.
+- Replace the old datapack with this patched archive's datapack contents, preserving pack.mcmeta and the data folder layout.
+- For an existing world with already placed cairns, run `/reload`, then `/function quiet_trace:admin/repair_all_markers`.
+- Do not rerun the full install in an established world unless intentionally rebuilding.
+- For a fresh test world, run `/function quiet_trace:install`, wait for completion, then `/function quiet_trace:status`. Record the console and status output.

@@ -1,0 +1,15 @@
+QUIET TRACE — MOUNTAIN REPAIR / FINAL 26.3 STATIC QA
+Pack format: [121, 0] to [121, 0]
+User latest.log: 114 Failed-to-load entries across 57 unique functions; unknown block types: 8; parser errors: 228
+Representative log failure: quiet_trace:story/visit/surveyor_infirmary — Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 5: Incorrect argument for command at position 48: ...matches 1 <--[HERE]
+Function files: 891; missing internal function refs: 0; remaining missing-run patterns: 0
+JSON errors: 0; malformed fill coordinates: 0; fill commands: 45071; >32768 fills: 0; largest fill volume: 32193
+Known invalid block placements remaining: 0
+Progressive builder map entries: 28; marker mismatches: 0
+Install steps present: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]; stage-28 surface handoff: ['execute if score #build_step qt matches 28 as @e[type=minecraft:marker,tag=qt_surface_return,limit=1] at @s run function quiet_trace:install/site/28']; place-27 builds surface return platform: True; retry-28 uses surface marker: True
+Concrete route links referenced: 281; links without height-adaptive ramp dispatch: 0
+Underground place calls at -40: 303; surface foundation place stages: 4
+Cave screening (stage, count-increment commands, threshold): [(14, 75, '14..'), (15, 75, '14..'), (16, 75, '14..'), (17, 75, '14..'), (18, 75, '14..'), (19, 75, '14..'), (20, 75, '14..'), (21, 75, '14..'), (22, 75, '14..'), (23, 255, '36..'), (24, 255, '36..'), (25, 255, '36..'), (26, 255, '36..'), (27, 255, '36..')]
+Structure build functions: 30
+Block-by-block structure map/support pass: No concise structure-support summary found; inspect the attached transcript.
+Crossroads warning present: True; left/forward interaction script present: True; scanner references Crossroads: True

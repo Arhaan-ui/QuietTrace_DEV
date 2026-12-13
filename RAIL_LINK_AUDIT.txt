@@ -1,0 +1,9 @@
+RAILWAY BLOCK-BY-BLOCK AUDIT — MINECRAFT JAVA 26.3
+
+381 route geometry functions and 45 explicit compatibility wrappers (426 route/link files total).
+Literal route block placements simulated: 13,056,565.
+Rail support flags: 0. Hanging-lantern support flags: 0. Parse issues: 0.
+
+The long underground route builders use full ballast, supported rail, continuous wall courses and roof courses. Surface causeways are roofed, walled and supported by piers. All route forceload add/remove rectangles use valid 2D X/Z syntax and pair correctly.
+
+This is source-level geometry simulation, not minecart runtime testing.
