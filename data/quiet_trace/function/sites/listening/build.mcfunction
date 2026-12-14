@@ -1,6 +1,5 @@
 # SITE 10 - THE LISTENING PLACE
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_listening"]}
-summon minecraft:marker ~ ~-13 ~ {Tags:["qt_final_room"]}
 fill ~-6 ~-1 ~-6 ~6 ~-1 ~6 minecraft:cobbled_deepslate
 fill ~-5 ~0 ~-5 ~5 ~3 ~5 minecraft:polished_deepslate hollow
 fill ~-6 ~3 ~-6 ~6 ~3 ~6 minecraft:deepslate_brick_slab[type=bottom]

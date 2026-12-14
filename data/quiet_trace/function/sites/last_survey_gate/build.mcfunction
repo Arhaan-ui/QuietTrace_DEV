@@ -1,4 +1,6 @@
 # SURFACE STRUCTURE FOUNDATION — six-block-deep full-block platform fills natural 1–2 block terrain changes without floating sections.
+# Keep one canonical receiver when this builder is retried or invoked again.
+kill @e[type=minecraft:marker,tag=qt_final_receiver]
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_last_survey_gate"]}
 fill ~-36 ~-6 ~-24 ~36 ~-1 ~24 minecraft:cobbled_deepslate
 fill ~-35 ~0 ~-23 ~35 ~0 ~23 minecraft:polished_deepslate
@@ -87,8 +89,8 @@ setblock ~16 ~-2 ~21 minecraft:deepslate_brick_stairs[facing=north,half=bottom,s
 setblock ~16 ~-3 ~20 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 setblock ~16 ~-4 ~19 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 setblock ~16 ~-5 ~18 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-# The finale marker is three blocks below the surface marker so existing finale functions align to this room.
-summon minecraft:marker ~ ~-3 ~ {Tags:["qt_final_room"]}
+# The dedicated finale receiver is three blocks below the surface marker so finale functions align to this room.
+summon minecraft:marker ~ ~-3 ~ {Tags:["qt_final_receiver"]}
 # Receiver button sits on a raised plinth at the exact coordinate used by the existing finale activation function.
 fill ~-2 ~-5 ~1 ~2 ~-5 ~5 minecraft:polished_blackstone_bricks
 # A one-block step makes the raised receiver dais reachable from the chamber floor without jumping.

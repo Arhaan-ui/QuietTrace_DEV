@@ -38,7 +38,7 @@ execute if score #installed qt matches 1 run function quiet_trace:events/trail/s
 execute as @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=1}] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_eye,distance=..3]
 execute as @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=1}] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_head,distance=..3]
 # Advance the one canonical finale once per second.
-execute if score #ending qt matches 1 as @e[type=minecraft:marker,tag=qt_final_room,limit=1] at @s run function quiet_trace:story/finale/tick
+execute if score #ending qt matches 1 as @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] at @s run function quiet_trace:story/finale/tick
 
 # The sound source is discoverable for a short time; approaching it produces one quiet answer.
 execute as @e[type=minecraft:marker,tag=qt_field_source] at @s if entity @a[gamemode=survival,distance=..5] if score #soundlock qt matches 0 run function quiet_trace:events/field/source_found

@@ -52,6 +52,7 @@ kill @e[type=minecraft:marker,tag=qt_field_source]
 # Clean up remnants from an interrupted development install before creating any new route markers.
 kill @e[type=minecraft:marker,tag=qt_site,tag=!qt_field_camp]
 kill @e[type=minecraft:marker,tag=qt_final_room]
+kill @e[type=minecraft:marker,tag=qt_final_receiver]
 kill @e[type=minecraft:marker,tag=qt_surface_return]
 kill @e[type=minecraft:armor_stand,tag=qt_watcher,distance=..64]
 kill @e[type=minecraft:marker,tag=qt_trail]

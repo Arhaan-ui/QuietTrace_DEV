@@ -8,4 +8,4 @@ execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_orig
 execute if score #tick qt matches 20.. run function quiet_trace:clock/second
 
 # The final receiver is a real button. Detect it every game tick so its short powered window cannot be missed.
-execute if score #installed qt matches 1 if score #finalready qt matches 1 if score #ending qt matches 0 as @e[type=minecraft:marker,tag=qt_final_room,limit=1] at @s if block ~ ~-1 ~3 minecraft:stone_button[powered=true] run function quiet_trace:story/finale/activate
+execute if score #installed qt matches 1 if score #finalready qt matches 1 if score #ending qt matches 0 as @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] at @s if block ~ ~-1 ~3 minecraft:stone_button[powered=true] run function quiet_trace:story/finale/activate

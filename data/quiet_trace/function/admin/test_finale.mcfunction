@@ -1,8 +1,8 @@
 # Non-activating diagnostic: reports progress and inspects the finale marker/button without changing story state.
 tellraw @s [{text:"QUIET TRACE — FINALE DIAGNOSTIC | ",color:"dark_gray"},{text:"Sites found: ",color:"gray"},{score:{name:"#visits",objective:"qt"},color:"white"},{text:"/28 | Final ready: ",color:"gray"},{score:{name:"#finalready",objective:"qt"},color:"white"},{text:" | Ending state: ",color:"gray"},{score:{name:"#ending",objective:"qt"},color:"white"}]
-execute if entity @e[type=minecraft:marker,tag=qt_final_room,limit=1] run tellraw @s {text:"Final-room marker: present.",color:"green"}
-execute unless entity @e[type=minecraft:marker,tag=qt_final_room,limit=1] run tellraw @s {text:"Final-room marker: missing. Check that the Listening Place installation phase completed.",color:"red"}
-execute as @e[type=minecraft:marker,tag=qt_final_room,limit=1] at @s if block ~ ~-1 ~3 minecraft:stone_button run tellraw @a[gamemode=survival,distance=..36] {text:"Receiver button: present at the expected position.",color:"green"}
-execute as @e[type=minecraft:marker,tag=qt_final_room,limit=1] at @s unless block ~ ~-1 ~3 minecraft:stone_button run tellraw @a[gamemode=survival,distance=..36] {text:"Receiver button: missing at the expected position.",color:"red"}
+execute if entity @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] run tellraw @s {text:"Canonical Last Survey Gate receiver: present.",color:"green"}
+execute unless entity @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] run tellraw @s {text:"Canonical Last Survey Gate receiver: missing. Check that the Last Survey Gate installation phase completed.",color:"red"}
+execute as @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] at @s if block ~ ~-1 ~3 minecraft:stone_button run tellraw @a[gamemode=survival,distance=..36] {text:"Receiver button: present at the expected position.",color:"green"}
+execute as @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] at @s unless block ~ ~-1 ~3 minecraft:stone_button run tellraw @a[gamemode=survival,distance=..36] {text:"Receiver button: missing at the expected position.",color:"red"}
 execute if score #finalready qt matches 0 run tellraw @s {text:"The receiver is locked until all twenty-eight locations are discovered. This diagnostic does not activate it.",color:"gray"}
 execute if score #finalready qt matches 1 if score #ending qt matches 0 run tellraw @s {text:"All locations are recorded. The single finale is ready; press the physical receiver button in the chamber to begin.",color:"green"}
