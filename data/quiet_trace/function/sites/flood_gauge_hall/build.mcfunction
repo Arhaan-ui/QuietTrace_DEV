@@ -7,6 +7,7 @@ function quiet_trace:sites/flood_gauge_hall/gallery
 function quiet_trace:sites/flood_gauge_hall/descent
 function quiet_trace:sites/flood_gauge_hall/instruments
 function quiet_trace:sites/flood_gauge_hall/office
+function quiet_trace:sites/flood_gauge_hall/sample_room
 
 # Reject a partial build before publishing the marker. The installer owns all chunk tickets.
 execute unless function quiet_trace:encounter/flood/intact run return 0

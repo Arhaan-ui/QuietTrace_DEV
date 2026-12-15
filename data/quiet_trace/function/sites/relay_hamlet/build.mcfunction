@@ -102,9 +102,10 @@ setblock ~-22 ~1 ~4 minecraft:water_cauldron[level=3]
 setblock ~-29 ~1 ~1 minecraft:barrel[facing=up]
 # Community journal: all three houses record the same uncharted signal from a place with no coordinates.
 setblock ~-23 ~1 ~-15 minecraft:barrel[facing=up]
-item replace block ~-23 ~1 ~-15 container.13 with minecraft:written_book[written_book_content={"title":"Relay Hamlet Register","author":"Mara Bell","generation":0,"pages":["Try the key in each of the three houses, then press the bell post in the square.","First house, the knock. Second, the latch. Third, a chair pulled out for me. I stayed outside. I knew which chair."]}] 1
+item replace block ~-23 ~1 ~-15 container.13 with minecraft:written_book[written_book_content={"title":"Relay Hamlet Register","author":"Mara Bell","generation":0,"pages":["Press the key in each house. Then press the key on the bell post in the square.","First house, the knock. Second, the latch. Third, a chair pulled out for me. I stayed outside. I knew which chair."]}] 1
 # A gravel path joins the houses but stays outside the railway corridor.
 fill ~-8 ~0 ~-4 ~8 ~0 ~-4 minecraft:gravel
 fill ~-8 ~0 ~-3 ~8 ~0 ~-3 minecraft:gravel
 
 function quiet_trace:sites/relay_hamlet/approach
+function quiet_trace:sites/relay_hamlet/parcel_shed

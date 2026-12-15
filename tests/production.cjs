@@ -20,6 +20,29 @@ assert.equal(halt.get(12,1,0),'polished_deepslate')
 assert(!read('story/visit/station').includes('audio/request'))
 console.log('Local scanner isolation, sluice indicators, platform clearance and single detector cue passed')
 
+const terminus = model('last_underground_terminus')
+assert.deepEqual(terminus.bounds, [[-58, -3, -23], [58, 42, 22]])
+for (let x = -48; x <= 46; x++) {
+  assert.match(terminus.get(x, 1, 0), x === 18 ? /^iron_bars/ : /^(powered_)?rail\[/, 'Terminus track ' + x)
+  assert.equal(terminus.get(x, 2, 0), x === 18 ? 'iron_bars' : 'air', 'Terminus track headroom ' + x)
+}
+for (let y = 1; y <= 39; y++) {
+  assert.match(terminus.get(11, y, -18), /^ladder\[facing=south\]/, 'Terminus climb ' + y)
+  assert.equal(terminus.get(11, y, -19), 'stone_bricks', 'Terminus ladder backing ' + y)
+}
+assert.match(terminus.get(11, 40, -18), /^iron_trapdoor/)
+const transferPaths = terminus.reachable([12, 40, -18])
+assert(transferPaths.has('48,40,0'), 'Terminus surface transfer to causeway')
+const terminusPaths = terminus.reachable([-46, 1, 0])
+for (const waypoint of ['-55,1,14', '54,1,-12', '-19,7,-12', '10,1,-16', '0,1,12']) {
+  assert(terminusPaths.has(waypoint), 'Terminus circulation to ' + waypoint)
+}
+for (const [x, z] of [[-13, -9], [13, -9], [-13, 9], [13, 9]]) {
+  assert.match(terminus.get(x, 2, z), /^lever\[/, 'Terminus lever ' + [x, z])
+}
+assert.match(terminus.get(0, 2, 14), /^stone_button\[/)
+console.log('Terminus interfaces, shaft support and station circulation passed in the builder replay.')
+
 for (const site of ["return_beacon", "relay_hamlet", "mirror_observatory", "last_survey_gate"]) {
   const build = model(site)
   for (let x=-48;x<=48;x++) {
@@ -61,6 +84,26 @@ for(const entry of list) {
   for(const p of site.books) assert.match(site.get(...p),/barrel|chest|lectern/,entry.name+" book at "+p)
 }
 console.log("Every authored book has a surviving container in the builder replay.")
+
+// Each candidate must ticket every intersecting chunk at every block alignment.
+const terrain = "install/terrain/"
+for (const radius of [16,48,64]) {
+  const rows = fs.readdirSync("data/quiet_trace/function/install/terrain")
+    .filter(n=>new RegExp("^tickets_"+radius+"_row_\\d+\\.mcfunction$").test(n))
+  const points = rows.flatMap(n=>[...read(terrain+n.slice(0,-11)).matchAll(/forceload query ~(-?\d+) ~(-?\d+)/g)].map(([,x,z])=>[+x,+z]))
+  assert(points.length>0)
+  for(let ax=0;ax<16;ax++) for(let az=0;az<16;az++) {
+    const chunks = new Set(points.map(([x,z])=>Math.floor((ax+x)/16)+","+Math.floor((az+z)/16)))
+    for(let x=-radius;x<radius;x++) for(let z=-radius;z<radius;z++)
+      assert(chunks.has(Math.floor((ax+x)/16)+","+Math.floor((az+z)/16)), "Missing terrain ticket")
+  }
+  assert.match(read(terrain+"tickets_"+radius+"_remove"),/matches 1 run forceload remove/)
+}
+for(const id of [10,12,13,14]) {
+  assert.match(read(terrain+"search_"+id),/run return run function/)
+  assert.match(read(terrain+id+"_0"),/unless score #terrain_phase qt matches 2/)
+}
+console.log("Terrain ticket coverage and staged dispatch checks passed.")
 
 const root = "data/quiet_trace/function"
 const functions = fs.readdirSync(root,{recursive:true}).filter(p=>p.endsWith(".mcfunction"))

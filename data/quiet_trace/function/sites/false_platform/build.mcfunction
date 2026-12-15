@@ -83,7 +83,7 @@ setblock ~-3 ~2 ~11 minecraft:lectern[facing=east,has_book=false]
 setblock ~3 ~2 ~11 minecraft:barrel[facing=up]
 setblock ~0 ~2 ~11 minecraft:stone_button[face=floor,facing=north,powered=false]
 item replace block ~3 ~2 ~11 container.12 with minecraft:minecart 1
-item replace block ~3 ~2 ~11 container.13 with minecraft:written_book[written_book_content={"title":"Unlisted Timetable","author":"Ilyan Rook","generation":0,"pages":["Send the cart east from the west end. Check three plates, then use the ticket key. Take the line on to Flood Gauge Hall.","The wet ticket came out dry. I pressed it to my sleeve. Now my sleeve has a dry patch the shape of a hand."]}] 1
+item replace block ~3 ~2 ~11 container.13 with minecraft:written_book[written_book_content={"title":"Unlisted Timetable","author":"Ilyan Rook","generation":0,"pages":["Start the cart at the west end. Send it east. Check the three plates. Then use the ticket key. Take the line on to Flood Gauge Hall.","The wet ticket came out dry. I pressed it to my sleeve. Now a dry hand shape marks my sleeve."]}] 1
 # Old station clocks are fixed to full columns, with a continuous beam above.
 fill ~-22 ~1 ~-17 ~-22 ~8 ~-17 minecraft:dark_oak_log[axis=y]
 fill ~22 ~1 ~-17 ~22 ~8 ~-17 minecraft:dark_oak_log[axis=y]
@@ -92,3 +92,5 @@ setblock ~-22 ~7 ~-17 minecraft:target
 setblock ~22 ~7 ~-17 minecraft:target
 setblock ~-22 ~10 ~-17 minecraft:lantern[hanging=true]
 setblock ~22 ~10 ~-17 minecraft:lantern[hanging=true]
+function quiet_trace:sites/false_platform/waiting_bay
+function quiet_trace:sites/false_platform/ticket_gallery

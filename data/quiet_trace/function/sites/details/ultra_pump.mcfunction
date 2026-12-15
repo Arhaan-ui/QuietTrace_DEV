@@ -7,7 +7,7 @@ fill ~16 ~0 ~-9 ~16 ~3 ~-9 minecraft:mossy_stone_bricks
 fill ~22 ~0 ~-3 ~22 ~3 ~-3 minecraft:cracked_stone_bricks
 fill ~17 ~-1 ~-8 ~21 ~-1 ~-4 minecraft:spruce_planks
 fill ~15 ~4 ~-10 ~23 ~4 ~-2 minecraft:cut_copper
-fill ~17 ~5 ~-8 ~21 ~5 ~-4 minecraft:weathered_cut_copper
+fill ~17 ~5 ~-8 ~21 ~5 ~-4 minecraft:polished_tuff
 fill ~19 ~0 ~-9 ~19 ~2 ~-9 minecraft:air
 setblock ~19 ~0 ~-9 minecraft:oak_door[facing=north,half=lower,hinge=right,open=false,powered=false]
 setblock ~19 ~1 ~-9 minecraft:oak_door[facing=north,half=upper,hinge=right,open=false,powered=false]

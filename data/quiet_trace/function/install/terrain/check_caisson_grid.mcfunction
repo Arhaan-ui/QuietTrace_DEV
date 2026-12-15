@@ -1,0 +1,32 @@
+# Survey each pile independently; caves need not share one bearing horizon.
+scoreboard players set #qt_bearing_bad qt 0
+execute positioned ~-32 ~ ~-32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_0 qt = #qt_pile_depth qt
+execute positioned ~-32 ~ ~0 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_1 qt = #qt_pile_depth qt
+execute positioned ~-32 ~ ~32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_2 qt = #qt_pile_depth qt
+execute positioned ~-16 ~ ~-32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_3 qt = #qt_pile_depth qt
+execute positioned ~-16 ~ ~0 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_4 qt = #qt_pile_depth qt
+execute positioned ~-16 ~ ~32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_5 qt = #qt_pile_depth qt
+execute positioned ~0 ~ ~-32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_6 qt = #qt_pile_depth qt
+execute positioned ~0 ~ ~0 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_7 qt = #qt_pile_depth qt
+execute positioned ~0 ~ ~32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_8 qt = #qt_pile_depth qt
+execute positioned ~16 ~ ~-32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_9 qt = #qt_pile_depth qt
+execute positioned ~16 ~ ~0 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_10 qt = #qt_pile_depth qt
+execute positioned ~16 ~ ~32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_11 qt = #qt_pile_depth qt
+execute positioned ~32 ~ ~-32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_12 qt = #qt_pile_depth qt
+execute positioned ~32 ~ ~0 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_13 qt = #qt_pile_depth qt
+execute positioned ~32 ~ ~32 run function quiet_trace:install/terrain/check_caisson_pile
+scoreboard players operation #qt_pile_14 qt = #qt_pile_depth qt

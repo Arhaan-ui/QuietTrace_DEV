@@ -1,5 +1,5 @@
 # Continuous protected rail link to qt_crossroads->dormitory: D=800, Z correction=-256; rail Y matches both station markers.
-forceload add ~-756 ~-260 ~-396 ~-252
+execute unless score #route_staged qt matches 1 run forceload add ~-756 ~-260 ~-396 ~-252
 fill ~-752 ~1 ~-258 ~-401 ~3 ~-254 minecraft:air
 fill ~-752 ~0 ~-259 ~-401 ~0 ~-253 minecraft:polished_deepslate
 fill ~-752 ~1 ~-259 ~-401 ~4 ~-259 minecraft:deepslate_bricks
@@ -73,8 +73,8 @@ setblock ~-448 ~0 ~-256 minecraft:redstone_block
 setblock ~-448 ~1 ~-256 minecraft:powered_rail[shape=east_west,powered=true]
 setblock ~-424 ~0 ~-256 minecraft:redstone_block
 setblock ~-424 ~1 ~-256 minecraft:powered_rail[shape=east_west,powered=true]
-forceload remove ~-756 ~-260 ~-396 ~-252
-forceload add ~-404 ~-260 ~-396 ~4
+execute unless score #route_staged qt matches 1 run forceload remove ~-756 ~-260 ~-396 ~-252
+execute unless score #route_staged qt matches 1 run forceload add ~-404 ~-260 ~-396 ~4
 fill ~-402 ~1 ~-255 ~-398 ~3 ~-1 minecraft:air
 fill ~-403 ~0 ~-256 ~-397 ~0 ~0 minecraft:polished_deepslate
 fill ~-403 ~1 ~-256 ~-403 ~4 ~0 minecraft:deepslate_bricks
@@ -127,8 +127,8 @@ setblock ~-400 ~0 ~-52 minecraft:redstone_block
 setblock ~-400 ~1 ~-52 minecraft:powered_rail[shape=north_south,powered=true]
 setblock ~-400 ~0 ~-28 minecraft:redstone_block
 setblock ~-400 ~1 ~-28 minecraft:powered_rail[shape=north_south,powered=true]
-forceload remove ~-404 ~-260 ~-396 ~4
-forceload add ~-404 ~-4 ~-45 ~4
+execute unless score #route_staged qt matches 1 run forceload remove ~-404 ~-260 ~-396 ~4
+execute unless score #route_staged qt matches 1 run forceload add ~-404 ~-4 ~-45 ~4
 fill ~-399 ~1 ~-2 ~-49 ~3 ~2 minecraft:air
 fill ~-399 ~0 ~-3 ~-49 ~0 ~3 minecraft:polished_deepslate
 fill ~-399 ~1 ~-3 ~-49 ~4 ~-3 minecraft:deepslate_bricks
@@ -201,9 +201,9 @@ setblock ~-96 ~0 ~0 minecraft:redstone_block
 setblock ~-96 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=true]
 setblock ~-72 ~0 ~0 minecraft:redstone_block
 setblock ~-72 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=true]
-forceload remove ~-404 ~-4 ~-45 ~4
+execute unless score #route_staged qt matches 1 run forceload remove ~-404 ~-4 ~-45 ~4
 # HEIGHT-ADAPTIVE PORTAL RAMP — handle mountain elevation changes up to eight blocks while retaining a connected rail line.
-execute positioned ~-752 ~ ~-256 run forceload add ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-752 ~ ~-256 run forceload add ~-1 ~-4 ~9 ~4
 execute if score #height_delta qt matches 1 positioned ~-752 ~ ~-256 run function quiet_trace:rail/ramp/underground_up_1
 execute if score #height_delta qt matches -1 positioned ~-752 ~ ~-256 run function quiet_trace:rail/ramp/underground_down_1
 execute if score #height_delta qt matches 2 positioned ~-752 ~ ~-256 run function quiet_trace:rail/ramp/underground_up_2
@@ -220,4 +220,30 @@ execute if score #height_delta qt matches 7 positioned ~-752 ~ ~-256 run functio
 execute if score #height_delta qt matches -7 positioned ~-752 ~ ~-256 run function quiet_trace:rail/ramp/underground_down_7
 execute if score #height_delta qt matches 8 positioned ~-752 ~ ~-256 run function quiet_trace:rail/ramp/underground_up_8
 execute if score #height_delta qt matches -8 positioned ~-752 ~ ~-256 run function quiet_trace:rail/ramp/underground_down_8
-execute positioned ~-752 ~ ~-256 run forceload remove ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-752 ~ ~-256 run forceload remove ~-1 ~-4 ~9 ~4
+
+# Clear the inbound portal and both corner headrooms after the intersecting walls.
+fill ~-404 ~1 ~-2 ~-401 ~3 ~2 minecraft:air
+setblock ~-404 ~0 ~ minecraft:redstone_block
+fill ~-404 ~1 ~ ~-401 ~1 ~ minecraft:rail[shape=east_west]
+setblock ~-404 ~1 ~ minecraft:powered_rail[shape=east_west,powered=true]
+fill ~-400 ~2 ~ ~-400 ~3 ~ minecraft:air
+fill ~-400 ~2 ~256 ~-400 ~3 ~256 minecraft:air
+
+# Final corner clearance after intersecting walls.
+fill ~-404 ~0 ~-260 ~-396 ~4 ~-252 minecraft:deepslate_bricks
+fill ~-401 ~0 ~-256 ~-399 ~0 ~-251 minecraft:polished_deepslate
+fill ~-401 ~1 ~-256 ~-399 ~3 ~-251 minecraft:air
+fill ~-405 ~0 ~-257 ~-400 ~0 ~-255 minecraft:polished_deepslate
+fill ~-405 ~1 ~-257 ~-400 ~3 ~-255 minecraft:air
+fill ~-400 ~1 ~-255 ~-400 ~1 ~-251 minecraft:rail[shape=north_south]
+fill ~-405 ~1 ~-256 ~-401 ~1 ~-256 minecraft:rail[shape=east_west]
+setblock ~-400 ~1 ~-256 minecraft:rail[shape=south_west]
+fill ~-404 ~0 ~-4 ~-396 ~4 ~4 minecraft:deepslate_bricks
+fill ~-401 ~0 ~-5 ~-399 ~0 ~ minecraft:polished_deepslate
+fill ~-401 ~1 ~-5 ~-399 ~3 ~ minecraft:air
+fill ~-400 ~0 ~-1 ~-395 ~0 ~1 minecraft:polished_deepslate
+fill ~-400 ~1 ~-1 ~-395 ~3 ~1 minecraft:air
+fill ~-400 ~1 ~-5 ~-400 ~1 ~-1 minecraft:rail[shape=north_south]
+fill ~-399 ~1 ~ ~-395 ~1 ~ minecraft:rail[shape=east_west]
+setblock ~-400 ~1 ~ minecraft:rail[shape=north_east]

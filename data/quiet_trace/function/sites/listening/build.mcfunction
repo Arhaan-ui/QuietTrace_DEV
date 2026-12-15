@@ -84,10 +84,23 @@ setblock ~4 ~-14 ~2 minecraft:lantern[hanging=false]
 setblock ~0 ~-15 ~9 minecraft:barrel[facing=up]
 function quiet_trace:sites/details/ultra_listening
 function quiet_trace:sites/details/interaction_listening
-item replace block ~0 ~-15 ~9 container.13 with minecraft:written_book[written_book_content={"title":"Last Shift","author":"E. Vale","generation":0,"pages":["I asked Rook to give us a clean interval after the four marks. He says an open contact makes a poor test.","He has a point. But our last test copied a correction I made under my breath. I am less certain what we are testing."]}] 1
+item replace block ~0 ~-15 ~9 container.13 with minecraft:written_book[written_book_content={"title":"Last Shift","author":"E. Vale","generation":0,"pages":["I asked Rook for silence after the four marks. He says the contact must be closed for the test.","He has a point. But the last test copied a correction I whispered. I am less sure what we are testing."]}] 1
 setblock ~-8 ~-15 ~-8 minecraft:barrel[facing=north]
-item replace block ~-8 ~-15 ~-8 container.13 with minecraft:written_book[written_book_content={"title":"Open Contact","author":"Ilyan Rook","generation":0,"pages":["A closed circuit would tell us where the return goes. If we can trace it, we can get our own words back.","Vale took the bridge out. I found a second bridge in my pocket, filed to fit. I have not fitted it."]}] 1
+item replace block ~-8 ~-15 ~-8 container.13 with minecraft:written_book[written_book_content={"title":"Open Contact","author":"Ilyan Rook","generation":0,"pages":["Close the circuit and we can follow the signal. If we can trace it, we can get our own words back.","Vale took the bridge out. I found another in my pocket. It was filed to fit. I have not fitted it."]}] 1
 setblock ~8 ~-15 ~8 minecraft:barrel[facing=south]
 item replace block ~8 ~-15 ~8 container.13 with minecraft:written_book[written_book_content={"title":"Alcove Card","author":"E. Vale","generation":0,"pages":["Press one low key in each of the four alcoves. Order does not matter. Leave the centre clear.","This room only compares the signals. The closing receiver is at Last Survey Gate. Our next stop is the Junction. Come in from the north."]}] 1
 
 # Professionally finished architectural detailing.
+# Public threshold: supported plates open the iron door from either side.
+fill ~-2 ~0 ~6 ~2 ~0 ~8 minecraft:polished_deepslate
+fill ~-1 ~1 ~6 ~1 ~3 ~8 minecraft:air
+setblock ~0 ~0 ~4 minecraft:polished_deepslate
+setblock ~0 ~1 ~4 minecraft:stone_pressure_plate[powered=false]
+setblock ~0 ~1 ~6 minecraft:stone_pressure_plate[powered=false]
+fill ~-1 ~-1 ~9 ~1 ~-1 ~9 minecraft:stone_bricks
+fill ~-2 ~1 ~5 ~-2 ~3 ~5 minecraft:deepslate_bricks
+fill ~2 ~1 ~5 ~2 ~3 ~5 minecraft:deepslate_bricks
+setblock ~-2 ~1 ~6 minecraft:stone_bricks
+setblock ~2 ~1 ~6 minecraft:stone_bricks
+setblock ~-2 ~2 ~6 minecraft:lantern[hanging=false]
+setblock ~2 ~2 ~6 minecraft:lantern[hanging=false]

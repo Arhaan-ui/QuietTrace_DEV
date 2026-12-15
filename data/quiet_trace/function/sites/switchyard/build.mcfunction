@@ -49,7 +49,7 @@ setblock ~8 ~8 ~12 minecraft:iron_chain[axis=y]
 setblock ~8 ~7 ~12 minecraft:lantern[hanging=true]
 # Journal and minecart sit in a supported locker by the switch table.
 setblock ~-20 ~1 ~-15 minecraft:barrel[facing=up]
-item replace block ~-20 ~1 ~-15 container.13 with minecraft:written_book[written_book_content={title:'Switchyard Register',author:'Ilyan Rook',generation:0,pages:['The switchyard has three tracks and four route marks. The old ledger says there were four lines once. The fourth groove is worn smooth, but no rail has ever been laid there.','The carriage schedule lists a departure from a platform that is not on this side of the ridge. The destination has no coordinates. Every copy of the schedule ends with the same instruction: return the signal, do not follow it.','Set all three route levers, then press the confirmation key. The centre line is the only line that continues east. The outer tracks are inspection sidings.']}] 1
+item replace block ~-20 ~1 ~-15 container.13 with minecraft:written_book[written_book_content={title:'Switchyard Register',author:'Ilyan Rook',generation:0,pages:['The switchyard has three tracks and four route marks. The old ledger says there were four lines once. The fourth groove is worn smooth, but no rail has ever been laid there.','The timetable says a train left a platform. That platform is not on this side of the ridge. The destination has no coordinates. Every copy ends with the same words. Send the signal back. Do not follow it.','Set all three route levers, then press the confirmation key. The centre line is the only line that continues east. The outer tracks are inspection sidings.']}] 1
 item replace block ~-20 ~1 ~-15 container.12 with minecraft:minecart 1
 # West/east main-line portals: continuous floor, rail, walls and lintel.
 # Hollow the main line portals through surrounding stone before lining them.
@@ -100,3 +100,4 @@ setblock ~6 ~2 ~3 minecraft:chiseled_deepslate
 setblock ~-4 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
 setblock ~0 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
 setblock ~4 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
+function quiet_trace:sites/switchyard/roof

@@ -66,7 +66,7 @@ setblock ~-2 ~1 ~-8 minecraft:cartography_table
 setblock ~2 ~1 ~-8 minecraft:lectern[facing=west,has_book=false]
 setblock ~0 ~1 ~-6 minecraft:barrel[facing=up]
 item replace block ~0 ~1 ~-6 container.12 with minecraft:spyglass 1
-item replace block ~0 ~1 ~-6 container.13 with minecraft:written_book[written_book_content={"title":"Observatory Alignment Notes","author":"Ilyan Rook","generation":0,"pages":["Set the three pivots and press the sighting key. The east line runs to Last Survey Gate.","I put the bridge on the sill, out of the circuit. In the glass I had already fitted it. I kept my hands where I could see them until the glass caught up."]}] 1
+item replace block ~0 ~1 ~-6 container.13 with minecraft:written_book[written_book_content={"title":"Observatory Alignment Notes","author":"Ilyan Rook","generation":0,"pages":["Set the three levers. Press the sighting key. The east line leads to Last Survey Gate.","I put the bridge on the sill, out of the circuit. In the glass I had already fitted it. I kept my hands in sight. At last the glass showed them where they were."]}] 1
 # Telescope mast: the spyglass remains a real inventory item in the console; a lightning rod forms the supported exterior sighting post.
 fill ~-12 ~0 ~10 ~-10 ~0 ~12 minecraft:polished_blackstone_bricks
 setblock ~-11 ~1 ~11 minecraft:lightning_rod[facing=up,waterlogged=false]
@@ -75,3 +75,4 @@ setblock ~-19 ~8 ~-14 minecraft:lantern[hanging=true]
 setblock ~19 ~8 ~14 minecraft:lantern[hanging=true]
 
 function quiet_trace:sites/mirror_observatory/approach
+function quiet_trace:sites/mirror_observatory/plate_gallery

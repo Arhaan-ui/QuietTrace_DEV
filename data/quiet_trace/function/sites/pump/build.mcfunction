@@ -38,3 +38,5 @@ fill ~4 ~-1 ~7 ~4 ~0 ~7 minecraft:mossy_stone_bricks
 item replace block ~-3 ~1 ~14 container.13 with minecraft:written_book[written_book_content={"title":"Water Ledger","author":"Mara Bell","generation":0,"pages":["Stop the wheel. Put both north handles on. Look through the glass between the walks.","One light below when I arrived. Two after I drew the second in chalk. I rubbed it out. There are still two.","At Larkfield, look down the well before you look at the plan."]}] 1
 
 # Professionally finished architectural detailing.
+# Separate dry inspection lanes leave the central gauge and sluice controls clear.
+function quiet_trace:sites/pump/inspection_walks

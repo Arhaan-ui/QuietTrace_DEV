@@ -69,10 +69,10 @@ fill ~20 ~1 ~5 ~32 ~4 ~5 minecraft:deepslate_bricks
 fill ~20 ~4 ~3 ~32 ~4 ~5 minecraft:deepslate_tiles
 fill ~32 ~1 ~3 ~32 ~3 ~5 minecraft:deepslate_bricks
 setblock ~29 ~1 ~4 minecraft:barrel[facing=up]
-item replace block ~29 ~1 ~4 container.13 with minecraft:written_book[written_book_content={"title":"Duplicate Index Slip","author":"Ada Dyer","generation":0,"pages":["A copy of my diary ends here, even to the place where I stopped to warm my fingers. The next page has the print of the stove door.","There was no stove on our train. I remember very clearly warming my hands at one."]}] 1
+item replace block ~29 ~1 ~4 container.13 with minecraft:written_book[written_book_content={"title":"Duplicate Index Slip","author":"Ada Dyer","generation":0,"pages":["My diary copy ends here. It shows where I stopped to warm my fingers. The next page has the print of the stove door.","There was no stove on our train. I remember very clearly warming my hands at one."]}] 1
 # Register cabinet and middle-slot journal.
 setblock ~-16 ~1 ~-12 minecraft:barrel[facing=up]
-item replace block ~-16 ~1 ~-12 container.13 with minecraft:written_book[written_book_content={"title":"Copy Vault Index","author":"Ada Dyer","generation":0,"pages":["Press the four desk keys in any order. Read the slip in the side room. The middle gate leads to Switchyard.","I can bear another book in my hand. It is the thought of another hand remembering the same cold that keeps me awake."]}] 1
+item replace block ~-16 ~1 ~-12 container.13 with minecraft:written_book[written_book_content={"title":"Copy Vault Index","author":"Ada Dyer","generation":0,"pages":["Press the four desk keys in any order. Read the slip in the side room. The middle gate leads to Switchyard.","I can hold another book. I keep thinking of a hand that remembers this cold. It keeps me awake."]}] 1
 # Track stubs leave the room west and east at the same floor height as the archive desks.
 # Carve the east/west rail passage interiors before laying the floor, lining and roof.
 fill ~-48 ~1 ~-2 ~-20 ~3 ~2 minecraft:air
@@ -95,3 +95,4 @@ setblock ~-7 ~7 ~-10 minecraft:iron_chain[axis=y]
 setblock ~-7 ~6 ~-10 minecraft:lantern[hanging=true]
 setblock ~7 ~7 ~10 minecraft:iron_chain[axis=y]
 setblock ~7 ~6 ~10 minecraft:lantern[hanging=true]
+function quiet_trace:sites/copy_vault/inspection_gallery

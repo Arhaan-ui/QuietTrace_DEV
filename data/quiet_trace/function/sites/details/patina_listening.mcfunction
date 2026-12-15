@@ -2,8 +2,8 @@
 # LISTENING PLACE — acoustic ribs, instrument consoles, insulated floor strips and the final receiver chamber.
 fill ~-9 ~-17 ~-2 ~-9 ~-17 ~2 minecraft:polished_blackstone_bricks
 fill ~9 ~-17 ~-2 ~9 ~-17 ~2 minecraft:polished_blackstone_bricks
-fill ~-8 ~-13 ~-10 ~-5 ~-13 ~-10 minecraft:oxidized_cut_copper
-fill ~5 ~-13 ~10 ~8 ~-13 ~10 minecraft:weathered_cut_copper
+fill ~-8 ~-13 ~-10 ~-5 ~-13 ~-10 minecraft:tuff_bricks
+fill ~5 ~-13 ~10 ~8 ~-13 ~10 minecraft:polished_tuff
 setblock ~-8 ~-12 ~-10 minecraft:lightning_rod[facing=up,waterlogged=false]
 setblock ~8 ~-12 ~10 minecraft:lightning_rod[facing=up,waterlogged=false]
 fill ~-7 ~-15 ~-7 ~-7 ~-12 ~-7 minecraft:polished_blackstone_bricks

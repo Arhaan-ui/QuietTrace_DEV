@@ -241,8 +241,10 @@ setblock ~-104 ~-1 ~0 minecraft:redstone_block
 setblock ~-104 ~0 ~0 minecraft:powered_rail[shape=east_west,powered=true]
 setblock ~-80 ~-1 ~0 minecraft:redstone_block
 setblock ~-80 ~0 ~0 minecraft:powered_rail[shape=east_west,powered=true]
+execute if score #height_delta qt matches 9..64 positioned ~-1008 ~-1 ~0 run function quiet_trace:rail/ramp/large
+execute if score #height_delta qt matches -64..-9 positioned ~-1008 ~-1 ~0 run function quiet_trace:rail/ramp/large
 # HEIGHT-ADAPTIVE PORTAL RAMP — handle mountain elevation changes up to eight blocks while retaining a connected rail line.
-execute positioned ~-1008 ~ ~0 run forceload add ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-1008 ~ ~0 run forceload add ~-1 ~-4 ~9 ~4
 execute if score #height_delta qt matches 1 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/surface_up_1
 execute if score #height_delta qt matches -1 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/surface_down_1
 execute if score #height_delta qt matches 2 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/surface_up_2
@@ -259,4 +261,4 @@ execute if score #height_delta qt matches 7 positioned ~-1008 ~ ~0 run function 
 execute if score #height_delta qt matches -7 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/surface_down_7
 execute if score #height_delta qt matches 8 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/surface_up_8
 execute if score #height_delta qt matches -8 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/surface_down_8
-execute positioned ~-1008 ~ ~0 run forceload remove ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-1008 ~ ~0 run forceload remove ~-1 ~-4 ~9 ~4

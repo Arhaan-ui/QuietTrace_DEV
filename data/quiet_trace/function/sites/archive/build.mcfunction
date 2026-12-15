@@ -66,12 +66,26 @@ function quiet_trace:sites/details/ultra_archive
 function quiet_trace:sites/details/interaction_archive
 item replace block ~-3 ~1 ~-3 container.13 with minecraft:written_book[written_book_content={"title":"Arrival Book","author":"Ada Dyer","generation":0,"pages":["Someone has mended the corner of each book with the same blue thread. Even the one I brought to mend on the train.","Use the ladder in the reading room. There are two files below, one on each side of the desk. Try to find which arrived first."]}] 1
 setblock ~4 ~-12 ~-6 minecraft:barrel[facing=up]
-item replace block ~4 ~-12 ~-6 container.13 with minecraft:written_book[written_book_content={"title":"List of Missing Things","author":"E. Vale","generation":0,"pages":["Box A. Received from B, with receipt. Box B. Received from A, with receipt. Both receipts bear my seal.","I struck out ORIGINAL on both cards. In the morning the cuts were on the shelf labels too. I have suspended the index."]}] 1
+item replace block ~4 ~-12 ~-6 container.13 with minecraft:written_book[written_book_content={"title":"List of Missing Things","author":"E. Vale","generation":0,"pages":["Box A. Received from B, with receipt. Box B. Received from A, with receipt. Both receipts bear my seal.","I struck out ORIGINAL on both cards. In the morning the cuts were on the shelf labels too. I have stopped the index."]}] 1
 setblock ~4 ~-12 ~6 minecraft:barrel[facing=up]
 item replace block ~4 ~-12 ~6 container.13 with minecraft:written_book[written_book_content={"title":"The Second Map","author":"Ada Dyer","generation":0,"pages":["I folded the map along the lane. The pond moved one square. The ten pins stayed put.","Both sheets lead southeast to Listening Place. The margin reads DONT turn left. Even the pinholes go through the words."]}] 1
 setblock ~0 ~-12 ~-2 minecraft:barrel[facing=north]
-item replace block ~0 ~-12 ~-2 container.13 with minecraft:written_book[written_book_content={"title":"The Sealed Packet","author":"Mara Bell","generation":0,"pages":["The wax seal broke from inside the packet. The older paper has the newer watermark. I cannot sort these by date.","Go south from the ladder. Press the black floor key at the end of the lower aisle. Compare the index inside with the one by the desk."]}] 1
+item replace block ~0 ~-12 ~-2 container.13 with minecraft:written_book[written_book_content={"title":"The Sealed Packet","author":"Mara Bell","generation":0,"pages":["The wax seal broke from inside the packet. The older paper has the newer watermark. I cannot put these in date order.","Go south from the ladder. Press the black floor key at the end of the lower aisle. Compare the index inside with the one by the desk."]}] 1
 
 # Professionally finished architectural detailing.
 
 function quiet_trace:sites/archive/dispatch_hall
+function quiet_trace:sites/archive/processing_wing
+# Public threshold: supported plates open the iron door from either side.
+fill ~-2 ~0 ~6 ~2 ~0 ~8 minecraft:polished_deepslate
+fill ~-1 ~1 ~6 ~1 ~3 ~8 minecraft:air
+setblock ~0 ~0 ~4 minecraft:polished_deepslate
+setblock ~0 ~1 ~4 minecraft:stone_pressure_plate[powered=false]
+setblock ~0 ~1 ~6 minecraft:stone_pressure_plate[powered=false]
+fill ~-1 ~-1 ~9 ~1 ~-1 ~9 minecraft:stone_bricks
+fill ~-2 ~1 ~5 ~-2 ~3 ~5 minecraft:deepslate_bricks
+fill ~2 ~1 ~5 ~2 ~3 ~5 minecraft:deepslate_bricks
+setblock ~-2 ~1 ~6 minecraft:stone_bricks
+setblock ~2 ~1 ~6 minecraft:stone_bricks
+setblock ~-2 ~2 ~6 minecraft:lantern[hanging=false]
+setblock ~2 ~2 ~6 minecraft:lantern[hanging=false]

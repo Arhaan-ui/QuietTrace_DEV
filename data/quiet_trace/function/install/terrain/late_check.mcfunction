@@ -1,0 +1,9 @@
+execute if score #terrain_search qt matches 23 run return run function quiet_trace:install/check_water/23
+execute if score #terrain_search qt matches 24 run return run function quiet_trace:install/check_water/24
+execute if score #terrain_search qt matches 25 run return run function quiet_trace:install/check_water/25
+execute if score #terrain_search qt matches 26 run return run function quiet_trace:install/check_water/26
+execute if score #terrain_search qt matches 27 run return run function quiet_trace:install/check_water/27
+execute if score #terrain_search qt matches 28 run return run function quiet_trace:install/check_surface/28
+execute if score #terrain_search qt matches 29 run return run function quiet_trace:install/check_surface/29
+execute if score #terrain_search qt matches 30 run return run function quiet_trace:install/check_surface/30
+execute if score #terrain_search qt matches 31 run return run function quiet_trace:install/check_surface/31

@@ -2,35 +2,14 @@ execute if score #placed_15 qt matches 1.. run return 0
 execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_dormitory,distance=..2,limit=1] run scoreboard players set #conflict_15 qt 1
 execute if score #conflict_15 qt matches 1 run return 0
 # DORMITORY: connected station with validated rail datum and candidate-specific L-route tunnel.
+# Seal shoreline stations before the existing excavation and rail link.
+execute if score #qt_shaft_wet qt matches 1 unless score #foundation_ready qt matches 1 run function quiet_trace:install/foundation/underground_caisson
 function quiet_trace:install/clear_underground_entrance
 function quiet_trace:sites/underground/entry
 execute positioned ~ ~-40 ~ run function quiet_trace:sites/underground/cavern
 execute positioned ~ ~-40 ~ run function quiet_trace:sites/dormitory/build
 execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_dormitory,distance=..2,limit=1] run scoreboard players set #placed_15 qt 1
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 1 if score #candidate_z_idx qt matches 1 run function quiet_trace:rail/link/route_15_1_1
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 1 if score #candidate_z_idx qt matches 2 run function quiet_trace:rail/link/route_15_1_2
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 1 if score #candidate_z_idx qt matches 3 run function quiet_trace:rail/link/route_15_1_3
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 1 if score #candidate_z_idx qt matches 4 run function quiet_trace:rail/link/route_15_1_4
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 1 if score #candidate_z_idx qt matches 5 run function quiet_trace:rail/link/route_15_1_5
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 2 if score #candidate_z_idx qt matches 1 run function quiet_trace:rail/link/route_15_2_1
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 2 if score #candidate_z_idx qt matches 2 run function quiet_trace:rail/link/route_15_2_2
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 2 if score #candidate_z_idx qt matches 3 run function quiet_trace:rail/link/route_15_2_3
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 2 if score #candidate_z_idx qt matches 4 run function quiet_trace:rail/link/route_15_2_4
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 2 if score #candidate_z_idx qt matches 5 run function quiet_trace:rail/link/route_15_2_5
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 3 if score #candidate_z_idx qt matches 1 run function quiet_trace:rail/link/route_15_3_1
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 3 if score #candidate_z_idx qt matches 2 run function quiet_trace:rail/link/route_15_3_2
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 3 if score #candidate_z_idx qt matches 3 run function quiet_trace:rail/link/route_15_3_3
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 3 if score #candidate_z_idx qt matches 4 run function quiet_trace:rail/link/route_15_3_4
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 3 if score #candidate_z_idx qt matches 5 run function quiet_trace:rail/link/route_15_3_5
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 4 if score #candidate_z_idx qt matches 1 run function quiet_trace:rail/link/route_15_4_1
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 4 if score #candidate_z_idx qt matches 2 run function quiet_trace:rail/link/route_15_4_2
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 4 if score #candidate_z_idx qt matches 3 run function quiet_trace:rail/link/route_15_4_3
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 4 if score #candidate_z_idx qt matches 4 run function quiet_trace:rail/link/route_15_4_4
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 4 if score #candidate_z_idx qt matches 5 run function quiet_trace:rail/link/route_15_4_5
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 5 if score #candidate_z_idx qt matches 1 run function quiet_trace:rail/link/route_15_5_1
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 5 if score #candidate_z_idx qt matches 2 run function quiet_trace:rail/link/route_15_5_2
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 5 if score #candidate_z_idx qt matches 3 run function quiet_trace:rail/link/route_15_5_3
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 5 if score #candidate_z_idx qt matches 4 run function quiet_trace:rail/link/route_15_5_4
-execute positioned ~ ~-40 ~ if score #placed_15 qt matches 1.. if score #prev_z_idx qt matches 5 if score #candidate_z_idx qt matches 5 run function quiet_trace:rail/link/route_15_5_5
+execute if score #placed_15 qt matches 1.. run scoreboard players set #route_site qt 15
+execute if score #placed_15 qt matches 1.. positioned ~ ~-40 ~ run function quiet_trace:install/route_stage/start
 execute if score #placed_15 qt matches 1.. run scoreboard players operation #prev_z_idx qt = #candidate_z_idx qt
 execute if score #placed_15 qt matches 1.. run forceload add ~ ~

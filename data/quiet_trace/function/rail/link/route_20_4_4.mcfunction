@@ -1,5 +1,5 @@
 # Continuous protected rail link to qt_switchyard->carriage: D=800, Z correction=0; rail Y matches both station markers.
-forceload add ~-756 ~-4 ~-45 ~4
+execute unless score #route_staged qt matches 1 run forceload add ~-756 ~-4 ~-45 ~4
 fill ~-752 ~1 ~-2 ~-49 ~3 ~2 minecraft:air
 fill ~-752 ~0 ~-3 ~-49 ~0 ~3 minecraft:polished_deepslate
 fill ~-752 ~1 ~0 ~-49 ~1 ~0 minecraft:rail[shape=east_west]
@@ -141,9 +141,9 @@ setblock ~-92 ~0 ~0 minecraft:redstone_block
 setblock ~-92 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=true]
 setblock ~-68 ~0 ~0 minecraft:redstone_block
 setblock ~-68 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=true]
-forceload remove ~-756 ~-4 ~-45 ~4
+execute unless score #route_staged qt matches 1 run forceload remove ~-756 ~-4 ~-45 ~4
 # HEIGHT-ADAPTIVE PORTAL RAMP — handle mountain elevation changes up to eight blocks while retaining a connected rail line.
-execute positioned ~-752 ~ ~0 run forceload add ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-752 ~ ~0 run forceload add ~-1 ~-4 ~9 ~4
 execute if score #height_delta qt matches 1 positioned ~-752 ~ ~0 run function quiet_trace:rail/ramp/underground_up_1
 execute if score #height_delta qt matches -1 positioned ~-752 ~ ~0 run function quiet_trace:rail/ramp/underground_down_1
 execute if score #height_delta qt matches 2 positioned ~-752 ~ ~0 run function quiet_trace:rail/ramp/underground_up_2
@@ -160,4 +160,4 @@ execute if score #height_delta qt matches 7 positioned ~-752 ~ ~0 run function q
 execute if score #height_delta qt matches -7 positioned ~-752 ~ ~0 run function quiet_trace:rail/ramp/underground_down_7
 execute if score #height_delta qt matches 8 positioned ~-752 ~ ~0 run function quiet_trace:rail/ramp/underground_up_8
 execute if score #height_delta qt matches -8 positioned ~-752 ~ ~0 run function quiet_trace:rail/ramp/underground_down_8
-execute positioned ~-752 ~ ~0 run forceload remove ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-752 ~ ~0 run forceload remove ~-1 ~-4 ~9 ~4

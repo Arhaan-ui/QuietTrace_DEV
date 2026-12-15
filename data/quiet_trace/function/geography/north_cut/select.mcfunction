@@ -26,7 +26,7 @@ execute if score #nc_pick qt matches 10 run scoreboard players add #nc_x qt 1904
 execute if score #nc_pick qt matches 10 run scoreboard players add #nc_z qt 840
 execute if score #nc_pick qt matches 11 run scoreboard players add #nc_x qt 2456
 execute if score #nc_pick qt matches 11 run scoreboard players add #nc_z qt 680
-data modify storage quiet_trace:north_cut candidate set value {facing:"east",envelope:[-24,-4,-16,23,7,15],connectors:{north:[-11,0,-16],south:[2,0,15]},status:"waiting"}
+data modify storage quiet_trace:north_cut candidate set value {facing:"east",envelope:[-24,-24,-16,23,15,15],connectors:{north:[-11,0,-16],south:[2,0,15]},status:"waiting"}
 execute store result storage quiet_trace:north_cut candidate.x int 1 run scoreboard players get #nc_x qt
 execute store result storage quiet_trace:north_cut candidate.z int 1 run scoreboard players get #nc_z qt
 execute store result storage quiet_trace:north_cut candidate.index int 1 run scoreboard players get #nc_pick qt

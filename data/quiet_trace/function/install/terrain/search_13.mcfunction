@@ -1,0 +1,17 @@
+execute if score #terrain_index qt matches 0 run return run function quiet_trace:install/terrain/13_0
+execute if score #terrain_index qt matches 1 run return run function quiet_trace:install/terrain/13_1
+execute if score #terrain_index qt matches 2 run return run function quiet_trace:install/terrain/13_2
+execute if score #terrain_index qt matches 3 run return run function quiet_trace:install/terrain/13_3
+execute if score #terrain_index qt matches 4 run return run function quiet_trace:install/terrain/13_4
+execute if score #terrain_index qt matches 5 run return run function quiet_trace:install/terrain/13_5
+execute if score #terrain_index qt matches 6 run return run function quiet_trace:install/terrain/13_6
+execute if score #terrain_index qt matches 7 run return run function quiet_trace:install/terrain/13_7
+execute if score #terrain_index qt matches 8 run return run function quiet_trace:install/terrain/13_8
+execute if score #terrain_index qt matches 9 run return run function quiet_trace:install/terrain/13_9
+execute if score #terrain_index qt matches 10 run return run function quiet_trace:install/terrain/13_10
+execute if score #terrain_index qt matches 11 run return run function quiet_trace:install/terrain/13_11
+execute if score #terrain_index qt matches 12 run return run function quiet_trace:install/terrain/13_12
+execute if score #terrain_index qt matches 13 run return run function quiet_trace:install/terrain/13_13
+execute if score #terrain_index qt matches 14 run return run function quiet_trace:install/terrain/13_14
+execute if score #terrain_index qt matches 15 run return run function quiet_trace:install/terrain/13_15
+execute if score #terrain_index qt matches 16 run return run function quiet_trace:install/terrain/13_16

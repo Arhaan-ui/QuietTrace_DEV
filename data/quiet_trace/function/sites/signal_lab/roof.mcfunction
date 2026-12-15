@@ -1,0 +1,10 @@
+# Three separate glazed light wells distinguish the laboratory roof.
+fill ~-19 ~11 ~-10 ~-9 ~11 ~-2 minecraft:stone_bricks replace minecraft:air
+fill ~-18 ~12 ~-9 ~-10 ~12 ~-3 minecraft:glass replace minecraft:air
+fill ~-18 ~13 ~-8 ~-10 ~13 ~-4 minecraft:glass replace minecraft:air
+fill ~-5 ~11 ~-10 ~5 ~11 ~-2 minecraft:stone_bricks replace minecraft:air
+fill ~-4 ~12 ~-9 ~4 ~12 ~-3 minecraft:glass replace minecraft:air
+fill ~-4 ~13 ~-8 ~4 ~13 ~-4 minecraft:glass replace minecraft:air
+fill ~9 ~11 ~-10 ~19 ~11 ~-2 minecraft:stone_bricks replace minecraft:air
+fill ~10 ~12 ~-9 ~18 ~12 ~-3 minecraft:glass replace minecraft:air
+fill ~10 ~13 ~-8 ~18 ~13 ~-4 minecraft:glass replace minecraft:air

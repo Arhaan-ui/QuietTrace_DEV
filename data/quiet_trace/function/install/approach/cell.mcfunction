@@ -1,0 +1,2 @@
+fill ^-2 ^0 ^0 ^2 ^4 ^0 minecraft:deepslate_bricks
+fill ^-1 ^1 ^0 ^1 ^3 ^0 minecraft:air

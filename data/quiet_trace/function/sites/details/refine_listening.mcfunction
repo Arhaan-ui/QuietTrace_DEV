@@ -19,8 +19,8 @@ fill ~-8 ~-15 ~-5 ~-8 ~-12 ~-5 minecraft:polished_blackstone_bricks
 fill ~8 ~-15 ~5 ~8 ~-12 ~5 minecraft:polished_blackstone_bricks
 setblock ~-8 ~-12 ~-5 minecraft:lantern[hanging=false]
 setblock ~8 ~-12 ~5 minecraft:lantern[hanging=false]
-fill ~-5 ~-15 ~4 ~-3 ~-15 ~4 minecraft:oxidized_cut_copper
-fill ~3 ~-15 ~-4 ~5 ~-15 ~-4 minecraft:oxidized_cut_copper
+fill ~-5 ~-15 ~4 ~-3 ~-15 ~4 minecraft:tuff_bricks
+fill ~3 ~-15 ~-4 ~5 ~-15 ~-4 minecraft:tuff_bricks
 setblock ~-4 ~-14 ~4 minecraft:lightning_rod[facing=up,waterlogged=false]
 setblock ~4 ~-14 ~-4 minecraft:lightning_rod[facing=up,waterlogged=false]
 setblock ~-2 ~-15 ~5 minecraft:chiseled_copper

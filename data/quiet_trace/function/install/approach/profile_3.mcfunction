@@ -1,0 +1,9 @@
+execute positioned ^ ^0 ^0 run function quiet_trace:install/approach/cell
+execute positioned ^ ^0 ^1 run function quiet_trace:install/approach/cell
+execute positioned ^ ^0 ^2 run function quiet_trace:install/approach/cell
+execute positioned ^ ^0 ^3 run function quiet_trace:install/approach/cell
+execute positioned ^ ^-1 ^4 run function quiet_trace:install/approach/cell
+execute positioned ^ ^-1 ^5 run function quiet_trace:install/approach/cell
+execute positioned ^ ^-1 ^6 run function quiet_trace:install/approach/cell
+execute positioned ^ ^-1 ^7 run function quiet_trace:install/approach/cell
+execute positioned ^ ^-1 ^4 run function quiet_trace:install/approach/down_step with storage quiet_trace:approach

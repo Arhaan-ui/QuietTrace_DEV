@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:air", "minecraft:cave_air", "#quiet_trace:north_cut_cover",
+    "minecraft:short_grass", "minecraft:tall_grass", "minecraft:fern",
+    "minecraft:large_fern", "#minecraft:flowers", "minecraft:brown_mushroom",
+    "minecraft:red_mushroom"
+  ]
+}

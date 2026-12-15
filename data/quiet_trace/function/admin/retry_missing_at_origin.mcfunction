@@ -39,4 +39,5 @@ execute if score #retry_done qt matches 0 unless score #placed_28 qt matches 1..
 execute if score #retry_done qt matches 0 unless score #placed_29 qt matches 1.. run function quiet_trace:admin/retry_site_29
 execute if score #retry_done qt matches 0 unless score #placed_30 qt matches 1.. run function quiet_trace:admin/retry_site_30
 execute if score #retry_done qt matches 0 unless score #placed_31 qt matches 1.. run function quiet_trace:admin/retry_site_31
+execute if score #terrain_search qt matches 15..31 run return run function quiet_trace:admin/resume_staged
 function quiet_trace:install/finish

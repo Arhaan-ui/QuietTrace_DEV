@@ -21,8 +21,8 @@ setblock ~0 ~0 ~-3 minecraft:polished_deepslate
 setblock ~0 ~1 ~-3 minecraft:barrel[facing=south]
 function quiet_trace:sites/details/ultra_cairn
 function quiet_trace:sites/details/interaction_cairn
-item replace block ~0 ~1 ~-3 container.13 with minecraft:written_book[written_book_content={title:'Four Marks Stone Count',author:'Mara Bell',generation:0,pages:['Four stones make the outer ring. A dark stone sits in the middle. I moved it away. When I returned, it was back. There are five sets of tracks around the ring, but only four of us were here.','The same mark was in my notes before we found this place. I checked the paper twice. The ink is old. The date is two days ahead of today.']}] 1
+item replace block ~0 ~1 ~-3 container.13 with minecraft:written_book[written_book_content={title:'Four Marks Stone Count',author:'Mara Bell',generation:0,pages:['Four stones stand around the ring. A dark stone sits in the middle. I moved it away. When I returned, it was back. There are five sets of tracks around the ring, but only four of us were here.','The same mark was in my notes before we found this place. I checked the paper twice. The ink is old. The date is two days ahead of today.']}] 1
 setblock ~-2 ~1 ~-2 minecraft:barrel[facing=up]
-item replace block ~-2 ~1 ~-2 container.13 with minecraft:written_book[written_book_content={"title":"The Folded Map","author":"Ilyan Rook","generation":0,"pages":["Four low keys, one on each side. Press them in any order. The hollow in the middle takes the foot of a transit. Leave it alone.","Follow the line to North Cut Halt. Take the cart from the station ledger barrel."]}] 1
+item replace block ~-2 ~1 ~-2 container.13 with minecraft:written_book[written_book_content={"title":"The Folded Map","author":"Ilyan Rook","generation":0,"pages":["Four low keys, one on each side. Press them in any order. The hollow in the middle held our survey stand. Leave it alone.","Follow the line to North Cut Halt. Take the cart from the station ledger barrel."]}] 1
 
 # Professionally finished architectural detailing.

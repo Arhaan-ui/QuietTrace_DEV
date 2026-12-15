@@ -81,7 +81,7 @@ fill ~-3 ~3 ~27 ~3 ~5 ~27 minecraft:white_terracotta
 setblock ~0 ~4 ~27 minecraft:chiseled_tuff
 setblock ~0 ~3 ~27 minecraft:ochre_froglight
 setblock ~0 ~2 ~25 minecraft:barrel[facing=up]
-item replace block ~0 ~2 ~25 container.13 with minecraft:written_book[written_book_content={title:"Test Sheet",author:"Mara Bell",generation:0,pages:["I asked Ada to rest her hand on the rail. I traced the shake in her fingers. We took the paper upstairs and stood on felt. The line went flat.","We tried again with no one at the rail. This time I could see the shake in the paper before I set the pen down.","Keep one person on the green wool on the high bridge until the test ends. Either yellow path leads to the stairs."]}] 1
+item replace block ~0 ~2 ~25 container.13 with minecraft:written_book[written_book_content={title:"Test Sheet",author:"Mara Bell",generation:0,pages:["I asked Ada to rest her hand on the rail. I drew the shake of her fingers on paper. We took the paper upstairs and stood on felt. The line went flat.","We tried again with no one at the rail. This time the paper shook before I set the pen down.","One person must stay on the green wool on the high bridge until the test ends. Either yellow path leads to the stairs."]}] 1
 fill ~8 ~2 ~27 ~12 ~4 ~27 minecraft:bookshelf
 setblock ~-11 ~2 ~25 minecraft:cartography_table
 setblock ~-9 ~2 ~25 minecraft:loom

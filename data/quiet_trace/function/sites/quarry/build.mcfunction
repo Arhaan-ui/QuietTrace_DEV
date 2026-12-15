@@ -8,6 +8,7 @@ function quiet_trace:sites/details/ultra_quarry
 function quiet_trace:sites/details/line_zero
 function quiet_trace:sites/details/line_zero_finish
 function quiet_trace:sites/quarry/descent
+execute positioned ~ ~40 ~ run function quiet_trace:sites/quarry/weighhouse
 
 # Publish the aligned site only after both boarding and brake infrastructure exist.
 execute if block ~-21 ~-11 ~-2 minecraft:stone_button if block ~18 ~-11 ~-2 minecraft:stone_button if block ~4 ~-12 ~-3 minecraft:ladder if block ~21 ~-12 ~9 minecraft:powered_rail align xyz positioned ~0.5 ~ ~0.5 run summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_quarry","qt_line_works"]}

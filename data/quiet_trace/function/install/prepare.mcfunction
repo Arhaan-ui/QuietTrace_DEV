@@ -1,4 +1,12 @@
 execute unless score #fresh_init qt matches 1 run return 0
+scoreboard players set #foundation_pending qt 0
+scoreboard players set #foundation_ready qt 0
+scoreboard players set #foundation_step qt 0
+scoreboard players set #route_pending qt 0
+scoreboard players set #route_failed qt 0
+scoreboard players set #route_staged qt 0
+scoreboard players set #approach_pending qt 0
+scoreboard players set #approach_done qt 0
 scoreboard players set #legacy_audio_reviewed qt 1
 scoreboard players set #active qt 0
 scoreboard players set #tick qt 0
@@ -167,3 +175,8 @@ scoreboard players set #opening_ready qt 0
 scoreboard players set #placed_1 qt 0
 scoreboard players set #placed_2 qt 0
 scoreboard players set #placed_3 qt 0
+scoreboard players set #terrain_search qt 0
+scoreboard players set #terrain_index qt 0
+
+scoreboard players set #terrain_phase qt 0
+scoreboard players set #terrain_wait qt 0

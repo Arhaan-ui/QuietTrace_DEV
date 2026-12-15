@@ -19,5 +19,5 @@ execute unless loaded ~-24 ~ ~16 run return 0
 execute unless loaded ~-8 ~ ~16 run return 0
 execute unless loaded ~8 ~ ~16 run return 0
 execute unless loaded ~23 ~ ~16 run return 0
-execute unless data storage quiet_trace:north_cut {candidate:{status:"surveying"}} positioned over motion_blocking run return run function quiet_trace:geography/north_cut/survey
+execute unless data storage quiet_trace:north_cut {candidate:{status:"surveying"}} positioned over motion_blocking_no_leaves run return run function quiet_trace:geography/north_cut/survey
 function quiet_trace:geography/north_cut/survey_row with storage quiet_trace:north_cut candidate

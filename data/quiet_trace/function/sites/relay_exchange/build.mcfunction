@@ -36,7 +36,7 @@ setblock ~-6 ~5 ~-4 minecraft:lantern[hanging=false]
 setblock ~6 ~4 ~4 minecraft:polished_blackstone_bricks
 setblock ~6 ~5 ~4 minecraft:lantern[hanging=false]
 setblock ~-13 ~1 ~-9 minecraft:barrel[facing=up]
-item replace block ~-13 ~1 ~-9 container.13 with minecraft:written_book[written_book_content={"title":"Relay Exchange Log","author":"Mara Bell","generation":0,"pages":["Press the key once. Follow the four lamps. Look below the key when the last one settles.","I timed a pulse in the stone. Rook cut the wire. Same time. I crossed out the time in the log. The next pulse was as long as the stroke of my pen."]}] 1
+item replace block ~-13 ~1 ~-9 container.13 with minecraft:written_book[written_book_content={"title":"Relay Exchange Log","author":"Mara Bell","generation":0,"pages":["Press the key once. Watch the four lamps. When the last lamp stops, look below the key.","I timed a pulse in the stone. Rook cut the wire. Same time. I crossed out the time in the log. The next pulse was as long as the stroke of my pen."]}] 1
 
 # RELAY EXCHANGE THROUGH-LINE — the maintenance trolley spur becomes the main supported line.
 fill ~-48 ~1 ~-2 ~48 ~3 ~2 minecraft:air
@@ -57,3 +57,4 @@ fill ~18 ~1 ~-2 ~18 ~3 ~2 minecraft:iron_bars
 fill ~18 ~1 ~-3 ~18 ~4 ~-3 minecraft:polished_blackstone_bricks
 fill ~18 ~1 ~3 ~18 ~4 ~3 minecraft:polished_blackstone_bricks
 fill ~18 ~4 ~-3 ~18 ~4 ~3 minecraft:deepslate_tiles
+function quiet_trace:sites/relay_exchange/roof

@@ -1,4 +1,4 @@
-forceload add ~-1008 ~-4 ~-49 ~4
+execute unless score #route_staged qt matches 1 run forceload add ~-1008 ~-4 ~-49 ~4
 # Continuous underground railway from the previous station to underground_terminus; length 960 tunnel blocks, same Y/Z datum.
 fill ~-1008 ~1 ~-2 ~-49 ~3 ~2 minecraft:air
 fill ~-1008 ~0 ~-3 ~-49 ~0 ~3 minecraft:polished_deepslate
@@ -201,9 +201,11 @@ fill ~-532 ~1 ~8 ~-526 ~4 ~8 minecraft:deepslate_bricks
 fill ~-532 ~4 ~4 ~-526 ~4 ~8 minecraft:deepslate_tiles
 setblock ~-529 ~1 ~6 minecraft:barrel[facing=up]
 setblock ~-529 ~2 ~7 minecraft:lantern[hanging=false]
-forceload remove ~-1008 ~-4 ~-49 ~4
+execute unless score #route_staged qt matches 1 run forceload remove ~-1008 ~-4 ~-49 ~4
+execute if score #height_delta qt matches 9..64 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/large
+execute if score #height_delta qt matches -64..-9 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/large
 # HEIGHT-ADAPTIVE PORTAL RAMP — handle mountain elevation changes up to eight blocks while retaining a connected rail line.
-execute positioned ~-1008 ~ ~0 run forceload add ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-1008 ~ ~0 run forceload add ~-1 ~-4 ~9 ~4
 execute if score #height_delta qt matches 1 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/underground_up_1
 execute if score #height_delta qt matches -1 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/underground_down_1
 execute if score #height_delta qt matches 2 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/underground_up_2
@@ -220,4 +222,4 @@ execute if score #height_delta qt matches 7 positioned ~-1008 ~ ~0 run function 
 execute if score #height_delta qt matches -7 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/underground_down_7
 execute if score #height_delta qt matches 8 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/underground_up_8
 execute if score #height_delta qt matches -8 positioned ~-1008 ~ ~0 run function quiet_trace:rail/ramp/underground_down_8
-execute positioned ~-1008 ~ ~0 run forceload remove ~-1 ~-4 ~9 ~4
+execute unless score #route_staged qt matches 1 run execute positioned ~-1008 ~ ~0 run forceload remove ~-1 ~-4 ~9 ~4

@@ -1,0 +1,11 @@
+# A deeper pile is allowed only when its surveyed toe reaches solid material.
+execute if block ~ ~-96 ~ minecraft:water run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-96 ~ minecraft:lava run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-96 ~ minecraft:air run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-96 ~ minecraft:cave_air run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-96 ~ minecraft:void_air run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-60 ~ minecraft:lava run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-68 ~ minecraft:lava run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-76 ~ minecraft:lava run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-84 ~ minecraft:lava run scoreboard players set #qt_pile_bad qt 1
+execute if block ~ ~-92 ~ minecraft:lava run scoreboard players set #qt_pile_bad qt 1

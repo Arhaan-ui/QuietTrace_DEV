@@ -4,8 +4,8 @@ setblock ~-10 ~0 ~-8 minecraft:mossy_stone_bricks
 setblock ~10 ~0 ~-8 minecraft:cracked_stone_bricks
 setblock ~-10 ~0 ~8 minecraft:cracked_deepslate_bricks
 setblock ~10 ~0 ~8 minecraft:mossy_cobblestone
-fill ~-9 ~1 ~-9 ~-9 ~2 ~-9 minecraft:oxidized_cut_copper
-fill ~9 ~1 ~-9 ~9 ~2 ~-9 minecraft:weathered_cut_copper
+fill ~-9 ~1 ~-9 ~-9 ~2 ~-9 minecraft:tuff_bricks
+fill ~9 ~1 ~-9 ~9 ~2 ~-9 minecraft:polished_tuff
 setblock ~-9 ~3 ~-9 minecraft:lightning_rod[facing=up,waterlogged=false]
 setblock ~9 ~3 ~-9 minecraft:lightning_rod[facing=up,waterlogged=false]
 fill ~-8 ~1 ~-7 ~-8 ~1 ~7 minecraft:iron_bars

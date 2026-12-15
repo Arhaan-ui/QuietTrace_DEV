@@ -63,7 +63,7 @@ fill ~-2 ~0 ~18 ~2 ~0 ~22 minecraft:polished_blackstone_bricks
 setblock ~0 ~1 ~20 minecraft:stone_button[face=floor,facing=north,powered=false]
 # Journal is in the centre inventory slot; the four bearings are described as a practical alignment, not a riddle.
 setblock ~-24 ~1 ~-18 minecraft:barrel[facing=up]
-item replace block ~-24 ~1 ~-18 container.13 with minecraft:written_book[written_book_content={"title":"Return Beacon Maintenance","author":"Ada Dyer","generation":0,"pages":["Raise the four lens levers. Press the recorder and follow the line east to the hamlet.","I thought I would feel better in daylight. I can see the farmhouse from here. At this distance I should not be able to see the loose step."]}] 1
+item replace block ~-24 ~1 ~-18 container.13 with minecraft:written_book[written_book_content={"title":"Return Beacon Maintenance","author":"Ada Dyer","generation":0,"pages":["Raise the four levers. Press the recorder key. Follow the line east to the hamlet.","I thought I would feel better in daylight. I can see the farmhouse from here. I can even see the loose step. It is too far away for that."]}] 1
 # Masonry apron, stairs and small service posts are all grounded in the terrace.
 fill ~-28 ~0 ~-20 ~-24 ~0 ~-16 minecraft:polished_andesite
 setblock ~-26 ~1 ~-18 minecraft:lantern[hanging=false]
@@ -76,3 +76,4 @@ setblock ~-17 ~1 ~18 minecraft:polished_blackstone_bricks
 setblock ~17 ~1 ~18 minecraft:polished_blackstone_bricks
 
 function quiet_trace:sites/return_beacon/approach
+function quiet_trace:sites/return_beacon/service_apron

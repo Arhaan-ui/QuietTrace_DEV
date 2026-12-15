@@ -4,6 +4,9 @@ summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_crossroads"]}
 fill ~-19 ~-2 ~-15 ~19 ~-1 ~15 minecraft:cobbled_deepslate
 fill ~-18 ~0 ~-14 ~18 ~0 ~14 minecraft:polished_deepslate
 fill ~-18 ~1 ~-14 ~18 ~7 ~14 minecraft:deepslate_bricks hollow
+# The shell's bottom layer is at Y+1. Clear the hall above its Y+0 floor
+# before installing the controls, branch paths and furnishings.
+fill ~-17 ~1 ~-13 ~17 ~3 ~13 minecraft:air
 fill ~-17 ~7 ~-13 ~17 ~7 ~13 minecraft:deepslate_tiles
 # Aged wall repairs: irregular patches in the shell, not a repeated checkerboard.
 fill ~-18 ~1 ~-11 ~-18 ~2 ~-8 minecraft:mossy_stone_bricks
@@ -71,12 +74,12 @@ fill ~-16 ~4 ~-9 ~-4 ~4 ~-9 minecraft:spruce_log[axis=x]
 fill ~-17 ~1 ~-8 ~-17 ~3 ~-7 minecraft:iron_bars
 fill ~-17 ~1 ~-5 ~-17 ~3 ~-4 minecraft:iron_bars
 setblock ~-12 ~1 ~-8 minecraft:barrel[facing=up]
-item replace block ~-12 ~1 ~-8 container.13 with minecraft:written_book[written_book_content={title:'The Safe Branch',author:'Ilyan Rook',generation:0,pages:['I took the right-hand line because the note at the Records House said not to turn left. The track ended at an inspection screen. Behind it was the same platform, with the same lantern still swinging.','I walked back. The sound of my own steps came from the corridor before I reached it. The right-hand route is a return, not a continuation.','The left-hand passage is the only line that does not return to this room. The warning was copied into every version of the route sheet. I cannot tell who wrote it first.']}] 1
+item replace block ~-12 ~1 ~-8 container.13 with minecraft:written_book[written_book_content={title:'The Safe Branch',author:'Ilyan Rook',generation:0,pages:['I took the right-hand line because the note at the Records House said not to turn left. The track ended at an inspection screen. Behind it was the same platform, with the same lantern still swinging.','I walked back. The sound of my own steps came from the corridor before I reached it. The right-hand path brings you back. It goes no farther.','Only the left-hand passage leads away from this room. Every route sheet has the same warning. I cannot tell who wrote it first.']}] 1
 # The shared switch table and a route ledger sit on supported plinths.
 fill ~-2 ~0 ~-1 ~2 ~0 ~1 minecraft:cut_copper
 setblock ~0 ~1 ~0 minecraft:lever[face=floor,facing=north,powered=false]
 setblock ~-2 ~1 ~-2 minecraft:barrel[facing=up]
-item replace block ~-2 ~1 ~-2 container.13 with minecraft:written_book[written_book_content={title:'Junction Ledger',author:'Mara Bell',generation:0,pages:['The coordinates on the route sheet describe a place that is not present in any survey grid. The railway points toward it, but every map calls that square empty.','The first map has ten marks. The second has ten more, all below ground. A third page appeared in the case this morning. It lists places we have not built yet.','Whatever you do at the crossroads, DONT turn left. I have written it exactly as it appeared in the receiver. The ink was dry before I opened the book.']}] 1
+item replace block ~-2 ~1 ~-2 container.13 with minecraft:written_book[written_book_content={title:'Junction Ledger',author:'Mara Bell',generation:0,pages:['The numbers on the route sheet point to a place. No survey map shows it. The railway points toward it, but every map calls that square empty.','The first map has ten marks. The second has ten more, all below ground. A third page appeared in the case this morning. It lists places we have not built yet.','Whatever you do at the crossroads, DONT turn left. I copied the words from the receiver. The ink was dry before I opened the book.']}] 1
 setblock ~-7 ~4 ~-2 minecraft:polished_blackstone_bricks
 setblock ~-7 ~5 ~-2 minecraft:lantern[hanging=false]
 setblock ~7 ~4 ~2 minecraft:polished_blackstone_bricks
@@ -175,3 +178,5 @@ fill ~-8 ~4 ~6 ~-4 ~4 ~6 minecraft:spruce_log[axis=x]
 setblock ~-8 ~1 ~6 minecraft:lantern[hanging=false]
 setblock ~-4 ~1 ~6 minecraft:lantern[hanging=false]
 fill ~-7 ~0 ~6 ~-5 ~0 ~6 minecraft:cut_copper
+function quiet_trace:sites/crossroads/signal_gallery
+function quiet_trace:sites/crossroads/seal_return

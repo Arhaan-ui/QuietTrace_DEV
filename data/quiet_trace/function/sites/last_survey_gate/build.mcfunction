@@ -101,10 +101,11 @@ fill ~-17 ~-6 ~15 ~17 ~-6 ~15 minecraft:deepslate_bricks
 fill ~-17 ~-6 ~17 ~17 ~-6 ~17 minecraft:deepslate_bricks
 # The surface-side journal is a separate clue before the players enter the final chamber.
 setblock ~-28 ~1 ~-18 minecraft:barrel[facing=up]
-item replace block ~-28 ~1 ~-18 container.13 with minecraft:written_book[written_book_content={"title":"The Last Survey","author":"Mara Bell","generation":0,"pages":["Register the four signatures on the court levers. Stamp the south desk. When all 28 records are in, take the copper stair down and press the receiver once.","We tested the line with the last space open. The four traces ended. Nothing else was assigned. Vale asked me to witness it.","I signed as a witness. I have no test left that proves which of us wrote this."]}] 1
+item replace block ~-28 ~1 ~-18 container.13 with minecraft:written_book[written_book_content={"title":"The Last Survey","author":"Mara Bell","generation":0,"pages":["Use the four court levers. Press the south desk key. When all 28 records are in, go down the copper stair. Press the receiver once.","We tested the line with the last space open. The four traces ended. Nothing else was assigned. Vale asked me to witness it.","I signed as a witness. I have no test left that proves which of us wrote this."]}] 1
 setblock ~-32 ~0 ~-20 minecraft:polished_blackstone_bricks
 setblock ~-32 ~1 ~-20 minecraft:lantern[hanging=false]
 setblock ~32 ~0 ~20 minecraft:polished_blackstone_bricks
 setblock ~32 ~1 ~20 minecraft:lantern[hanging=false]
 
 function quiet_trace:sites/last_survey_gate/circulation
+function quiet_trace:sites/last_survey_gate/witness_arcade
