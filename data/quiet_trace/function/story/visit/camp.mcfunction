@@ -1,5 +1,5 @@
+execute unless score #v8 qt matches 1.. run scoreboard players add #visits qt 1
 scoreboard players set #v8 qt 1
-scoreboard players add #visits qt 1
 execute store result score #story_audio_roll qt run random value 1..4
 execute if score #story_audio_roll qt matches 1 run playsound minecraft:block.amethyst_block.chime block @a[gamemode=survival,distance=..34] ~ ~2 ~ 0.16 0.54
 execute if score #story_audio_roll qt matches 2 run playsound minecraft:block.iron_trapdoor.close block @a[gamemode=survival,distance=..34] ~ ~2 ~ 0.16 0.72
