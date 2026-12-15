@@ -83,7 +83,7 @@ setblock ~-3 ~2 ~11 minecraft:lectern[facing=east,has_book=false]
 setblock ~3 ~2 ~11 minecraft:barrel[facing=up]
 setblock ~0 ~2 ~11 minecraft:stone_button[face=floor,facing=north,powered=false]
 item replace block ~3 ~2 ~11 container.12 with minecraft:minecart 1
-item replace block ~3 ~2 ~11 container.13 with minecraft:written_book[written_book_content={title:'Unlisted Timetable',author:'Ilyan Rook',generation:0,pages:['The timetable lists one arrival from a station with no code. The time is eleven minutes before the railway was laid. No engine number is shown, only the word RETURN.','The north platform was wet. The south platform was dry. The track between them held no water, but the wall carried a watermark at shoulder height. It looked like the line of a tide, not a leak.','Take the minecart and ride west-to-east across the three detector marks. The sequence is a record of something passing, not proof that a train was present. Press the ticket key after the third mark.']}] 1
+item replace block ~3 ~2 ~11 container.13 with minecraft:written_book[written_book_content={"title":"Unlisted Timetable","author":"Ilyan Rook","generation":0,"pages":["Send the cart east from the west end. Check three plates, then use the ticket key. Take the line on to Flood Gauge Hall.","The wet ticket came out dry. I pressed it to my sleeve. Now my sleeve has a dry patch the shape of a hand."]}] 1
 # Old station clocks are fixed to full columns, with a continuous beam above.
 fill ~-22 ~1 ~-17 ~-22 ~8 ~-17 minecraft:dark_oak_log[axis=y]
 fill ~22 ~1 ~-17 ~22 ~8 ~-17 minecraft:dark_oak_log[axis=y]

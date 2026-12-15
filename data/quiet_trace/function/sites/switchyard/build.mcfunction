@@ -91,3 +91,12 @@ fill ~23 ~4 ~3 ~35 ~4 ~5 minecraft:deepslate_tiles
 fill ~35 ~1 ~3 ~35 ~3 ~5 minecraft:deepslate_bricks
 setblock ~33 ~1 ~4 minecraft:barrel[facing=up]
 item replace block ~33 ~1 ~4 container.13 with minecraft:written_book[written_book_content={title:'Signal-Lock Slip',author:'Ilyan Rook',generation:0,pages:['The centre track is the only route that carries a return. The outer tracks stop at their buffers. Do not lay a fourth line, even if the sound seems to come from the empty groove.','The Carriage Hall is beyond the east cut. The timetable lists a destination called HOME. We searched every chart, including the duplicate set. There is no world with that name on the survey grid.','The note on the junction door says not to turn left. That instruction is not a route order. It is a warning copied from the other side.']}] 1
+
+# A signal desk between the sidings. The worn fourth slot has no contacts.
+fill ~-6 ~1 ~3 ~6 ~1 ~3 minecraft:polished_blackstone_bricks
+fill ~-6 ~2 ~3 ~6 ~2 ~3 minecraft:cut_copper
+fill ~-6 ~3 ~3 ~6 ~3 ~3 minecraft:deepslate_tiles
+setblock ~6 ~2 ~3 minecraft:chiseled_deepslate
+setblock ~-4 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
+setblock ~0 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
+setblock ~4 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]

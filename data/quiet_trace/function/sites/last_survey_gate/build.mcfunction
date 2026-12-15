@@ -82,13 +82,6 @@ fill ~-18 ~-6 ~30 ~18 ~-2 ~30 minecraft:deepslate_bricks
 fill ~-9 ~-6 ~-13 ~9 ~-3 ~-13 minecraft:tinted_glass
 fill ~-10 ~-7 ~-14 ~10 ~-2 ~-14 minecraft:polished_blackstone_bricks
 fill ~-8 ~-6 ~-12 ~8 ~-3 ~-12 minecraft:air
-# A broad supported stair descends from the court to the receiver room; each tread is a full stair block with a solid base.
-fill ~14 ~-6 ~10 ~17 ~-6 ~25 minecraft:cobbled_deepslate
-setblock ~16 ~-1 ~22 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-2 ~21 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-3 ~20 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-4 ~19 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-5 ~18 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
 # The dedicated finale receiver is three blocks below the surface marker so finale functions align to this room.
 summon minecraft:marker ~ ~-3 ~ {Tags:["qt_final_receiver"]}
 # Receiver button sits on a raised plinth at the exact coordinate used by the existing finale activation function.
@@ -102,27 +95,16 @@ setblock ~0 ~-5 ~16 minecraft:iron_door[facing=north,half=upper,hinge=left,open=
 setblock ~0 ~-6 ~23 minecraft:polished_blackstone_bricks
 setblock ~0 ~-5 ~23 minecraft:barrel[facing=up]
 # Inner receiver wall; the final door is installed in its exact central opening.
-fill ~-17 ~-6 ~16 ~-1 ~-2 ~16 minecraft:deepslate_bricks
-fill ~1 ~-6 ~16 ~17 ~-2 ~16 minecraft:deepslate_bricks
+fill ~-17 ~-6 ~16 ~-1 ~-1 ~16 minecraft:deepslate_bricks
+fill ~1 ~-6 ~16 ~17 ~-1 ~16 minecraft:deepslate_bricks
 fill ~-17 ~-6 ~15 ~17 ~-6 ~15 minecraft:deepslate_bricks
 fill ~-17 ~-6 ~17 ~17 ~-6 ~17 minecraft:deepslate_bricks
-# Stairwell opening through the ceiling beside the east wall; individual treads are fully supported.
-fill ~14 ~-6 ~20 ~18 ~0 ~24 minecraft:air
-fill ~15 ~-7 ~18 ~17 ~-7 ~24 minecraft:cobbled_deepslate
-setblock ~16 ~-1 ~22 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-2 ~21 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-3 ~20 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-4 ~19 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-5 ~18 minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
-setblock ~16 ~-2 ~22 minecraft:polished_deepslate
-setblock ~16 ~-3 ~21 minecraft:polished_deepslate
-setblock ~16 ~-4 ~20 minecraft:polished_deepslate
-setblock ~16 ~-5 ~19 minecraft:polished_deepslate
-setblock ~16 ~-6 ~18 minecraft:polished_deepslate
 # The surface-side journal is a separate clue before the players enter the final chamber.
 setblock ~-28 ~1 ~-18 minecraft:barrel[facing=up]
-item replace block ~-28 ~1 ~-18 container.13 with minecraft:written_book[written_book_content={title:'The Last Survey',author:'Mara Bell',generation:0,pages:['The Gate was built for four signatures. The fifth space is not a chair, not a console and not a name. It is a blank coordinate where the map folds in on itself.','We found the same gate in the copied record. Its date is older than the first survey. The figure behind the glass was present in both records, but neither record calls it a person.','Record the four surveyors at the surface consoles. Then go below and press the receiver once. It will not ask for a fifth signature. It will answer the blank line.']}] 1
+item replace block ~-28 ~1 ~-18 container.13 with minecraft:written_book[written_book_content={"title":"The Last Survey","author":"Mara Bell","generation":0,"pages":["Register the four signatures on the court levers. Stamp the south desk. When all 28 records are in, take the copper stair down and press the receiver once.","We tested the line with the last space open. The four traces ended. Nothing else was assigned. Vale asked me to witness it.","I signed as a witness. I have no test left that proves which of us wrote this."]}] 1
 setblock ~-32 ~0 ~-20 minecraft:polished_blackstone_bricks
 setblock ~-32 ~1 ~-20 minecraft:lantern[hanging=false]
 setblock ~32 ~0 ~20 minecraft:polished_blackstone_bricks
 setblock ~32 ~1 ~20 minecraft:lantern[hanging=false]
+
+function quiet_trace:sites/last_survey_gate/circulation

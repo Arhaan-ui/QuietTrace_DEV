@@ -28,7 +28,7 @@ fill ~-12 ~2 ~-10 ~-12 ~4 ~-6 minecraft:tinted_glass
 setblock ~-16 ~1 ~-9 minecraft:cartography_table
 setblock ~-15 ~1 ~-9 minecraft:lectern[facing=west,has_book=false]
 setblock ~-18 ~1 ~-5 minecraft:barrel[facing=up]
-item replace block ~-18 ~1 ~-5 container.13 with minecraft:written_book[written_book_content={title:'Signal Laboratory Record',author:'Ada Dyer',generation:0,pages:['The receiver has no aerial. The cable ends at the west wall, yet it records three pulses from beyond the eastern ridge. The first is short, the second held, the third long.','We searched for the source for eleven days. It is not another country or a second dimension marked on any chart. It arrives from a place with no world coordinates. The receiver calls it the Hollow, but the Hollow does not appear on any map.','Set the three keys in order: short, medium, long. Wait for each lamp to settle before the next key, then confirm the full sequence. The signal answers in the same hand as the original survey register.']}] 1
+item replace block ~-18 ~1 ~-5 container.13 with minecraft:written_book[written_book_content={"title":"Signal Laboratory Record","author":"Ada Dyer","generation":0,"pages":["Press short, medium, long. Check the lamps. Use the last key to confirm. If they go dark, start again at short.","I tapped our kitchen knock with the last key. Mara opened the door before I could tell her what it meant."]}] 1
 
 # Three control plinths and the confirmation pedestal. Every key has solid support below.
 fill ~-11 ~0 ~7 ~-5 ~0 ~11 minecraft:polished_blackstone_bricks
@@ -51,9 +51,9 @@ fill ~11 ~1 ~-12 ~20 ~7 ~-4 minecraft:deepslate_bricks hollow
 fill ~12 ~7 ~-11 ~19 ~7 ~-5 minecraft:deepslate_tiles
 fill ~11 ~2 ~-10 ~11 ~4 ~-6 minecraft:tinted_glass
 setblock ~14 ~1 ~-8 minecraft:amethyst_block
-setblock ~15 ~1 ~-8 minecraft:sculk_sensor[sculk_sensor_phase=inactive,power=0,waterlogged=false]
+setblock ~15 ~1 ~-8 minecraft:sculk
 setblock ~16 ~1 ~-8 minecraft:amethyst_block
-setblock ~17 ~1 ~-8 minecraft:note_block[instrument=basedrum,note=4,powered=false]
+setblock ~17 ~1 ~-8 minecraft:chiseled_copper
 
 # Roof-mounted lanterns are attached directly to a full beam.
 setblock ~-17 ~9 ~0 minecraft:lantern[hanging=true]
@@ -61,7 +61,7 @@ setblock ~17 ~9 ~0 minecraft:lantern[hanging=true]
 
 # Journal locker and a sealed reference drawer.
 setblock ~-18 ~1 ~13 minecraft:barrel[facing=up]
-item replace block ~-18 ~1 ~13 container.13 with minecraft:written_book[written_book_content={title:'Receiver Calibration',author:'Mara Bell',generation:0,pages:['The first pulse came from the tower. The second arrived from Line Zero. The third was heard at the empty platform. All three were recorded before we sent them.','The receiver has learned the four names on our survey list. It repeats them in order. After the fourth name there is a pause. The fifth pulse is not a name; it is the sound of the map folding from its far edge.','The signal is not a message from a person. It is a return from a place that the atlas cannot contain. The route beyond this room is still underground.']}] 1
+item replace block ~-18 ~1 ~13 container.13 with minecraft:written_book[written_book_content={"title":"Receiver Calibration","author":"Mara Bell","generation":0,"pages":["Control. I have never been in Ada's kitchen. I knew the knock. I also knew the step inside was loose.","I went to the Infirmary to ask her about the step. I did not tell her which foot I had put through it."]}] 1
 
 # Main line: supported floor, rail, continuous walls and a complete lintelled roof.
 fill ~-48 ~0 ~-3 ~48 ~0 ~3 minecraft:polished_deepslate

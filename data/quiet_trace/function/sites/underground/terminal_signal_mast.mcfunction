@@ -24,4 +24,8 @@ fill ~11 ~-1 ~-9 ~13 ~-1 ~-1 minecraft:polished_andesite
 # The lift opens onto a short stone landing; players walk to the uninterrupted east-west through-line.
 setblock ~10 ~0 ~-11 minecraft:polished_blackstone_bricks
 setblock ~10 ~1 ~-11 minecraft:lantern[hanging=false]
+fill ~9 ~-1 ~-18 ~15 ~-1 ~-4 minecraft:polished_deepslate
+execute if block ~11 ~0 ~-18 minecraft:iron_trapdoor run setblock ~11 ~-1 ~-18 minecraft:ladder[facing=south]
+fill ~11 ~0 ~-17 ~13 ~1 ~-4 minecraft:air
+fill ~11 ~0 ~-3 ~13 ~2 ~-3 minecraft:air
 summon minecraft:marker ~ ~ ~ {Tags:["qt_surface_return"]}

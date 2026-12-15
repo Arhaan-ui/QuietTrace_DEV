@@ -142,3 +142,13 @@ execute unless score #last_gate_se qt matches 0.. run scoreboard players set #la
 
 
 function quiet_trace:lifecycle/load
+
+# Disarm stale transfers and gauge cycles without altering visits or the passenger generation.
+execute unless data storage quiet_trace:state {lift_objective:1b} run scoreboard objectives add qt_lift_session dummy
+data modify storage quiet_trace:state lift_objective set value 1b
+scoreboard players set #lift_phase qt 0
+scoreboard players add #fg_epoch qt 1
+
+# Existing operators must review older Listening and Laboratory acoustic exhibits once.
+execute unless data storage quiet_trace:state {acoustic_exhibits_review:1b} if score #installed qt matches 1 run scoreboard players set #legacy_audio_reviewed qt 0
+data modify storage quiet_trace:state acoustic_exhibits_review set value 1b

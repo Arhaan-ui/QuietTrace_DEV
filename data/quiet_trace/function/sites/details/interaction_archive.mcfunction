@@ -23,4 +23,9 @@ setblock ~-3 ~-7 ~18 minecraft:iron_chain[axis=y]
 setblock ~3 ~-7 ~18 minecraft:iron_chain[axis=y]
 setblock ~-3 ~-8 ~18 minecraft:soul_lantern[hanging=true]
 setblock ~3 ~-8 ~18 minecraft:soul_lantern[hanging=true]
-item replace block ~0 ~-12 ~19 container.13 with minecraft:written_book[written_book_content={title:'Copy Bay Index',author:'E. Vale',generation:0,pages:['This room was not on the first floor plan. The archive index refers to it anyway. The shelves are reversed, but the number of boxes is the same.','The index is dated before the building. The copy did not appear after the records were written; the records already describe a room that had not yet been made.','The Listening Place is the last receiver. The four notes are evidence of four people, not an invitation to fill the blank fifth line.']}] 1
+item replace block ~0 ~-12 ~19 container.13 with minecraft:written_book[written_book_content={"title":"Copy Bay Index","author":"E. Vale","generation":0,"pages":["Both cards list this room. Neither plan has a door. I asked Bell to mark the door on her copy only.","When she came back, the other card was still warm. It gave the width of the opening to the inch. We had only measured one hinge.","Send the two cards to Listening Place for comparison. Do not label either one first."]}] 1
+
+fill ~-1 ~-12 ~7 ~1 ~-10 ~8 minecraft:air
+fill ~-1 ~-13 ~7 ~1 ~-13 ~9 minecraft:polished_deepslate
+setblock ~0 ~-12 ~8 minecraft:polished_deepslate_stairs[facing=south]
+setblock ~0 ~-12 ~17 minecraft:polished_deepslate_stairs[facing=north]

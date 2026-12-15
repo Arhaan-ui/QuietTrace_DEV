@@ -75,7 +75,7 @@ setblock ~0 ~1 ~0 minecraft:lectern[facing=north,has_book=false]
 fill ~-2 ~1 ~13 ~2 ~1 ~15 minecraft:cut_copper
 setblock ~0 ~2 ~14 minecraft:stone_button[face=floor,facing=north,powered=false]
 setblock ~-23 ~1 ~-16 minecraft:barrel[facing=up]
-item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={title:'The Fifth Ledger',author:'Mara Bell',generation:0,pages:['The first four entries carry our handwriting. The fifth carries the same handwriting, but the ink is older than the paper. It contains no name, only a coordinate that cannot be plotted.','We searched the coordinate in every atlas. It is not beyond the border, under the sea or between dimensions marked on our chart. The maps omit the place while repeatedly recording its outline.','Record the four surveyors separately. Leave the fifth recess empty. The ledger does not require a fifth person to prove that the missing world is there.']}] 1
+item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={"title":"The Fifth Ledger","author":"Mara Bell","generation":0,"pages":["Press the four index keys, then the recorder. Leave the blank recess clear.","I counted people. Four. I counted places the register can put a name. Five. The last place has no name of its own.","When I hold my chart over it, it takes my corrections. With Ada's chart it takes hers. We have stopped using that page as a blotter."]}] 1
 # Four suspended acoustic panels are held by chain runs anchored into the roof beams.
 fill ~-18 ~10 ~-6 ~-18 ~10 ~6 minecraft:spruce_log[axis=z]
 fill ~18 ~10 ~-6 ~18 ~10 ~6 minecraft:spruce_log[axis=z]

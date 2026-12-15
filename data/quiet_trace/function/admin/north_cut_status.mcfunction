@@ -1,0 +1,1 @@
+tellraw @s [{text:"North Cut layout "},{nbt:"candidate",storage:"quiet_trace:north_cut"},{text:" / status "},{score:{name:"#nc_state",objective:"qt"}},{text:" / attempt "},{score:{name:"#nc_try",objective:"qt"}}]

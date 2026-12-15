@@ -1,3 +1,4 @@
+execute if score #nc_enabled qt matches 1 run return run function quiet_trace:geography/north_cut/start
 execute if score #conflict_6 qt matches 1 run return 0
 # Dry-land only placement. If every candidate is water, do not create a floating structure.
 execute positioned ~2212 ~ ~824 run forceload add ~-64 ~-64 ~63 ~63

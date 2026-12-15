@@ -82,7 +82,7 @@ fill ~-2 ~1 ~13 ~2 ~1 ~15 minecraft:cut_copper
 setblock ~0 ~2 ~14 minecraft:stone_button[face=floor,facing=north,powered=false]
 # The treatment chart cabinet has the journal in slot 13 and an empty fifth drawer.
 setblock ~-23 ~1 ~-16 minecraft:barrel[facing=up]
-item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={title:'Infirmary Register',author:'Ada Dyer',generation:0,pages:['Four patients were brought in from the eastern line. Each described the same coastline beyond the ridge. None of the charts in the map room contains that coast. All four patients used the same phrase: “the world on the other side of the paper.”','The empty fifth cot was never assigned. It was made up every morning, although no order for the linen appears in the stores ledger. The nurse wrote four names and then left a full line blank.','Record the four bedside charts in any order, then press the recorder key. The fifth line is not a patient entry. It is a place that the maps cannot locate.']}] 1
+item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={"title":"Infirmary Register","author":"Ada Dyer","generation":0,"pages":["Read all four bedside charts with their keys. Then press the recorder. Keep the unused cot clear.","Mara told me which step. Right foot, exactly as I remember it. I have never seen her at our house. This morning I could draw her place at the table."]}] 1
 # Four low lanterns have full-block plinths; ceiling chains connect to the roof beams.
 setblock ~-12 ~1 ~-14 minecraft:polished_deepslate
 setblock ~-12 ~2 ~-14 minecraft:lantern[hanging=false]

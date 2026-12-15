@@ -90,6 +90,8 @@ fill ~8 ~1 ~-14 ~16 ~1 ~-14 minecraft:polished_blackstone_bricks
 fill ~8 ~1 ~-22 ~16 ~1 ~-22 minecraft:polished_blackstone_bricks
 # Journal explains why the last underground record points upward.
 setblock ~-23 ~1 ~-16 minecraft:barrel[facing=up]
-item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={title:'Last Underground Timetable',author:'Ilyan Rook',generation:0,pages:['The underground register ends here. The timetable does not. Its final station has no name and no surface coordinate, but the return shaft has been built to a mark the compass refuses to show.','Four departure levers correspond to the four surveyors. The empty fifth line is not a fifth passenger. It is an address: a place that appears only when the four marks are aligned.','Set all four departure positions, then press the departure key. The upper hatch is already unlocked. The marker above it is not a destination; it is a direction.']}] 1
+item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={"title":"Last Underground Timetable","author":"Ilyan Rook","generation":0,"pages":["Set all four departure levers. Press the south key. Climb the ladder in the northeast shaft and take the surface line.","I wanted the last contact closed so we could trace a way home. I see now what happens when the machine has to choose who gets the ticket.","I took the bridge out myself. I made Vale watch me do it. I am writing this down because he remembers doing it for me."]}] 1
 setblock ~-12 ~10 ~-14 minecraft:lantern[hanging=true]
 setblock ~12 ~10 ~14 minecraft:lantern[hanging=true]
+
+function quiet_trace:sites/last_underground_terminus/circulation

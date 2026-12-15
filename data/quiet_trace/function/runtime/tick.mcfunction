@@ -11,3 +11,8 @@ execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_fina
 execute if score #installed qt matches 1 if score #ending qt matches 0 as @e[type=minecraft:marker,tag=qt_final_receiver,limit=1] at @s if block ~ ~-1 ~3 minecraft:stone_button[powered=true] if score #final_button_latch qt matches 0 run function quiet_trace:story/finale/request
 
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_quarry] at @s if entity @a[gamemode=survival,distance=..48] run function quiet_trace:encounter/line_tick
+
+# Dedicated encounter controllers must also see an empty site for recovery.
+execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_pressure_plant] at @s run function quiet_trace:encounter/pressure/tick
+execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_lift_works] at @s run function quiet_trace:encounter/lift/tick
+execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_flood_works] at @s run function quiet_trace:encounter/flood/tick

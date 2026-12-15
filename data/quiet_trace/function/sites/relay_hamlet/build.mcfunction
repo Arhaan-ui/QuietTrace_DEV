@@ -102,7 +102,9 @@ setblock ~-22 ~1 ~4 minecraft:water_cauldron[level=3]
 setblock ~-29 ~1 ~1 minecraft:barrel[facing=up]
 # Community journal: all three houses record the same uncharted signal from a place with no coordinates.
 setblock ~-23 ~1 ~-15 minecraft:barrel[facing=up]
-item replace block ~-23 ~1 ~-15 container.13 with minecraft:written_book[written_book_content={title:'Relay Hamlet Register',author:'Mara Bell',generation:0,pages:['The hamlet was built to maintain the line and shelter the four surveyors during the surface return. Each house kept one receiver. All three receivers registered the same reply at once, although no wire joins the houses.','The reply named the street, the houses and the people inside them. It described the hamlet as if it had been built somewhere else long before this one. Its final line read: “This settlement is a copy of a place that has not yet been made.”','Activate the three house keys, then press the central bell post. The relay gate will open. The fourth signal remains ours; the fifth has no sender.']}] 1
+item replace block ~-23 ~1 ~-15 container.13 with minecraft:written_book[written_book_content={"title":"Relay Hamlet Register","author":"Mara Bell","generation":0,"pages":["Try the key in each of the three houses, then press the bell post in the square.","First house, the knock. Second, the latch. Third, a chair pulled out for me. I stayed outside. I knew which chair."]}] 1
 # A gravel path joins the houses but stays outside the railway corridor.
 fill ~-8 ~0 ~-4 ~8 ~0 ~-4 minecraft:gravel
 fill ~-8 ~0 ~-3 ~8 ~0 ~-3 minecraft:gravel
+
+function quiet_trace:sites/relay_hamlet/approach

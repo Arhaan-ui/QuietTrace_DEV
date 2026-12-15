@@ -7,7 +7,8 @@ function quiet_trace:sites/underground/entry
 execute positioned ~ ~-40 ~ run function quiet_trace:sites/underground/cavern
 execute positioned ~ ~-40 ~ run function quiet_trace:sites/flood_gauge_hall/build
 execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_flood_gauge_hall,distance=..2,limit=1] run scoreboard players set #placed_25 qt 1
-forceload remove ~-32 ~-56 ~32 ~56
+forceload remove ~-48 ~-32 ~48 ~32
+forceload remove ~-8 ~-56 ~8 ~-28
 execute positioned ~ ~-40 ~ if score #placed_25 qt matches 1.. if score #candidate_distance qt matches 800 run function quiet_trace:rail/link/flood_gauge_800
 execute positioned ~ ~-40 ~ if score #placed_25 qt matches 1.. if score #candidate_distance qt matches 928 run function quiet_trace:rail/link/flood_gauge_928
 execute positioned ~ ~-40 ~ if score #placed_25 qt matches 1.. if score #candidate_distance qt matches 1056 run function quiet_trace:rail/link/flood_gauge_1056

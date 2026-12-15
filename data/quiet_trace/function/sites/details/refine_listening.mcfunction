@@ -23,8 +23,8 @@ fill ~-5 ~-15 ~4 ~-3 ~-15 ~4 minecraft:oxidized_cut_copper
 fill ~3 ~-15 ~-4 ~5 ~-15 ~-4 minecraft:oxidized_cut_copper
 setblock ~-4 ~-14 ~4 minecraft:lightning_rod[facing=up,waterlogged=false]
 setblock ~4 ~-14 ~-4 minecraft:lightning_rod[facing=up,waterlogged=false]
-setblock ~-2 ~-15 ~5 minecraft:note_block[instrument=harp,note=4,powered=false]
-setblock ~2 ~-15 ~-5 minecraft:note_block[instrument=harp,note=7,powered=false]
+setblock ~-2 ~-15 ~5 minecraft:chiseled_copper
+setblock ~2 ~-15 ~-5 minecraft:chiseled_copper
 # Receiver pedestal and single physical action. It is not a vote: every playthrough has the same solution.
 setblock ~0 ~-16 ~4 minecraft:polished_blackstone_bricks
 setblock ~0 ~-15 ~4 minecraft:polished_blackstone_bricks

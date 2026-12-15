@@ -90,6 +90,7 @@ scoreboard players set #v18 qt 0
 scoreboard players set #v19 qt 0
 scoreboard players set #car_step qt 0
 scoreboard players set #lift_arrived qt 0
+scoreboard players set #lift_phase qt 0
 scoreboard players set #signal_step qt 0
 scoreboard players set #signal_valid qt 0
 scoreboard players set #signal_a_latch qt 0

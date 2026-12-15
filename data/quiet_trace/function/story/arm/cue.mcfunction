@@ -13,9 +13,9 @@ execute if score #roll qt matches 7 facing entity @e[type=minecraft:marker,tag=q
 
 # One randomized breadcrumb per cue, placed only on a dry supported heightmap surface.
 execute store result score #crumbroll qt run random value 1..3
-execute if score #crumbroll qt matches 1 facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^1 ^ ^26 positioned over motion_blocking_no_leaves if block ~ ~ ~ air unless block ~ ~-1 ~ air unless block ~ ~-1 ~ minecraft:water unless block ~ ~-1 ~ minecraft:lava run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
-execute if score #crumbroll qt matches 2 facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^-2 ^ ^34 positioned over motion_blocking_no_leaves if block ~ ~ ~ air unless block ~ ~-1 ~ air unless block ~ ~-1 ~ minecraft:water unless block ~ ~-1 ~ minecraft:lava run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
-execute if score #crumbroll qt matches 3 facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^2 ^ ^42 positioned over motion_blocking_no_leaves if block ~ ~ ~ air unless block ~ ~-1 ~ air unless block ~ ~-1 ~ minecraft:water unless block ~ ~-1 ~ minecraft:lava run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
+execute if score #crumbroll qt matches 1 facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^1 ^ ^26 positioned over motion_blocking_no_leaves if block ~ ~ ~ air if block ~ ~-1 ~ #quiet_trace:trail_ground run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
+execute if score #crumbroll qt matches 2 facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^-2 ^ ^34 positioned over motion_blocking_no_leaves if block ~ ~ ~ air if block ~ ~-1 ~ #quiet_trace:trail_ground run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
+execute if score #crumbroll qt matches 3 facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^2 ^ ^42 positioned over motion_blocking_no_leaves if block ~ ~ ~ air if block ~ ~-1 ~ #quiet_trace:trail_ground run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
 
 # The closer the group gets to camp, the shorter the randomized silence between clues.
 execute if entity @e[type=minecraft:marker,tag=qt_first_camp,distance=..64] store result score #guidecd qt run random value 22..44

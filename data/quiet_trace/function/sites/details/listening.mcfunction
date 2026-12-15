@@ -13,10 +13,10 @@ fill ~-7 ~-16 ~-7 ~7 ~-16 ~7 minecraft:gray_carpet
 fill ~-2 ~-15 ~-2 ~2 ~-15 ~2 minecraft:black_concrete
 fill ~-1 ~-14 ~-1 ~1 ~-14 ~1 minecraft:amethyst_block
 setblock ~0 ~-13 ~0 minecraft:lightning_rod[facing=up,waterlogged=false]
-setblock ~-6 ~-16 ~-6 minecraft:note_block[instrument=harp,note=12,powered=false]
-setblock ~6 ~-16 ~-6 minecraft:note_block[instrument=harp,note=12,powered=false]
-setblock ~-6 ~-16 ~6 minecraft:note_block[instrument=harp,note=12,powered=false]
-setblock ~6 ~-16 ~6 minecraft:note_block[instrument=harp,note=12,powered=false]
+setblock ~-6 ~-16 ~-6 minecraft:chiseled_copper
+setblock ~6 ~-16 ~-6 minecraft:chiseled_copper
+setblock ~-6 ~-16 ~6 minecraft:chiseled_copper
+setblock ~6 ~-16 ~6 minecraft:chiseled_copper
 fill ~-8 ~-14 ~-3 ~-6 ~-14 ~3 minecraft:dark_oak_slab[type=top]
 fill ~6 ~-14 ~-3 ~8 ~-14 ~3 minecraft:dark_oak_slab[type=top]
 fill ~-3 ~-14 ~6 ~3 ~-14 ~8 minecraft:dark_oak_slab[type=top]

@@ -5,7 +5,7 @@ execute if score #build_step qt matches 2 if score #early_ledger qt matches 1 un
 execute if score #build_step qt matches 3 if score #early_ledger qt matches 1 unless score #placed_3 qt matches 1.. run function quiet_trace:install/pause
 execute if score #build_step qt matches 4 unless score #placed_4 qt matches 1.. run function quiet_trace:install/pause
 execute if score #build_step qt matches 5 unless score #placed_5 qt matches 1.. run function quiet_trace:install/pause
-execute if score #build_step qt matches 6 unless score #placed_6 qt matches 1.. run function quiet_trace:install/pause
+execute if score #build_step qt matches 6 unless score #nc_state qt matches 1..2 unless score #placed_6 qt matches 1.. run function quiet_trace:install/pause
 execute if score #build_step qt matches 7 unless score #placed_7 qt matches 1.. run function quiet_trace:install/pause
 execute if score #build_step qt matches 8 unless score #placed_8 qt matches 1.. run function quiet_trace:install/pause
 execute if score #build_step qt matches 9 unless score #placed_9 qt matches 1.. run function quiet_trace:install/pause

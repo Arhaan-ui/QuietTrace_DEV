@@ -9,7 +9,8 @@ execute positioned ~ ~-40 ~ run function quiet_trace:sites/underground/cavern
 execute positioned ~ ~-40 ~ run function quiet_trace:sites/last_underground_terminus/build
 execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_last_underground_terminus,distance=..2,limit=1] run scoreboard players set #placed_27 qt 1
 # Surface-return beacon and datum marker; later finale sites start from surface height, not the -40 rail floor.
-forceload remove ~-32 ~-56 ~32 ~56
+forceload remove ~-48 ~-32 ~48 ~32
+forceload remove ~-8 ~-56 ~8 ~-28
 execute positioned ~ ~-40 ~ if score #placed_27 qt matches 1.. if score #candidate_distance qt matches 800 run function quiet_trace:rail/link/underground_terminus_800
 execute positioned ~ ~-40 ~ if score #placed_27 qt matches 1.. if score #candidate_distance qt matches 928 run function quiet_trace:rail/link/underground_terminus_928
 execute positioned ~ ~-40 ~ if score #placed_27 qt matches 1.. if score #candidate_distance qt matches 1056 run function quiet_trace:rail/link/underground_terminus_1056

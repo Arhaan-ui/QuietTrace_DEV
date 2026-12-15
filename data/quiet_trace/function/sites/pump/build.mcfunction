@@ -35,6 +35,6 @@ function quiet_trace:sites/details/ultra_pump
 function quiet_trace:sites/details/interaction_pump
 fill ~-4 ~-1 ~7 ~-4 ~0 ~7 minecraft:mossy_stone_bricks
 fill ~4 ~-1 ~7 ~4 ~0 ~7 minecraft:mossy_stone_bricks
-item replace block ~-3 ~1 ~14 container.13 with minecraft:written_book[written_book_content={title:'Water Ledger',author:'Mara Bell',generation:0,pages:['The water rose while the wheel was still. I removed the belt, but the wheel turned by itself. The water level fell when I looked into it.','A second light shone below my lantern. It showed another room with the same shape. When I moved my lamp, the lower light did not move.','Larkfield Settlement lies east and south from this station. Look for the house that is not on the land plan. The two iron sluice handles above the north basin must both be switched on; one alone does nothing.']}] 1
+item replace block ~-3 ~1 ~14 container.13 with minecraft:written_book[written_book_content={"title":"Water Ledger","author":"Mara Bell","generation":0,"pages":["Stop the wheel. Put both north handles on. Look through the glass between the walks.","One light below when I arrived. Two after I drew the second in chalk. I rubbed it out. There are still two.","At Larkfield, look down the well before you look at the plan."]}] 1
 
 # Professionally finished architectural detailing.

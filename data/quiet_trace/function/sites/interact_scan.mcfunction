@@ -16,6 +16,9 @@ execute if entity @s[tag=qt_line_works] unless score #audio_owner qt matches 1 i
 execute if entity @s[tag=qt_quarry,tag=!qt_line_works] if block ~3 ~-2 ~-3 minecraft:stone_button[powered=true] unless block ~4 ~-3 ~-3 minecraft:iron_trapdoor[open=true] run function quiet_trace:story/interaction/quarry_hatch
 # 05 — Line Zero must be ridden west-to-east across all four detector plates. The fifth interval is intentionally empty.
 # Re-crossing the west plate restarts a partial attempt if the cart was turned around.
+execute if entity @s[tag=qt_pump] run function quiet_trace:encounter/sluice
+execute if entity @s[tag=qt_switchyard] run function quiet_trace:encounter/points
+execute if entity @s[tag=qt_relay_exchange] run function quiet_trace:encounter/relay
 # 06 — Both original sluice handles must be on together.
 execute if entity @s[tag=qt_pump] unless score #v6 qt matches 1.. if block ~-5 ~2 ~-7 minecraft:lever[powered=true] if block ~5 ~2 ~-7 minecraft:lever[powered=true] run function quiet_trace:story/interaction/pump
 # 07 — Press the floor key beside the well window to open the existing hidden duplicate room.
@@ -43,7 +46,7 @@ execute if entity @s[tag=qt_dormitory] unless score #v12 qt matches 1.. if block
 execute if entity @s[tag=qt_relay_exchange] unless score #v13 qt matches 1.. if block ~0 ~1 ~5 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/relay_exchange
 
 # 14 — Pressure Works: open all four valves, then press the recorder key.
-execute if entity @s[tag=qt_pressure_works] unless score #v14 qt matches 1.. if block ~-9 ~3 ~-6 minecraft:lever[powered=true] if block ~9 ~3 ~-6 minecraft:lever[powered=true] if block ~-9 ~3 ~6 minecraft:lever[powered=true] if block ~9 ~3 ~6 minecraft:lever[powered=true] if block ~0 ~1 ~4 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/pressure_works
+execute if entity @s[tag=qt_pressure_works,tag=!qt_pressure_plant] unless score #v14 qt matches 1.. if block ~-9 ~3 ~-6 minecraft:lever[powered=true] if block ~9 ~3 ~-6 minecraft:lever[powered=true] if block ~-9 ~3 ~6 minecraft:lever[powered=true] if block ~9 ~3 ~6 minecraft:lever[powered=true] if block ~0 ~1 ~4 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/pressure_works
 # 15 — Copy Vault: each key records independently; the fourth recorded key opens the gate.
 execute if entity @s[tag=qt_copy_vault] unless score #copy_a qt matches 1.. if block ~-6 ~1 ~-3 minecraft:stone_button[powered=true] run function quiet_trace:story/mechanism/copy_a
 execute if entity @s[tag=qt_copy_vault] unless score #copy_b qt matches 1.. if block ~6 ~1 ~-3 minecraft:stone_button[powered=true] run function quiet_trace:story/mechanism/copy_b
@@ -59,8 +62,8 @@ execute if entity @s[tag=qt_carriage_hall] run function quiet_trace:encounter/ca
 execute if entity @s[tag=qt_carriage_hall] if score #car_step qt matches 3 unless score #v17 qt matches 1.. if block ~0 ~1 ~13 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/carriage_hall
 
 # 18 — Freight Lift. Set both brake levers, press call, then press the arrival key after the car rises.
-execute if entity @s[tag=qt_freight_lift] unless score #lift_arrived qt matches 1.. if block ~-5 ~1 ~9 minecraft:lever[powered=true] if block ~25 ~16 ~-8 minecraft:lever[powered=true] if block ~0 ~1 ~9 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/freight_lift_call
-execute if entity @s[tag=qt_freight_lift] if score #lift_arrived qt matches 1 unless score #v18 qt matches 1.. if block ~18 ~17 ~-5 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/freight_lift_arrive
+execute if entity @s[tag=qt_freight_lift,tag=!qt_lift_works] unless score #lift_arrived qt matches 1.. if block ~-5 ~1 ~9 minecraft:lever[powered=true] if block ~25 ~16 ~-8 minecraft:lever[powered=true] if block ~0 ~1 ~9 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/freight_lift_call
+execute if entity @s[tag=qt_freight_lift,tag=!qt_lift_works] if score #lift_arrived qt matches 1 unless score #v18 qt matches 1.. if block ~18 ~17 ~-5 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/freight_lift_arrive
 
 # 19 — Signal Laboratory. Edge latches prevent one held button from repeating the same note.
 execute if entity @s[tag=qt_signal_lab] if block ~-8 ~1 ~9 minecraft:stone_button[powered=false] run scoreboard players set #signal_a_latch qt 0
@@ -74,7 +77,7 @@ execute if entity @s[tag=qt_signal_lab] if score #signal_step qt matches 3 unles
 execute if entity @s[tag=qt_signal_lab] if block ~0 ~1 ~13 minecraft:stone_button[powered=true] run scoreboard players set #signal_confirm_latch qt 1
 
 
-execute if entity @s[tag=qt_freight_lift] if score #lift_arrived qt matches 1 if block ~18 ~17 ~-6 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/freight_lift_return
+execute if entity @s[tag=qt_freight_lift,tag=!qt_lift_works] if score #lift_arrived qt matches 1 if block ~18 ~17 ~-6 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/freight_lift_return
 
 # 20 — Surveyor's Infirmary: four bedside charts in any order, then the recorder key.
 execute if entity @s[tag=qt_surveyor_infirmary] unless score #v20 qt matches 1.. unless score #infirmary_nw qt matches 1.. if block ~-12 ~2 ~-11 minecraft:stone_button[powered=true] run function quiet_trace:story/mechanism/infirmary_nw
@@ -88,11 +91,11 @@ execute if entity @s[tag=qt_false_platform] run function quiet_trace:encounter/f
 execute if entity @s[tag=qt_false_platform] if score #false_step qt matches 3 unless score #v21 qt matches 1.. if block ~0 ~2 ~11 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/false_platform
 
 # 22 — Flood Gauge Hall: operate all four dry valves before recording the zero reading.
-execute if entity @s[tag=qt_flood_gauge_hall] unless score #v22 qt matches 1.. unless score #flood_nw qt matches 1.. if block ~-12 ~2 ~-8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_nw
-execute if entity @s[tag=qt_flood_gauge_hall] unless score #v22 qt matches 1.. unless score #flood_ne qt matches 1.. if block ~12 ~2 ~-8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_ne
-execute if entity @s[tag=qt_flood_gauge_hall] unless score #v22 qt matches 1.. unless score #flood_sw qt matches 1.. if block ~-12 ~2 ~8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_sw
-execute if entity @s[tag=qt_flood_gauge_hall] unless score #v22 qt matches 1.. unless score #flood_se qt matches 1.. if block ~12 ~2 ~8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_se
-execute if entity @s[tag=qt_flood_gauge_hall] if score #flood_nw qt matches 1 if score #flood_ne qt matches 1 if score #flood_sw qt matches 1 if score #flood_se qt matches 1 unless score #v22 qt matches 1.. if block ~0 ~2 ~14 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/flood_gauge_hall
+execute if entity @s[tag=qt_flood_gauge_hall,tag=!qt_flood_works] unless score #v22 qt matches 1.. unless score #flood_nw qt matches 1.. if block ~-12 ~2 ~-8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_nw
+execute if entity @s[tag=qt_flood_gauge_hall,tag=!qt_flood_works] unless score #v22 qt matches 1.. unless score #flood_ne qt matches 1.. if block ~12 ~2 ~-8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_ne
+execute if entity @s[tag=qt_flood_gauge_hall,tag=!qt_flood_works] unless score #v22 qt matches 1.. unless score #flood_sw qt matches 1.. if block ~-12 ~2 ~8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_sw
+execute if entity @s[tag=qt_flood_gauge_hall,tag=!qt_flood_works] unless score #v22 qt matches 1.. unless score #flood_se qt matches 1.. if block ~12 ~2 ~8 minecraft:lever[powered=true] run function quiet_trace:story/mechanism/flood_se
+execute if entity @s[tag=qt_flood_gauge_hall,tag=!qt_flood_works] if score #flood_nw qt matches 1 if score #flood_ne qt matches 1 if score #flood_sw qt matches 1 if score #flood_se qt matches 1 unless score #v22 qt matches 1.. if block ~0 ~2 ~14 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/flood_gauge_hall
 
 # 23 — Fifth Ledger: record four indices in any order; the fifth recess is left empty.
 execute if entity @s[tag=qt_fifth_ledger] unless score #v23 qt matches 1.. unless score #ledger_nw qt matches 1.. if block ~-13 ~2 ~-4 minecraft:stone_button[powered=true] run function quiet_trace:story/mechanism/ledger_nw

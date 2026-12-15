@@ -21,10 +21,10 @@ setblock ~12 ~0 ~16 minecraft:iron_bars
 setblock ~13 ~0 ~16 minecraft:iron_bars
 
 # Sound blocks use the instrument implied by their actual support blocks: stone = bass drum, carpet = harp.
-setblock ~-6 ~-16 ~-6 minecraft:note_block[instrument=basedrum,note=12,powered=false]
-setblock ~6 ~-16 ~-6 minecraft:note_block[instrument=basedrum,note=12,powered=false]
-setblock ~-6 ~-16 ~6 minecraft:note_block[instrument=basedrum,note=12,powered=false]
-setblock ~6 ~-16 ~6 minecraft:note_block[instrument=basedrum,note=12,powered=false]
-setblock ~-2 ~-15 ~-8 minecraft:note_block[instrument=basedrum,note=2,powered=false]
-setblock ~2 ~-15 ~-8 minecraft:note_block[instrument=basedrum,note=5,powered=false]
-setblock ~-2 ~-15 ~5 minecraft:note_block[instrument=basedrum,note=4,powered=false]
+setblock ~-6 ~-16 ~-6 minecraft:chiseled_copper
+setblock ~6 ~-16 ~-6 minecraft:chiseled_copper
+setblock ~-6 ~-16 ~6 minecraft:chiseled_copper
+setblock ~6 ~-16 ~6 minecraft:chiseled_copper
+setblock ~-2 ~-15 ~-8 minecraft:chiseled_copper
+setblock ~2 ~-15 ~-8 minecraft:chiseled_copper
+setblock ~-2 ~-15 ~5 minecraft:chiseled_copper

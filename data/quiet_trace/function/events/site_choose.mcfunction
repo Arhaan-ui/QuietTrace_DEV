@@ -1,4 +1,17 @@
 execute if entity @s[tag=qt_line_works] run return run function quiet_trace:events/site/line_zero
+execute if entity @s[tag=qt_archive] run return run function quiet_trace:events/site/profile/archive
+execute if entity @s[tag=qt_listening] run return run function quiet_trace:events/site/profile/listening
+execute if entity @s[tag=qt_pump] run return run function quiet_trace:events/site/profile/pump
+execute if entity @s[tag=qt_settlement] run return run function quiet_trace:events/site/profile/settlement
+execute if entity @s[tag=qt_dormitory] run return run function quiet_trace:events/site/profile/dormitory
+execute if entity @s[tag=qt_carriage_hall] run return run function quiet_trace:events/site/profile/carriage_hall
+execute if entity @s[tag=qt_pressure_works] run return run function quiet_trace:events/site/profile/pressure_works
+execute if entity @s[tag=qt_freight_lift] run return run function quiet_trace:events/site/profile/freight_lift
+execute if entity @s[tag=qt_flood_gauge_hall] run return run function quiet_trace:events/site/profile/flood_gauge_hall
+execute if entity @s[tag=qt_last_underground_terminus] run return run function quiet_trace:events/site/profile/last_underground_terminus
+execute if entity @s[tag=qt_relay_hamlet] run return run function quiet_trace:events/site/profile/relay_hamlet
+execute if entity @s[tag=qt_mirror_observatory] run return run function quiet_trace:events/site/profile/mirror_observatory
+execute if entity @s[tag=qt_last_survey_gate] run return run function quiet_trace:events/site/profile/last_survey_gate
 # One site-local cue per event. Early survey sounds, deep-network response, and surface-return response are separate pools.
 execute if score #visits qt matches ..18 store result score #roll2 qt run random value 1..8
 execute if score #visits qt matches ..18 if score #roll2 qt matches 1 run function quiet_trace:events/site/steps
