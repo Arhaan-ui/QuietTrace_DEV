@@ -1,5 +1,16 @@
+execute unless score #install_paused qt matches 1 run return 0
+function quiet_trace:install/check_order
+execute if score #order_conflict qt matches 1 run tellraw @a[tag=qt_installer] {text:"A missing stage precedes a placed stage. Inspect and reconcile the existing route manually before retrying.",color:"red"}
+execute if score #order_conflict qt matches 1 run return 0
+execute if score #route_reconcile_required qt matches 1 run tellraw @a[tag=qt_installer] {text:"Confirm the inspected route index with quiet_trace:admin/confirm_route_state before retrying.",color:"red"}
+execute if score #route_reconcile_required qt matches 1 run return 0
 # Retry exactly one earliest missing progressive site per invocation.
+execute if score #early_ledger qt matches 1 unless score #opening_ready qt matches 1 run tellraw @a[tag=qt_installer] {text:"Inspect the opening camp, then run quiet_trace:admin/check_opening there to confirm it.",color:"red"}
+execute if score #early_ledger qt matches 1 unless score #opening_ready qt matches 1 run return 0
 scoreboard players set #retry_done qt 0
+execute if score #early_ledger qt matches 1 if score #retry_done qt matches 0 unless score #placed_1 qt matches 1.. run function quiet_trace:admin/retry_site_1
+execute if score #early_ledger qt matches 1 if score #retry_done qt matches 0 unless score #placed_2 qt matches 1.. run function quiet_trace:admin/retry_site_2
+execute if score #early_ledger qt matches 1 if score #retry_done qt matches 0 unless score #placed_3 qt matches 1.. run function quiet_trace:admin/retry_site_3
 execute if score #retry_done qt matches 0 unless score #placed_4 qt matches 1.. run function quiet_trace:admin/retry_site_4
 execute if score #retry_done qt matches 0 unless score #placed_5 qt matches 1.. run function quiet_trace:admin/retry_site_5
 execute if score #retry_done qt matches 0 unless score #placed_6 qt matches 1.. run function quiet_trace:admin/retry_site_6

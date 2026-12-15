@@ -1,3 +1,6 @@
+execute if score #placed_26 qt matches 1.. run return 0
+execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_fifth_ledger,distance=..2,limit=1] run scoreboard players set #conflict_26 qt 1
+execute if score #conflict_26 qt matches 1 run return 0
 # FIFTH_LEDGER: use the candidate ticket for the local build, then load only the long rail corridor.
 function quiet_trace:install/clear_underground_entrance
 function quiet_trace:sites/underground/entry

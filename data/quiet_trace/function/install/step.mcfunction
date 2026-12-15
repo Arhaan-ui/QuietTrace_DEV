@@ -1,7 +1,7 @@
+execute unless score #install_pending qt matches 1 run return 0
 # Staged route construction. First camp and survey case are built immediately in install/begin.
 scoreboard players add #build_step qt 1
-scoreboard players set #build_delay qt 1
-execute if score #build_step qt matches 1 run function quiet_trace:install/prepare
+scoreboard players set #build_delay qt 20
 execute if score #build_step qt matches 1 run function quiet_trace:install/site/1
 execute if score #build_step qt matches 2 run function quiet_trace:install/site/2
 execute if score #build_step qt matches 3 run function quiet_trace:install/site/3
@@ -38,3 +38,4 @@ execute if score #build_step qt matches 29 as @e[type=minecraft:marker,tag=qt_re
 execute if score #build_step qt matches 30 as @e[type=minecraft:marker,tag=qt_relay_hamlet,limit=1] at @s run function quiet_trace:install/site/30
 execute if score #build_step qt matches 31 as @e[type=minecraft:marker,tag=qt_mirror_observatory,limit=1] at @s run function quiet_trace:install/site/31
 execute if score #build_step qt matches 32 run function quiet_trace:install/finish
+function quiet_trace:install/check_step

@@ -16,12 +16,12 @@ execute if entity @s[tag=qt_settlement] if block ~-12 ~1 ~-3 minecraft:oak_door 
 
 # The Archive and Listening Place use iron doors. Players cannot close those by hand,
 # so those two locations get a localized latch echo to investigate instead of an impossible task.
-execute if entity @s[tag=qt_archive] positioned ~ ~1 ~5 run playsound minecraft:block.iron_trapdoor.close block @a[gamemode=survival,distance=..30] ~ ~ ~ 0.18 0.58
+execute if entity @s[tag=qt_archive] positioned ~ ~1 ~5 run function quiet_trace:audio/dispatch {cue:"minecraft:block.iron_trapdoor.close voice @a[gamemode=survival,distance=..30] ~ ~ ~ 0.18 0.58",key:"13",targets:"@a[gamemode=survival,distance=..30]"}
 execute if entity @s[tag=qt_archive] positioned ~ ~1 ~5 run function quiet_trace:events/field/source_spawn
-execute if entity @s[tag=qt_listening] positioned ~ ~ ~5 run playsound minecraft:block.iron_trapdoor.close block @a[gamemode=survival,distance=..30] ~ ~ ~ 0.18 0.58
+execute if entity @s[tag=qt_listening] positioned ~ ~ ~5 run function quiet_trace:audio/dispatch {cue:"minecraft:block.iron_trapdoor.close voice @a[gamemode=survival,distance=..30] ~ ~ ~ 0.18 0.58",key:"13",targets:"@a[gamemode=survival,distance=..30]"}
 execute if entity @s[tag=qt_listening] positioned ~ ~ ~5 run function quiet_trace:events/field/source_spawn
 
 # All other site doors in this event are wooden and can be closed manually.
 execute unless entity @s[tag=qt_archive] unless entity @s[tag=qt_listening] run tag @s add qt_event_door
-execute unless entity @s[tag=qt_archive] unless entity @s[tag=qt_listening] run playsound minecraft:block.wooden_door.open block @a[gamemode=survival,distance=..30] ~ ~ ~ 0.28 0.68
+execute unless entity @s[tag=qt_archive] unless entity @s[tag=qt_listening] run function quiet_trace:audio/dispatch {cue:"minecraft:block.wooden_door.open voice @a[gamemode=survival,distance=..30] ~ ~ ~ 0.28 0.68",key:"31",targets:"@a[gamemode=survival,distance=..30]"}
 execute unless entity @s[tag=qt_archive] unless entity @s[tag=qt_listening] positioned ~3 ~2 ~-3 run function quiet_trace:events/field/source_spawn

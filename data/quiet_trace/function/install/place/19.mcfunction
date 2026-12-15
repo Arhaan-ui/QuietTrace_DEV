@@ -1,3 +1,6 @@
+execute if score #placed_19 qt matches 1.. run return 0
+execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_switchyard,distance=..2,limit=1] run scoreboard players set #conflict_19 qt 1
+execute if score #conflict_19 qt matches 1 run return 0
 # SWITCHYARD: connected station with validated rail datum and candidate-specific L-route tunnel.
 function quiet_trace:install/clear_underground_entrance
 function quiet_trace:sites/underground/entry

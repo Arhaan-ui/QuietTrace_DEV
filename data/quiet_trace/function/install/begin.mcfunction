@@ -1,3 +1,9 @@
+execute if score #install_started qt matches 1.. run return 0
+scoreboard players set #install_started qt 1
+scoreboard players set #fresh_init qt 1
+function quiet_trace:install/prepare
+scoreboard players set #fresh_init qt 0
+scoreboard players set #install_paused qt 0
 scoreboard players set #install_pending qt 1
 scoreboard players set #build_delay qt 1
 scoreboard players set #build_step qt 0
@@ -7,3 +13,8 @@ execute positioned ~ ~ ~ positioned over motion_blocking_no_leaves run function 
 tag @s add qt_installer
 # Keep the installation marker loaded while the build is delayed.
 # Ticket the trail and structure chunks until the delayed build finishes.
+
+execute if entity @e[type=minecraft:marker,tag=qt_origin,limit=1] as @e[type=minecraft:marker,tag=qt_origin,limit=1] at @s if entity @e[type=minecraft:marker,tag=qt_field_camp,distance=..2,limit=1] run scoreboard players set #opening_ready qt 1
+execute unless score #opening_ready qt matches 1 run scoreboard players set #install_pending qt 0
+execute unless score #opening_ready qt matches 1 run scoreboard players set #install_paused qt 1
+execute unless score #opening_ready qt matches 1 run tellraw @s {text:"Opening placement could not be confirmed. Inspect the camp before continuing.",color:"red"}

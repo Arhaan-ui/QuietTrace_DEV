@@ -15,4 +15,3 @@ execute if score #visits qt matches 8..12 run scoreboard players set #watchgloba
 execute if score #visits qt matches 13..18 run scoreboard players set #watchglobal qt 450
 execute if score #visits qt matches 19..24 run scoreboard players set #watchglobal qt 360
 execute if score #visits qt matches 25..28 run scoreboard players set #watchglobal qt 300
-scoreboard players set #soundlock qt 9

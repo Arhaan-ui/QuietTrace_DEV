@@ -1,3 +1,5 @@
+execute unless data storage quiet_trace:state {audio_epoch_objective:1b} run scoreboard objectives add qt_audio_epoch dummy
+data modify storage quiet_trace:state audio_epoch_objective set value 1b
 execute unless data storage quiet_trace:state {objectives:1b} run function quiet_trace:load/objectives
 # Add the watcher cooldown objective safely when this edition is first loaded.
 execute unless data storage quiet_trace:state {watch_objective:1b} run scoreboard objectives add qt_watch dummy
@@ -96,7 +98,6 @@ execute unless score #signal_a_latch qt matches 0.. run scoreboard players set #
 execute unless score #signal_b_latch qt matches 0.. run scoreboard players set #signal_b_latch qt 0
 execute unless score #signal_c_latch qt matches 0.. run scoreboard players set #signal_c_latch qt 0
 execute unless score #signal_confirm_latch qt matches 0.. run scoreboard players set #signal_confirm_latch qt 0
-execute unless score #soundlock qt matches 0.. run scoreboard players set #soundlock qt 0
 execute unless score #crumbroll qt matches 0.. run scoreboard players set #crumbroll qt 0
 execute unless score #watch_sound qt matches 0.. run scoreboard players set #watch_sound qt 0
 execute unless score #cabin_newcue qt matches 0.. run scoreboard players set #cabin_newcue qt 0
@@ -139,3 +140,5 @@ execute unless score #last_gate_ne qt matches 0.. run scoreboard players set #la
 execute unless score #last_gate_sw qt matches 0.. run scoreboard players set #last_gate_sw qt 0
 execute unless score #last_gate_se qt matches 0.. run scoreboard players set #last_gate_se qt 0
 
+
+function quiet_trace:lifecycle/load

@@ -1,4 +1,4 @@
 execute store result score #late_site_sound qt run random value 1..3
-execute if score #late_site_sound qt matches 1 run playsound minecraft:block.lectern.book_page_turn block @a[gamemode=survival,distance=..26] ~ ~1 ~ 0.14 0.60
-execute if score #late_site_sound qt matches 2 run playsound minecraft:block.chiseled_bookshelf.insert.enchanted block @a[gamemode=survival,distance=..26] ~ ~1 ~ 0.10 0.72
-execute if score #late_site_sound qt matches 3 run playsound minecraft:block.barrel.open block @a[gamemode=survival,distance=..26] ~ ~1 ~ 0.12 0.50
+execute if score #late_site_sound qt matches 1 run function quiet_trace:audio/dispatch {cue:"minecraft:item.book.page_turn voice @a[gamemode=survival,distance=..26] ~ ~1 ~ 0.14 0.60",key:"15",targets:"@a[gamemode=survival,distance=..26]"}
+execute if score #late_site_sound qt matches 2 run function quiet_trace:audio/dispatch {cue:"minecraft:block.chiseled_bookshelf.insert.enchanted voice @a[gamemode=survival,distance=..26] ~ ~1 ~ 0.10 0.72",key:"6",targets:"@a[gamemode=survival,distance=..26]"}
+execute if score #late_site_sound qt matches 3 run function quiet_trace:audio/dispatch {cue:"minecraft:block.barrel.open voice @a[gamemode=survival,distance=..26] ~ ~1 ~ 0.12 0.50",key:"3",targets:"@a[gamemode=survival,distance=..26]"}

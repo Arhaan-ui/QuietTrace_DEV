@@ -27,4 +27,3 @@ execute if score #visits qt matches 8..12 store result score #fieldcd qt run ran
 execute if score #visits qt matches 13..18 store result score #fieldcd qt run random value 60..110
 execute if score #visits qt matches 19..24 store result score #fieldcd qt run random value 50..95
 execute if score #visits qt matches 25..28 store result score #fieldcd qt run random value 40..80
-scoreboard players set #soundlock qt 8

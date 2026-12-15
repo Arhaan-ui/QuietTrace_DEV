@@ -1,3 +1,5 @@
+execute unless score #fresh_init qt matches 1 run return 0
+scoreboard players set #legacy_audio_reviewed qt 1
 scoreboard players set #active qt 0
 scoreboard players set #tick qt 0
 scoreboard players set #sec10 qt 0
@@ -45,17 +47,8 @@ scoreboard players set #listen_n qt 0
 scoreboard players set #listen_e qt 0
 scoreboard players set #listen_s qt 0
 scoreboard players set #listen_w qt 0
-tag @a remove qt_opening_heard
-tag @a remove qt_cabin_approach_heard
-kill @e[type=minecraft:marker,tag=qt_field_source]
 
 # Clean up remnants from an interrupted development install before creating any new route markers.
-kill @e[type=minecraft:marker,tag=qt_site,tag=!qt_field_camp]
-kill @e[type=minecraft:marker,tag=qt_final_room]
-kill @e[type=minecraft:marker,tag=qt_final_receiver]
-kill @e[type=minecraft:marker,tag=qt_surface_return]
-kill @e[type=minecraft:armor_stand,tag=qt_watcher,distance=..64]
-kill @e[type=minecraft:marker,tag=qt_trail]
 
 scoreboard players set @a qt_guide_cd 0
 scoreboard players set @a qt_field_cd 0
@@ -103,7 +96,6 @@ scoreboard players set #signal_a_latch qt 0
 scoreboard players set #signal_b_latch qt 0
 scoreboard players set #signal_c_latch qt 0
 scoreboard players set #signal_confirm_latch qt 0
-scoreboard players set #soundlock qt 0
 scoreboard players set #crumbroll qt 0
 scoreboard players set #watch_sound qt 0
 scoreboard players set #cabin_newcue qt 0
@@ -168,3 +160,9 @@ scoreboard players set #last_gate_sw qt 0
 scoreboard players set #last_gate_se qt 0
 
 
+
+scoreboard players set #early_ledger qt 1
+scoreboard players set #opening_ready qt 0
+scoreboard players set #placed_1 qt 0
+scoreboard players set #placed_2 qt 0
+scoreboard players set #placed_3 qt 0

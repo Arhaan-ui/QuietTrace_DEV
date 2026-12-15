@@ -1,4 +1,4 @@
-# EXTRA FINISH — NORTH CUT HALT. Repair the platform track into a continuous line and add a live detector bell.
+# EXTRA FINISH — NORTH CUT HALT. Repair the platform track into a continuous line and add a detector signal.
 fill ~-11 ~1 ~0 ~11 ~1 ~0 minecraft:rail[shape=east_west]
 # The west-end launcher is deliberately unpowered until a rider is seated.
 # The lever strongly powers its full-block support; the signal propagates through the three connected powered rails.
@@ -9,7 +9,7 @@ setblock ~-10 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=false,waterlo
 setblock ~-9 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=false,waterlogged=false]
 setblock ~0 ~1 ~0 minecraft:detector_rail[shape=east_west,powered=false,waterlogged=false]
 setblock ~0 ~1 ~1 minecraft:redstone_wire
-setblock ~0 ~1 ~2 minecraft:note_block[instrument=bell,note=10,powered=false]
+setblock ~0 ~1 ~2 minecraft:chiseled_deepslate
 setblock ~1 ~1 ~1 minecraft:redstone_lamp
 # Signal gantry, station benches, baggage rack and weathered platform edging.
 fill ~-12 ~0 ~-7 ~-12 ~2 ~-7 minecraft:stone_brick_wall
@@ -33,4 +33,4 @@ fill ~5 ~0 ~6 ~9 ~0 ~6 minecraft:gravel
 setblock ~5 ~1 ~6 minecraft:cauldron
 setblock ~6 ~1 ~6 minecraft:composter
 setblock ~8 ~1 ~6 minecraft:grindstone[facing=west,face=wall]
-# The detector rail, dust, bell note block and lamp above form the working station signal.
+# The detector rail, dust and lamp drive the station signal. The controller plays the bell.

@@ -1,19 +1,24 @@
+execute unless score #audio_owner qt matches 2 run return 0
+execute unless score #final_wait qt matches 0 run return 0
+execute unless score #progress_ok qt matches 1 run return 0
+execute unless score #actual_visits qt matches 28 run return 0
 # One shared sequence. The four recorded notes illuminate in order; the fifth space is deliberately left empty.
 scoreboard players add #finaltimer qt 1
-execute if score #finaltimer qt matches 1 run playsound minecraft:block.note_block.harp block @a[gamemode=survival,distance=..36] ~-6 ~-2 ~-6 0.42 0.72
+execute if score #finaltimer qt matches 1 run function quiet_trace:audio/play {cue:"minecraft:block.note_block.harp voice @a[gamemode=survival,distance=..36] ~-6 ~-2 ~-6 0.42 0.72",key:"20",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 1 run setblock ~-6 ~-2 ~-6 minecraft:oxidized_copper_bulb[lit=true,powered=false]
-execute if score #finaltimer qt matches 2 run playsound minecraft:block.note_block.harp block @a[gamemode=survival,distance=..36] ~6 ~-2 ~-6 0.42 0.84
+execute if score #finaltimer qt matches 2 run function quiet_trace:audio/play {cue:"minecraft:block.note_block.harp voice @a[gamemode=survival,distance=..36] ~6 ~-2 ~-6 0.42 0.84",key:"20",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 2 run setblock ~6 ~-2 ~-6 minecraft:oxidized_copper_bulb[lit=true,powered=false]
-execute if score #finaltimer qt matches 3 run playsound minecraft:block.note_block.harp block @a[gamemode=survival,distance=..36] ~-6 ~-2 ~6 0.42 0.96
+execute if score #finaltimer qt matches 3 run function quiet_trace:audio/play {cue:"minecraft:block.note_block.harp voice @a[gamemode=survival,distance=..36] ~-6 ~-2 ~6 0.42 0.96",key:"20",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 3 run setblock ~-6 ~-2 ~6 minecraft:oxidized_copper_bulb[lit=true,powered=false]
-execute if score #finaltimer qt matches 4 run playsound minecraft:block.note_block.harp block @a[gamemode=survival,distance=..36] ~6 ~-2 ~6 0.42 1.08
+execute if score #finaltimer qt matches 4 run function quiet_trace:audio/play {cue:"minecraft:block.note_block.harp voice @a[gamemode=survival,distance=..36] ~6 ~-2 ~6 0.42 1.08",key:"20",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 4 run setblock ~6 ~-2 ~6 minecraft:oxidized_copper_bulb[lit=true,powered=false]
+execute if score #finaltimer qt matches 5 run function quiet_trace:audio/stop_owned
 execute if score #finaltimer qt matches 5 run tellraw @a[gamemode=survival,distance=..36] {text:"Four notes. The fifth space stays empty.",color:"dark_gray"}
 # The figure appears across the observation side, not in the players' path.
-execute if score #finaltimer qt matches 7 run playsound minecraft:block.sculk_sensor.clicking block @a[gamemode=survival,distance=..36] ~ ~-2 ~-8 0.28 0.48
+execute if score #finaltimer qt matches 7 run function quiet_trace:audio/play {cue:"minecraft:block.sculk_sensor.clicking voice @a[gamemode=survival,distance=..36] ~ ~-2 ~-8 0.28 0.48",key:"27",targets:"@a[gamemode=survival,distance=..36]"}
 # The empty fifth beat collapses the copy. The watcher goes away without moving toward anyone.
 execute if score #finaltimer qt matches 7 run function quiet_trace:events/watcher/finale
-execute if score #finaltimer qt matches 10 run playsound minecraft:block.respawn_anchor.deplete block @a[gamemode=survival,distance=..36] ~ ~-1 ~0 0.48 0.62
+execute if score #finaltimer qt matches 10 run function quiet_trace:audio/play {cue:"minecraft:block.respawn_anchor.deplete voice @a[gamemode=survival,distance=..36] ~ ~-1 ~0 0.48 0.62",key:"26",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 10 run particle minecraft:reverse_portal ~ ~-1 ~0 0.7 0.7 0.7 0.03 45 force @a[gamemode=survival,distance=..36]
 execute if score #finaltimer qt matches 10 as @e[type=minecraft:armor_stand,tag=qt_final_watcher] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_eye,distance=..3]
 execute if score #finaltimer qt matches 10 as @e[type=minecraft:armor_stand,tag=qt_final_watcher] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_head,distance=..3]
@@ -27,6 +32,9 @@ execute if score #finaltimer qt matches 10 run setblock ~6 ~-2 ~6 minecraft:oxid
 execute if score #finaltimer qt matches 12 run setblock ~0 ~-4 ~16 minecraft:redstone_block
 execute if score #finaltimer qt matches 12 run item replace block ~0 ~-2 ~23 container.13 with minecraft:written_book[written_book_content={title:'The Last Record',author:'The Vale Survey',generation:0,pages:['At first we thought the Hollow was made from our notes. The older map proves it was already there. It held our marks before we made them. The records did not create the copy. They came back from it.','The figure borrowed a human outline because the crew list had four names and one blank line. It was not a fifth worker. It was the copy trying to fill the space we left empty. We never gave it a name.','Line Zero showed us the pattern: four plates, four notes, then a stretch with no plate. Each note belongs to one of us. The fifth sound comes from the copy, not from the track.','We stopped the receiver after the fourth note. We left the last place empty. The copy had no fifth record to send back. Its pattern broke, and the line went quiet. Four names. One blank line. Leave it blank.']}] 1
 execute if score #finaltimer qt matches 12 run tellraw @a[gamemode=survival,distance=..36] [{text:"THE LINE IS CLOSED.",color:"dark_gray"},{text:" The fifth sound does not return.",color:"gray"}]
-execute if score #finaltimer qt matches 12 run playsound minecraft:block.iron_door.open block @a[gamemode=survival,distance=..36] ~ ~3 ~16 0.55 0.72
+execute if score #finaltimer qt matches 12 run function quiet_trace:audio/play {cue:"minecraft:block.iron_door.open voice @a[gamemode=survival,distance=..36] ~ ~3 ~16 0.55 0.72",key:"12",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 14 run tellraw @a[gamemode=survival,distance=..36] {text:"The inner door is open. A final record waits beyond it.",color:"gray"}
 execute if score #finaltimer qt matches 14 run scoreboard players set #ending qt 2
+
+execute if score #ending qt matches 2 run scoreboard players set #audio_owner qt 0
+execute if score #ending qt matches 2 run scoreboard players set #audio_busy qt 40

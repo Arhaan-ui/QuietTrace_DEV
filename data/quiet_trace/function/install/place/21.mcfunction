@@ -1,3 +1,6 @@
+execute if score #placed_21 qt matches 1.. run return 0
+execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_freight_lift,distance=..2,limit=1] run scoreboard players set #conflict_21 qt 1
+execute if score #conflict_21 qt matches 1 run return 0
 # FREIGHT_LIFT: connected station with validated rail datum and candidate-specific L-route tunnel.
 function quiet_trace:install/clear_underground_entrance
 function quiet_trace:sites/underground/entry

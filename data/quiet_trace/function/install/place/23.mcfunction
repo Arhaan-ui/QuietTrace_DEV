@@ -1,3 +1,6 @@
+execute if score #placed_23 qt matches 1.. run return 0
+execute positioned ~ ~-40 ~ if entity @e[type=minecraft:marker,tag=qt_surveyor_infirmary,distance=..2,limit=1] run scoreboard players set #conflict_23 qt 1
+execute if score #conflict_23 qt matches 1 run return 0
 # SURVEYOR_INFIRMARY: use the candidate ticket for the local build, then load only the long rail corridor.
 function quiet_trace:install/clear_underground_entrance
 function quiet_trace:sites/underground/entry

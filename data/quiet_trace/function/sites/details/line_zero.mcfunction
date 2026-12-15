@@ -46,7 +46,7 @@ setblock ~7 ~-12 ~0 minecraft:powered_rail[shape=east_west,powered=true,waterlog
 setblock ~8 ~-12 ~0 minecraft:powered_rail[shape=east_west,powered=true,waterlogged=false]
 setblock ~16 ~-12 ~0 minecraft:powered_rail[shape=east_west,powered=true,waterlogged=false]
 setblock ~17 ~-12 ~0 minecraft:powered_rail[shape=east_west,powered=true,waterlogged=false]
-# Four detector plates drive four separate note blocks and lamps. The fifth interval has no detector or wire.
+# Four detector plates drive lamps. The encounter controller plays the four notes.
 # Moss pads beneath the note blocks preserve the intended harp instrument (note-block sounds depend on the support block).
 setblock ~-15 ~-13 ~2 minecraft:moss_block
 setblock ~-5 ~-13 ~2 minecraft:moss_block
@@ -60,10 +60,10 @@ setblock ~-15 ~-12 ~1 minecraft:redstone_wire
 setblock ~-5 ~-12 ~1 minecraft:redstone_wire
 setblock ~5 ~-12 ~1 minecraft:redstone_wire
 setblock ~15 ~-12 ~1 minecraft:redstone_wire
-setblock ~-15 ~-12 ~2 minecraft:note_block[instrument=harp,note=5,powered=false]
-setblock ~-5 ~-12 ~2 minecraft:note_block[instrument=harp,note=9,powered=false]
-setblock ~5 ~-12 ~2 minecraft:note_block[instrument=harp,note=13,powered=false]
-setblock ~15 ~-12 ~2 minecraft:note_block[instrument=harp,note=17,powered=false]
+setblock ~-15 ~-12 ~2 minecraft:chiseled_deepslate
+setblock ~-5 ~-12 ~2 minecraft:chiseled_deepslate
+setblock ~5 ~-12 ~2 minecraft:chiseled_deepslate
+setblock ~15 ~-12 ~2 minecraft:chiseled_deepslate
 setblock ~-14 ~-12 ~1 minecraft:redstone_lamp
 setblock ~-4 ~-12 ~1 minecraft:redstone_lamp
 setblock ~6 ~-12 ~1 minecraft:redstone_lamp

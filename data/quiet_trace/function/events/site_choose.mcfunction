@@ -32,6 +32,5 @@ execute if score #visits qt matches 8..12 run scoreboard players set @s qt_cd 25
 execute if score #visits qt matches 13..18 run scoreboard players set @s qt_cd 20
 execute if score #visits qt matches 19..24 run scoreboard players set @s qt_cd 16
 execute if score #visits qt matches 25..28 run scoreboard players set @s qt_cd 12
-scoreboard players set #soundlock qt 8
 
 # During the surface return, distant site sounds become slightly more frequent. The shared lock prevents overlap.

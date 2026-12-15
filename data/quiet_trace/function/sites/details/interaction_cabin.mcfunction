@@ -1,5 +1,5 @@
 # FIELD RECORDER — a single raised key on a note-block plinth at the cabin's open centre.
-setblock ~0 ~1 ~0 minecraft:note_block[instrument=harp,note=5,powered=false]
+setblock ~0 ~1 ~0 minecraft:chiseled_deepslate
 setblock ~0 ~2 ~0 minecraft:stone_button[face=floor,facing=north,powered=false]
 setblock ~-1 ~1 ~0 minecraft:polished_deepslate
 setblock ~1 ~1 ~0 minecraft:polished_deepslate

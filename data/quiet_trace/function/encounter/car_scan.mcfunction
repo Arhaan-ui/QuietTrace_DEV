@@ -1,0 +1,3 @@
+execute unless score #v17 qt matches 1.. positioned ~-15 ~1 ~0 if block ~ ~ ~ minecraft:detector_rail[powered=true] as @e[type=minecraft:minecart,distance=..0.95] run function quiet_trace:encounter/car_start
+execute unless score #v17 qt matches 1.. positioned ~0 ~1 ~0 if block ~ ~ ~ minecraft:detector_rail[powered=true] as @e[type=minecraft:minecart,tag=qt_car_cart,distance=..0.95] if score @s qt_echo matches 1 run function quiet_trace:encounter/car_step_2
+execute unless score #v17 qt matches 1.. positioned ~15 ~1 ~0 if block ~ ~ ~ minecraft:detector_rail[powered=true] as @e[type=minecraft:minecart,tag=qt_car_cart,distance=..0.95] if score @s qt_echo matches 2 run function quiet_trace:encounter/car_step_3

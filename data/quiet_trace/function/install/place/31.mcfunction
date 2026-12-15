@@ -1,3 +1,6 @@
+execute if score #placed_31 qt matches 1.. run return 0
+execute if entity @e[type=minecraft:marker,tag=qt_last_survey_gate,distance=..2,limit=1] run scoreboard players set #conflict_31 qt 1
+execute if score #conflict_31 qt matches 1 run return 0
 # LAST_SURVEY_GATE: clear the selected plot, build detailed structure and connect the surface rail causeway.
 function quiet_trace:install/clear_surface_plot
 function quiet_trace:install/foundation/surface
