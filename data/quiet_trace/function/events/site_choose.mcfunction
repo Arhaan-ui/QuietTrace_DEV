@@ -1,3 +1,4 @@
+execute if entity @s[tag=qt_line_works] run return run function quiet_trace:events/site/line_zero
 # One site-local cue per event. Early survey sounds, deep-network response, and surface-return response are separate pools.
 execute if score #visits qt matches ..18 store result score #roll2 qt run random value 1..8
 execute if score #visits qt matches ..18 if score #roll2 qt matches 1 run function quiet_trace:events/site/steps

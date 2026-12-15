@@ -12,7 +12,8 @@ execute if entity @s[tag=qt_station] unless score #v3 qt matches 1.. if block ~0
 # 04 — Press the raised summit relay key to align the twin signal lamps.
 execute if entity @s[tag=qt_tower] unless score #v4 qt matches 1.. if block ~0 ~17 ~1 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/tower
 # The quarry floor hatch is a separate, simple latch. It opens the ladder route to Line Zero.
-execute if entity @s[tag=qt_quarry] if block ~3 ~-2 ~-3 minecraft:stone_button[powered=true] unless block ~4 ~-3 ~-3 minecraft:iron_trapdoor[open=true] run function quiet_trace:story/interaction/quarry_hatch
+execute if entity @s[tag=qt_line_works] unless score #audio_owner qt matches 1 if block ~3 ~-2 ~-3 minecraft:stone_button[powered=true] if block ~5 ~-3 ~-3 minecraft:polished_deepslate if block ~4 ~-3 ~-3 minecraft:iron_trapdoor run function quiet_trace:story/interaction/quarry_hatch
+execute if entity @s[tag=qt_quarry,tag=!qt_line_works] if block ~3 ~-2 ~-3 minecraft:stone_button[powered=true] unless block ~4 ~-3 ~-3 minecraft:iron_trapdoor[open=true] run function quiet_trace:story/interaction/quarry_hatch
 # 05 — Line Zero must be ridden west-to-east across all four detector plates. The fifth interval is intentionally empty.
 # Re-crossing the west plate restarts a partial attempt if the cart was turned around.
 # 06 — Both original sluice handles must be on together.

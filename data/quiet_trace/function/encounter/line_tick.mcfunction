@@ -1,3 +1,6 @@
+# Newly commissioned works have a brake, a staffed stop and a service road.
+# Existing quarries keep their original commissioning procedure without automatic rebuilding.
+execute if entity @s[tag=qt_line_works] run return run function quiet_trace:encounter/line/tick
 execute as @e[type=minecraft:minecart,tag=qt_line_held] unless score @s qt = #line_id qt at @s run function quiet_trace:encounter/line_release_stale
 execute if score #line_phase qt matches 0 unless score #v5 qt matches 1.. run function quiet_trace:encounter/line_check_audio
 execute if score #line_phase qt matches 0 if score #line_clean qt matches 1 unless score #v5 qt matches 1.. positioned ~-15 ~-12 ~0 if block ~ ~ ~ minecraft:detector_rail[powered=true] as @e[type=minecraft:minecart,distance=..0.95] on passengers if entity @s[type=minecraft:player,gamemode=survival] on vehicle run function quiet_trace:encounter/line_claim

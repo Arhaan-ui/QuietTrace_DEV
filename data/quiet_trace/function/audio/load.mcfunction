@@ -1,3 +1,8 @@
+execute unless data storage quiet_trace:state {line_session_objective:1b} run scoreboard objectives add qt_lz_session dummy
+data modify storage quiet_trace:state line_session_objective set value 1b
+execute if score #lz_active qt matches 1 run function quiet_trace:encounter/line/reset
+scoreboard players set #lz_active qt 0
+scoreboard players set #lz_key qt 0
 execute unless score #legacy_audio_reviewed qt matches 0..1 run scoreboard players set #legacy_audio_reviewed qt 0
 execute unless score #listener_epoch qt matches 0.. run scoreboard players set #listener_epoch qt 0
 execute unless data storage quiet_trace:state {scoped_audio:1b} if score #installed qt matches 1 run scoreboard players set #upgrade_drain qt 400
