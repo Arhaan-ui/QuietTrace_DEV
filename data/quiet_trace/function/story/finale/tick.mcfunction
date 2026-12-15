@@ -20,6 +20,7 @@ execute if score #finaltimer qt matches 7 run function quiet_trace:audio/play {c
 execute if score #finaltimer qt matches 7 run function quiet_trace:events/watcher/finale
 execute if score #finaltimer qt matches 10 run function quiet_trace:audio/play {cue:"minecraft:block.respawn_anchor.deplete voice @a[gamemode=survival,distance=..36] ~ ~-1 ~0 0.48 0.62",key:"26",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 10 run particle minecraft:reverse_portal ~ ~-1 ~0 0.7 0.7 0.7 0.03 45 force @a[gamemode=survival,distance=..36]
+execute if score #finaltimer qt matches 10 as @e[type=minecraft:armor_stand,tag=qt_final_watcher] at @s run kill @e[tag=qt_watcher_part,distance=..3]
 execute if score #finaltimer qt matches 10 as @e[type=minecraft:armor_stand,tag=qt_final_watcher] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_eye,distance=..3]
 execute if score #finaltimer qt matches 10 as @e[type=minecraft:armor_stand,tag=qt_final_watcher] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_head,distance=..3]
 execute if score #finaltimer qt matches 10 run kill @e[type=minecraft:armor_stand,tag=qt_final_watcher]

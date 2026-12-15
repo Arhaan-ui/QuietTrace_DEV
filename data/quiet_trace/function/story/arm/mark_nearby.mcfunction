@@ -1,4 +1,2 @@
-# Small, irregularly spaced stones are placed directly on natural ground; never in air or water.
-execute facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^2 ^ ^20 positioned over motion_blocking_no_leaves if block ~ ~ ~ air if block ~ ~-1 ~ #quiet_trace:trail_ground run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
-execute facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^-2 ^ ^36 positioned over motion_blocking_no_leaves if block ~ ~ ~ air if block ~ ~-1 ~ #quiet_trace:trail_ground run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
-execute facing entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] feet positioned ^1 ^ ^52 positioned over motion_blocking_no_leaves if block ~ ~ ~ air if block ~ ~-1 ~ #quiet_trace:trail_ground run setblock ~ ~-1 ~ minecraft:mossy_cobblestone replace
+# Guidance no longer changes ground blocks along the route.
+execute if data storage quiet_trace:geography cabin.x run function quiet_trace:story/arm/cue with storage quiet_trace:geography cabin

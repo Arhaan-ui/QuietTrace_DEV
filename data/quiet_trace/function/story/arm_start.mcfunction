@@ -1,3 +1,3 @@
-execute unless entity @s[type=minecraft:player] run tellraw @a {text:"Run this command in-game as a player near your group.",color:"red"}
-execute if entity @s[type=minecraft:player] unless entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] run tellraw @s {text:"The survey camp is not marked yet. Run the installation first.",color:"red"}
-execute if entity @s[type=minecraft:player] if entity @e[type=minecraft:marker,tag=qt_first_camp,limit=1] run function quiet_trace:story/arm/activate
+execute unless entity @s[type=minecraft:player] run return 0
+execute unless data storage quiet_trace:geography cabin.x run return 0
+execute at @s run function quiet_trace:story/arm/activate

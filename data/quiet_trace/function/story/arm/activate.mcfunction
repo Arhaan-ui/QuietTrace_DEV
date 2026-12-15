@@ -1,6 +1,3 @@
-# Enrol the nearby survival group without moving anyone or revealing any story locations.
-execute as @a[gamemode=survival,distance=..32] run tag @s add qt_guide
-execute as @a[gamemode=survival,distance=..32] run scoreboard players set @s qt_field_cd 0
-execute store result score #guidecd qt run random value 18..34
-execute as @a[gamemode=survival,distance=..32,limit=1,sort=random] run function quiet_trace:story/arm/mark_nearby
-execute unless entity @a[gamemode=survival,distance=..32] run tellraw @s {text:"No survival players are close enough to hear the line.",color:"red"}
+# Enrol nearby players using the recorded cabin position.
+execute unless data storage quiet_trace:geography cabin.x run return 0
+execute as @a[gamemode=survival,distance=..32,tag=!qt_cabin_guided] run function quiet_trace:story/arm/join

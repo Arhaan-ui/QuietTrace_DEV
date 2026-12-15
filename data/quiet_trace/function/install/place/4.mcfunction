@@ -9,3 +9,4 @@ fill ~5 ~-1 ~-40 ~9 ~-1 ~-36 minecraft:iron_block
 setblock ~7 ~0 ~-38 minecraft:beacon
 fill ~7 ~1 ~-38 ~7 ~24 ~-38 minecraft:air
 execute if entity @e[type=minecraft:marker,tag=qt_cabin,distance=..2,limit=1] run scoreboard players set #placed_4 qt 1
+execute if score #placed_4 qt matches 1.. as @e[type=minecraft:marker,tag=qt_cabin,distance=..2,limit=1] run function quiet_trace:geography/cabin/record

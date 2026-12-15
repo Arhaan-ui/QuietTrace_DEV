@@ -76,6 +76,7 @@ item replace block ~0 ~-12 ~-2 container.13 with minecraft:written_book[written_
 
 function quiet_trace:sites/archive/dispatch_hall
 function quiet_trace:sites/archive/processing_wing
+function quiet_trace:sites/archive/index_tower
 # Public threshold: supported plates open the iron door from either side.
 fill ~-2 ~0 ~6 ~2 ~0 ~8 minecraft:polished_deepslate
 fill ~-1 ~1 ~6 ~1 ~3 ~8 minecraft:air

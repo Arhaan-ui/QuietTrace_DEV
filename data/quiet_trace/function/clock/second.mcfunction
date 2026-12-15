@@ -5,9 +5,9 @@ execute as @a[gamemode=survival] unless score @s qt_field_cd matches 0.. run sco
 execute if entity @a[gamemode=survival] run scoreboard players add #active qt 1
 execute if score #active qt matches 20.. unless entity @e[type=minecraft:marker,tag=qt_opening_source] run function quiet_trace:events/origin/opening_scan
 # Group-shared guidance cue: one selected guide emits one sound for everyone nearby.
-execute as @a[gamemode=survival,tag=qt_guide] at @s if entity @e[type=minecraft:marker,tag=qt_first_camp,distance=..18] run function quiet_trace:story/arm/arrive
+execute if data storage quiet_trace:geography cabin.x as @a[gamemode=survival,tag=qt_guide] at @s run function quiet_trace:story/arm/check with storage quiet_trace:geography cabin
 execute if score #guidecd qt matches 1.. run scoreboard players remove #guidecd qt 1
-execute if score #guidecd qt matches 0 if entity @a[gamemode=survival,tag=qt_guide] as @a[gamemode=survival,tag=qt_guide,limit=1,sort=random] at @s run function quiet_trace:story/arm/cue
+execute if score #guidecd qt matches 0 if data storage quiet_trace:geography cabin.x as @a[gamemode=survival,tag=qt_guide,limit=1,sort=random] at @s run function quiet_trace:story/arm/cue with storage quiet_trace:geography cabin
 # Ordinary ambience is group-shared: one nearby player emits one selected sound, then a shared random cooldown prevents overlapping cues.
 execute if score #fieldcd qt matches 1.. run scoreboard players remove #fieldcd qt 1
 execute if score #fieldcd qt matches 0 if score #active qt matches 300.. as @a[gamemode=survival,limit=1,sort=random] at @s run function quiet_trace:events/field/player_scan
@@ -24,6 +24,7 @@ execute if score #watch_intro qt matches 1.. run scoreboard players remove #watc
 execute if score #watch_intro qt matches 0 if score #cabin_seen qt matches 1.. run function quiet_trace:events/watcher/intro
 execute as @e[type=minecraft:armor_stand,tag=qt_watcher] at @s if entity @a[gamemode=survival,distance=..8] run function quiet_trace:events/watcher/vanish
 execute as @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=1..}] run scoreboard players remove @s qt_watch 1
+execute as @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=..0}] at @s run kill @e[tag=qt_watcher_part,distance=..3]
 execute as @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=..0}] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_eye,distance=..3]
 execute as @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=..0}] at @s run kill @e[type=minecraft:item_display,tag=qt_watcher_head,distance=..3]
 kill @e[type=minecraft:armor_stand,tag=qt_watcher,scores={qt_watch=..0}]
@@ -46,3 +47,6 @@ kill @e[type=minecraft:marker,tag=qt_field_source,scores={qt_echo=..0}]
 # Release audio-only latches even when no player is near the controls.
 execute as @e[type=minecraft:marker,tag=qt_station] at @s unless block ~0 ~1 ~0 minecraft:detector_rail[powered=true] run scoreboard players set #station_audio_latch qt 0
 execute as @e[type=minecraft:marker,tag=qt_cabin] at @s unless block ~0 ~2 ~0 minecraft:stone_button[powered=true] run scoreboard players set #cabin_audio_latch qt 0
+
+# Remove orphaned model parts after an interrupted sighting.
+execute as @e[tag=qt_watcher_part] at @s unless entity @e[type=minecraft:armor_stand,tag=qt_watcher,distance=..3,limit=1] run kill @s

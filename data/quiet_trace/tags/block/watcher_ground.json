@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:grass_block", "minecraft:dirt", "minecraft:coarse_dirt",
+    "minecraft:podzol", "minecraft:stone", "minecraft:andesite",
+    "minecraft:granite", "minecraft:diorite", "minecraft:gravel",
+    "minecraft:sand", "minecraft:red_sand", "minecraft:snow_block",
+    "minecraft:deepslate", "minecraft:tuff", "minecraft:terracotta"
+  ]
+}

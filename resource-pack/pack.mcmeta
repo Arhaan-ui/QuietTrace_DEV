@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Quiet Trace optional Watcher appearance",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

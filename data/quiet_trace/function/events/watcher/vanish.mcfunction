@@ -1,3 +1,4 @@
+kill @e[tag=qt_watcher_part,distance=..3]
 # It leaves a small trace at its own position, then disappears; it never approaches or harms a player.
 kill @e[type=minecraft:item_display,tag=qt_watcher_eye,distance=..3]
 kill @e[type=minecraft:item_display,tag=qt_watcher_head,distance=..3]
