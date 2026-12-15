@@ -46,4 +46,3 @@ execute unless score #placed_30 qt matches 1.. positioned ~1824 ~ ~ run forceloa
 execute unless score #conflict_30 qt matches 1 unless score #placed_30 qt matches 1.. positioned ~1824 ~ ~ positioned over motion_blocking_no_leaves run function quiet_trace:install/check_surface/30
 execute positioned ~1824 ~ ~ run forceload remove ~-48 ~-32 ~48 ~32
 execute if score #placed_30 qt matches 1.. if score #candidate_distance qt matches 1824 positioned ~1824 ~ ~ run forceload add ~ ~
-execute if score #placed_30 qt matches 1.. at @s run forceload remove ~ ~

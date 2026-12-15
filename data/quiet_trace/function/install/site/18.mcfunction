@@ -26,4 +26,3 @@ execute unless score #placed_18 qt matches 1.. positioned ~9600 ~ ~3872 run forc
 execute unless score #conflict_18 qt matches 1 unless score #placed_18 qt matches 1.. positioned ~9600 ~ ~3872 positioned over motion_blocking_no_leaves run function quiet_trace:install/check_water/18
 execute positioned ~9600 ~ ~3872 run forceload remove ~-64 ~-64 ~63 ~63
 execute if score #placed_18 qt matches 1.. if score #candidate_z_idx qt matches 5 positioned ~9600 ~ ~3872 run forceload add ~ ~
-execute if score #placed_18 qt matches 1.. at @s run forceload remove ~ ~

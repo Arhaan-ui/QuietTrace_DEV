@@ -64,4 +64,3 @@ execute unless score #conflict_25 qt matches 1 unless score #placed_25 qt matche
 execute if score #candidate_distance qt matches 1824 positioned ~1824 ~30 ~ run forceload remove ~-48 ~-32 ~48 ~32
 execute if score #candidate_distance qt matches 1824 positioned ~1824 ~30 ~ run forceload remove ~-8 ~-56 ~8 ~-28
 execute if score #placed_25 qt matches 1.. if score #candidate_distance qt matches 1824 positioned ~1824 ~30 ~ run forceload add ~ ~
-execute if score #placed_25 qt matches 1.. at @s run forceload remove ~ ~

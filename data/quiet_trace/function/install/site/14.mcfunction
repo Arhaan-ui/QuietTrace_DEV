@@ -25,4 +25,3 @@ execute unless score #placed_14 qt matches 1.. as @e[type=minecraft:marker,tag=q
 execute unless score #conflict_14 qt matches 1 unless score #placed_14 qt matches 1.. as @e[type=minecraft:marker,tag=qt_listening,limit=1] at @s positioned ~1472 ~ ~-64 positioned over motion_blocking_no_leaves run function quiet_trace:install/check_water/14
 execute as @e[type=minecraft:marker,tag=qt_listening,limit=1] at @s positioned ~1472 ~ ~-64 run forceload remove ~-64 ~-64 ~63 ~63
 execute if score #placed_14 qt matches 1.. if score #candidate_z_idx qt matches 5 as @e[type=minecraft:marker,tag=qt_listening,limit=1] at @s positioned ~1472 ~ ~-64 run forceload add ~ ~
-execute if score #placed_14 qt matches 1.. at @s run forceload remove ~ ~
