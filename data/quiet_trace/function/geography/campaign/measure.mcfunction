@@ -1,5 +1,11 @@
 # Runs as the temporary heightmap marker, at its position.
 execute store result score #cp_h qt run data get entity @s Pos[1] 1
+scoreboard players set #cp_route_sample qt 0
+execute if data storage quiet_trace:campaign work.samples[0].route run scoreboard players set #cp_route_sample qt 1
+execute store result score #cp_portdx qt run data get storage quiet_trace:campaign work.port.dx
+execute store result score #cp_portdz qt run data get storage quiet_trace:campaign work.port.dz
+execute if score #cp_dx qt = #cp_portdx qt if score #cp_dz qt = #cp_portdz qt store result storage quiet_trace:campaign work.port.surfaceY int 1 run scoreboard players get #cp_h qt
+execute if score #cp_dx qt = #cp_portdx qt if score #cp_dz qt = #cp_portdz qt run scoreboard players operation #cp_route_prev qt = #cp_h qt
 execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_y qt = #cp_h qt
 execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_center_y qt = #cp_h qt
 execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_min_h qt = #cp_h qt

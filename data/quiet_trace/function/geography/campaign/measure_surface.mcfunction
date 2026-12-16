@@ -1,4 +1,5 @@
 # Small sites may use a bounded, drained platform over shallow water.
+execute if score #cp_route_sample qt matches 1 run return run function quiet_trace:geography/campaign/measure_approach
 execute if score #cp_stage qt matches 5 run function quiet_trace:geography/campaign/check_small_shore
 execute if score #cp_stage qt matches 7 run function quiet_trace:geography/campaign/check_small_shore
 execute if score #cp_stage qt matches 13 run function quiet_trace:geography/campaign/check_small_shore

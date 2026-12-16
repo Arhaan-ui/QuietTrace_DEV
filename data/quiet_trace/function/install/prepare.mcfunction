@@ -1,4 +1,8 @@
 execute unless score #fresh_init qt matches 1 run return 0
+scoreboard players set #cp_install qt 0
+scoreboard players set #cp_installer qt 0
+scoreboard players set #cn_state qt 0
+scoreboard players set #cn_edge qt 0
 scoreboard players set #foundation_pending qt 0
 scoreboard players set #foundation_ready qt 0
 scoreboard players set #foundation_step qt 0

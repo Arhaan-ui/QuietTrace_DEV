@@ -1,3 +1,4 @@
+execute if score #cp_install qt matches 1 run return run function quiet_trace:install/native/tick
 execute if score #build_step qt matches 32.. run function quiet_trace:install/finish
 execute unless score #install_pending qt matches 1 run return 0
 execute if score #foundation_pending qt matches 1 as @e[type=minecraft:marker,tag=qt_foundation_work,limit=1] at @s run return run function quiet_trace:install/foundation/tick

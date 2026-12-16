@@ -6,8 +6,8 @@ execute unless data storage quiet_trace:campaign plan.sites[27] run return 0
 execute unless score #cw_from qt matches 4..31 run return 0
 execute unless score #cw_to qt matches 4..31 run return 0
 execute if score #cw_from qt = #cw_to qt run return 0
-execute if score #cw_from qt matches 14 run return 0
-execute if score #cw_to qt matches 14 run return 0
+execute if score #cw_from qt matches 14 unless score #cw_to qt matches 13 unless score #cw_to qt matches 15 run return 0
+execute if score #cw_to qt matches 14 unless score #cw_from qt matches 13 unless score #cw_from qt matches 15 run return 0
 data modify storage quiet_trace:campaign walk_input set value {}
 execute store result storage quiet_trace:campaign walk_input.stage int 1 run scoreboard players get #cw_from qt
 function quiet_trace:geography/campaign/walk/load_endpoint with storage quiet_trace:campaign walk_input

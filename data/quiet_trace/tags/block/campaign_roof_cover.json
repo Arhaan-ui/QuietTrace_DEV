@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:mycelium",
+    "minecraft:dirt_path",
+    "minecraft:mud",
+    "minecraft:clay",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:gravel",
+    "minecraft:snow",
+    "minecraft:snow_block",
+    "minecraft:ice",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "minecraft:moss_block",
+    "minecraft:moss_carpet",
+    "minecraft:dripstone_block",
+    "minecraft:pointed_dripstone",
+    "#minecraft:logs",
+    "#minecraft:leaves"
+  ]
+}

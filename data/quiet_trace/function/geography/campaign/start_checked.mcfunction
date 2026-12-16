@@ -1,4 +1,4 @@
-execute if score #install_started qt matches 1.. run return run tellraw @a {text:"Campaign survey requires a fresh installation.",color:"red"}
+execute if score #install_started qt matches 1.. unless score #cp_installer qt matches 1 run return run tellraw @a {text:"Campaign survey requires a fresh installation.",color:"red"}
 execute if score #installed qt matches 1.. run return 0
 execute if score #nc_state qt matches 1..4 run return 0
 execute if score #cp_state qt matches 1..15 run return run tellraw @a {text:"A campaign survey already exists. Check campaign_status first.",color:"yellow"}
@@ -9,7 +9,7 @@ execute unless score #cp_oz qt matches -29990000..29990000 run return 0
 scoreboard players set #ci_ok qt 1
 execute if data storage quiet_trace:campaign options.import run function quiet_trace:geography/campaign/import/validate
 execute unless score #ci_ok qt matches 1 run return run tellraw @a {text:"Imported plan is invalid or its origin differs. Check campaign import settings.",color:"red"}
-data modify storage quiet_trace:campaign plan set value {version:1,origin:{},sites:[],reserves:[]}
+data modify storage quiet_trace:campaign plan set value {version:1,origin:{},shift:{x:0,z:0},sites:[],reserves:[]}
 data modify storage quiet_trace:campaign survey_owned set value []
 execute if data storage quiet_trace:campaign options.import run data modify storage quiet_trace:campaign plan.import set from storage quiet_trace:campaign options.import
 function quiet_trace:geography/campaign/generated/initialize
@@ -34,6 +34,8 @@ execute store result storage quiet_trace:campaign plan.reserves[0].maxZ int 1 ru
 execute if data storage quiet_trace:campaign options.reserves run data modify storage quiet_trace:campaign plan.reserves append from storage quiet_trace:campaign options.reserves[]
 scoreboard players set #cp_stage qt 4
 scoreboard players set #cp_try qt 0
+scoreboard players set #cp_sx qt 0
+scoreboard players set #cp_sz qt 0
 function quiet_trace:geography/campaign/stats/reset
 scoreboard players set #cp_own qt 0
 scoreboard players set #cp_state qt 1

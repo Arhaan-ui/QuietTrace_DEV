@@ -181,3 +181,4 @@ fill ~-7 ~0 ~6 ~-5 ~0 ~6 minecraft:cut_copper
 function quiet_trace:sites/crossroads/signal_gallery
 function quiet_trace:sites/crossroads/return_gallery
 function quiet_trace:sites/crossroads/seal_return
+function quiet_trace:sites/crossroads/left_exit

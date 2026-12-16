@@ -1,6 +1,7 @@
-# A shallow crossing needs solid bearing twelve blocks below the walking level.
+# A bounded crossing requires firm bearing within thirteen blocks below the deck.
 scoreboard players set #cw_bridge qt 1
-execute unless block ~ ~-12 ~ #quiet_trace:campaign_bearing run scoreboard players set #cw_bad qt 1
+execute unless block ~ ~-13 ~ #quiet_trace:campaign_bearing run scoreboard players set #cw_bad qt 1
+execute unless block ~ ~-12 ~ #quiet_trace:campaign_stabilizable run scoreboard players set #cw_bad qt 1
 execute unless block ~ ~-11 ~ #quiet_trace:campaign_stabilizable run scoreboard players set #cw_bad qt 1
 execute unless block ~ ~-10 ~ #quiet_trace:campaign_stabilizable run scoreboard players set #cw_bad qt 1
 execute unless block ~ ~-9 ~ #quiet_trace:campaign_stabilizable run scoreboard players set #cw_bad qt 1

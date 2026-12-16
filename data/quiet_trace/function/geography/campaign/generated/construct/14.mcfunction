@@ -21,3 +21,4 @@ execute if score #cp_batch qt matches 18 run return run execute positioned ~ ~-4
 execute if score #cp_batch qt matches 19 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/14_19
 execute if score #cp_batch qt matches 20 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/14_20
 execute if score #cp_batch qt matches 21 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/14_21
+execute if score #cp_batch qt matches 22 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/14_22
