@@ -1,0 +1,8 @@
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 0 run setblock ~ ~ ~ minecraft:rail[shape=east_west]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 1 run setblock ~ ~ ~ minecraft:rail[shape=north_south]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 2 run setblock ~ ~ ~ minecraft:rail[shape=south_west]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 3 run setblock ~ ~ ~ minecraft:rail[shape=north_east]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 4 run setblock ~ ~ ~ minecraft:rail[shape=north_west]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 5 run setblock ~ ~ ~ minecraft:rail[shape=south_east]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 6 run setblock ~ ~ ~ minecraft:rail[shape=ascending_east]
+$execute positioned $(x) $(y) $(z) if score #cr_shape qt matches 7 run setblock ~ ~ ~ minecraft:rail[shape=ascending_west]

@@ -8,7 +8,7 @@ const block = (...p) => get(...p).split(/[\[{]/)[0]
 let maxFill = 0, min = [0,0,0], max = [0,0,0]
 function build(name, dy=0){
   for (const line of read(name).split(/\r?\n/)) {
-    if(!line || /^#|^execute /.test(line)) continue
+    if(!line || /^#|^execute |^scoreboard /.test(line)) continue
     if(line.startsWith('function quiet_trace:')) {build(line.split(':')[1]);continue}
     const parts = line.split(' ')
     if(parts[0]==='item'){books.push(parts.slice(3,6).map(s=>+s.slice(1)));continue}

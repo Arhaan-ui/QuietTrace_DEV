@@ -91,3 +91,4 @@ setblock ~12 ~2 ~-14 minecraft:lantern[hanging=false]
 setblock ~-12 ~10 ~14 minecraft:lantern[hanging=true]
 setblock ~12 ~10 ~-14 minecraft:lantern[hanging=true]
 function quiet_trace:sites/surveyor_infirmary/roof
+function quiet_trace:sites/surveyor_infirmary/ward_wall

@@ -96,3 +96,4 @@ setblock ~-7 ~6 ~-10 minecraft:lantern[hanging=true]
 setblock ~7 ~7 ~10 minecraft:iron_chain[axis=y]
 setblock ~7 ~6 ~10 minecraft:lantern[hanging=true]
 function quiet_trace:sites/copy_vault/inspection_gallery
+function quiet_trace:sites/copy_vault/duplicate_wall

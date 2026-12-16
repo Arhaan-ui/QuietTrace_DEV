@@ -152,3 +152,5 @@ scoreboard players add #fg_epoch qt 1
 # Existing operators must review older Listening and Laboratory acoustic exhibits once.
 execute unless data storage quiet_trace:state {acoustic_exhibits_review:1b} if score #installed qt matches 1 run scoreboard players set #legacy_audio_reviewed qt 0
 data modify storage quiet_trace:state acoustic_exhibits_review set value 1b
+
+function quiet_trace:geography/campaign/rail/on_load

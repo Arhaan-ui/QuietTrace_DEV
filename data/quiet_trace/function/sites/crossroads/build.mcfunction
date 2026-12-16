@@ -179,4 +179,5 @@ setblock ~-8 ~1 ~6 minecraft:lantern[hanging=false]
 setblock ~-4 ~1 ~6 minecraft:lantern[hanging=false]
 fill ~-7 ~0 ~6 ~-5 ~0 ~6 minecraft:cut_copper
 function quiet_trace:sites/crossroads/signal_gallery
+function quiet_trace:sites/crossroads/return_gallery
 function quiet_trace:sites/crossroads/seal_return

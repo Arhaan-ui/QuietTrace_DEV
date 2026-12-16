@@ -1,0 +1,55 @@
+data modify storage quiet_trace:campaign walk set value {path:[],status:"surveying"}
+execute if score #cw_allow_bridge qt matches 1 run data modify storage quiet_trace:campaign walk.allowBridge set value 1
+scoreboard players set #cw_span qt 0
+execute store result storage quiet_trace:campaign walk.from int 1 run scoreboard players get #cw_from qt
+execute store result storage quiet_trace:campaign walk.to int 1 run scoreboard players get #cw_to qt
+execute unless data storage quiet_trace:campaign walk_input.a.port.x run return run function quiet_trace:geography/campaign/walk/fail
+execute unless data storage quiet_trace:campaign walk_input.b.port.x run return run function quiet_trace:geography/campaign/walk/fail
+data modify storage quiet_trace:campaign walk.a set from storage quiet_trace:campaign walk_input.a.port
+data modify storage quiet_trace:campaign walk.b set from storage quiet_trace:campaign walk_input.b.port
+execute store result score #cw_ax qt run data get storage quiet_trace:campaign walk.a.x
+execute store result score #cw_az qt run data get storage quiet_trace:campaign walk.a.z
+execute store result score #cw_ay qt run data get storage quiet_trace:campaign walk.a.y
+execute store result score #cw_bx qt run data get storage quiet_trace:campaign walk.b.x
+execute store result score #cw_bz qt run data get storage quiet_trace:campaign walk.b.z
+execute store result score #cw_by qt run data get storage quiet_trace:campaign walk.b.y
+execute store result score #cw_a_sitez qt run data get storage quiet_trace:campaign walk_input.a.z
+execute store result score #cw_b_sitez qt run data get storage quiet_trace:campaign walk_input.b.z
+scoreboard players set #cw_as qt -1
+scoreboard players set #cw_bs qt -1
+execute if score #cw_az qt > #cw_a_sitez qt run scoreboard players set #cw_as qt 1
+execute if score #cw_bz qt > #cw_b_sitez qt run scoreboard players set #cw_bs qt 1
+
+execute if score #cw_ax qt = #cw_bx qt run return run function quiet_trace:geography/campaign/walk/fail
+scoreboard players operation #cw_x qt = #cw_ax qt
+scoreboard players operation #cw_z qt = #cw_az qt
+scoreboard players set #cw_three qt 2
+scoreboard players operation #cw_step qt = #cw_as qt
+scoreboard players operation #cw_step qt *= #cw_three qt
+scoreboard players operation #cw_z qt += #cw_step qt
+scoreboard players operation #cw_endz qt = #cw_bz qt
+scoreboard players operation #cw_endz qt += #cw_step qt
+execute if score #cw_as qt matches 1 if score #cw_bs qt matches -1 if score #cw_endz qt < #cw_z qt run return run function quiet_trace:geography/campaign/walk/fail
+execute if score #cw_as qt matches -1 if score #cw_bs qt matches 1 if score #cw_endz qt > #cw_z qt run return run function quiet_trace:geography/campaign/walk/fail
+scoreboard players operation #cw_via qt = #cw_z qt
+execute if score #cw_as qt matches 1 run scoreboard players operation #cw_via qt > #cw_endz qt
+execute if score #cw_as qt matches -1 run scoreboard players operation #cw_via qt < #cw_endz qt
+execute if score #cw_as qt = #cw_bs qt if score #cw_as qt matches 1 run scoreboard players add #cw_via qt 8
+execute if score #cw_as qt = #cw_bs qt if score #cw_as qt matches -1 run scoreboard players remove #cw_via qt 8
+scoreboard players operation #cw_length qt = #cw_via qt
+scoreboard players operation #cw_length qt -= #cw_z qt
+scoreboard players operation #cw_length qt *= #cw_as qt
+scoreboard players operation #cw_dist qt = #cw_bx qt
+scoreboard players operation #cw_dist qt -= #cw_ax qt
+scoreboard players set #cw_neg qt -1
+execute if score #cw_dist qt matches ..-1 run scoreboard players operation #cw_dist qt *= #cw_neg qt
+scoreboard players operation #cw_length qt += #cw_dist qt
+scoreboard players operation #cw_dist qt = #cw_via qt
+scoreboard players operation #cw_dist qt -= #cw_endz qt
+scoreboard players operation #cw_dist qt *= #cw_as qt
+scoreboard players operation #cw_length qt += #cw_dist qt
+execute unless score #cw_length qt matches 1..6144 run return run function quiet_trace:geography/campaign/walk/fail
+scoreboard players operation #cw_prev qt = #cw_ay qt
+scoreboard players set #cw_leg qt 0
+scoreboard players set #cw_owned qt 0
+scoreboard players set #cw_state qt 1

@@ -90,3 +90,7 @@ setblock ~-2 ~1 ~6 minecraft:stone_bricks
 setblock ~2 ~1 ~6 minecraft:stone_bricks
 setblock ~-2 ~2 ~6 minecraft:lantern[hanging=false]
 setblock ~2 ~2 ~6 minecraft:lantern[hanging=false]
+function quiet_trace:sites/archive/conservation_room
+function quiet_trace:exhibit/archive_build
+execute as @e[type=minecraft:marker,tag=qt_archive,distance=..2,limit=1] run tag @s add qt_exhibit_archive
+execute as @e[type=minecraft:marker,tag=qt_archive,distance=..2,limit=1] run tag @s add qt_exhibit

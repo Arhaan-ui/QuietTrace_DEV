@@ -80,3 +80,4 @@ setblock ~-32 ~0 ~0 minecraft:redstone_block
 setblock ~-32 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=true,waterlogged=false]
 fill ~18 ~1 ~-2 ~18 ~3 ~2 minecraft:iron_bars
 function quiet_trace:sites/signal_lab/roof
+function quiet_trace:sites/signal_lab/receiver_wall

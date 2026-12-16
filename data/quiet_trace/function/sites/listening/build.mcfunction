@@ -88,7 +88,7 @@ item replace block ~0 ~-15 ~9 container.13 with minecraft:written_book[written_b
 setblock ~-8 ~-15 ~-8 minecraft:barrel[facing=north]
 item replace block ~-8 ~-15 ~-8 container.13 with minecraft:written_book[written_book_content={"title":"Open Contact","author":"Ilyan Rook","generation":0,"pages":["Close the circuit and we can follow the signal. If we can trace it, we can get our own words back.","Vale took the bridge out. I found another in my pocket. It was filed to fit. I have not fitted it."]}] 1
 setblock ~8 ~-15 ~8 minecraft:barrel[facing=south]
-item replace block ~8 ~-15 ~8 container.13 with minecraft:written_book[written_book_content={"title":"Alcove Card","author":"E. Vale","generation":0,"pages":["Press one low key in each of the four alcoves. Order does not matter. Leave the centre clear.","This room only compares the signals. The closing receiver is at Last Survey Gate. Our next stop is the Junction. Come in from the north."]}] 1
+item replace block ~8 ~-15 ~8 container.13 with minecraft:written_book[written_book_content={"title":"Alcove Card","author":"E. Vale","generation":0,"pages":["Press the button by each alcove. There are four. Any order works. Leave the centre clear.","This room only compares the signals. The closing receiver is at Last Survey Gate. Our next stop is the Junction. Come in from the north."]}] 1
 
 # Professionally finished architectural detailing.
 # Public threshold: supported plates open the iron door from either side.

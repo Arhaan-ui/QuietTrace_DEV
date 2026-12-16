@@ -110,3 +110,4 @@ setblock ~32 ~1 ~20 minecraft:lantern[hanging=false]
 function quiet_trace:sites/last_survey_gate/circulation
 function quiet_trace:sites/last_survey_gate/tower_interiors
 function quiet_trace:sites/last_survey_gate/witness_arcade
+function quiet_trace:sites/last_survey_gate/service_annex

@@ -1,6 +1,6 @@
 # Offline campaign planner
 
-The planner is a review tool. It does not modify Minecraft worlds, generate terrain samples, or install its output. The live installer still uses its authored layout. Do not use this output as an approved construction plan until the builders and route interfaces have been integrated and tested.
+The planner is a review tool. It does not modify Minecraft worlds or generate terrain samples. Its complete site proposals can be converted with `tools/import-campaign-plan.cjs` for the experimental live survey described in [campaign-live.md](campaign-live.md). The live survey rechecks anchors; route proposals are not imported. The normal installer still uses its authored layout.
 
 Run `node tools/campaign-planner.cjs input.json`. The process returns a nonzero exit status if it cannot place every requested site or link. Redirect output only to a new review file. Preserve the input and output together for reproducibility.
 

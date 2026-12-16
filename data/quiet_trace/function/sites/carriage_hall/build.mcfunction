@@ -110,3 +110,4 @@ item replace block ~-21 ~1 ~-14 container.13 with minecraft:written_book[written
 setblock ~20 ~1 ~-13 minecraft:barrel[facing=up]
 item replace block ~20 ~1 ~-13 container.13 with minecraft:written_book[written_book_content={title:'Passenger Receipt',author:'Mara Bell',generation:0,pages:['The counter on the receipt shows four passengers. The paper is warm where the fifth ticket should be punched. There is no fifth ticket in the drawer.','The book recorded the return before the train left. The train left this hall with four passengers and returned with four passengers, but the ledger lists a fifth arrival time.','The route onward leads to the Freight Lift. Its brake register is stamped with tomorrow’s date.']}] 1
 function quiet_trace:sites/carriage_hall/roof
+function quiet_trace:sites/carriage_hall/timetable_wall

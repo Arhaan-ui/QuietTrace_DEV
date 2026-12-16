@@ -1,0 +1,25 @@
+# Runs as the temporary heightmap marker, at its position.
+execute store result score #cp_h qt run data get entity @s Pos[1] 1
+execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_y qt = #cp_h qt
+execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_center_y qt = #cp_h qt
+execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_min_h qt = #cp_h qt
+execute if score #cp_sample qt matches 0 run scoreboard players operation #cp_max_h qt = #cp_h qt
+scoreboard players operation #cp_delta qt = #cp_h qt
+scoreboard players operation #cp_delta qt -= #cp_y qt
+scoreboard players set #cp_bad qt 0
+scoreboard players set #cp_reason qt 0
+scoreboard players set #cp_shaft qt 0
+scoreboard players set #cp_pier qt 0
+execute if score #cp_dx qt matches 0 if score #cp_dz qt matches 0 run scoreboard players set #cp_pier qt 1
+execute if score #cp_dx qt matches -48 if score #cp_dz qt matches -32 run scoreboard players set #cp_pier qt 1
+execute if score #cp_dx qt matches -48 if score #cp_dz qt matches 32 run scoreboard players set #cp_pier qt 1
+execute if score #cp_dx qt matches 48 if score #cp_dz qt matches -32 run scoreboard players set #cp_pier qt 1
+execute if score #cp_dx qt matches 48 if score #cp_dz qt matches 32 run scoreboard players set #cp_pier qt 1
+execute if score #cp_dx qt matches -10..10 if score #cp_dz qt matches -55..-27 run scoreboard players set #cp_shaft qt 1
+execute if score #cp_stage qt matches 27 run scoreboard players set #cp_shaft qt 0
+execute if score #cp_stage qt matches 27 if score #cp_dx qt matches 8..47 if score #cp_dz qt matches -22..-14 run scoreboard players set #cp_shaft qt 1
+execute if score #cp_stage qt matches 27 if score #cp_dx qt matches 42..50 if score #cp_dz qt matches -13..3 run scoreboard players set #cp_shaft qt 1
+execute if data storage quiet_trace:campaign work{mode:"surface"} run function quiet_trace:geography/campaign/measure_surface
+execute if data storage quiet_trace:campaign work{mode:"underground"} run function quiet_trace:geography/campaign/measure_underground
+scoreboard players set #cp_measured qt 1
+kill @s

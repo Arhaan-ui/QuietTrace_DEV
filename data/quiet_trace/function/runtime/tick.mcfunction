@@ -16,3 +16,6 @@ execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_quar
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_pressure_plant] at @s run function quiet_trace:encounter/pressure/tick
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_lift_works] at @s run function quiet_trace:encounter/lift/tick
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_flood_works] at @s run function quiet_trace:encounter/flood/tick
+
+# Optional local displays in reconstructed service rooms.
+execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_exhibit] at @s run function quiet_trace:exhibit/tick

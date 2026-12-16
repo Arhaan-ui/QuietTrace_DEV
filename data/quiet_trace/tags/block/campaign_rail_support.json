@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#quiet_trace:campaign_bearing",
+    "minecraft:polished_deepslate",
+    "minecraft:deepslate_bricks",
+    "minecraft:stone_bricks",
+    "minecraft:cobbled_deepslate",
+    "minecraft:gravel"
+  ]
+}

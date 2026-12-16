@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#quiet_trace:campaign_bearing",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:gravel",
+    "minecraft:water",
+    "minecraft:air",
+    "minecraft:cave_air"
+  ]
+}

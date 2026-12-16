@@ -1,3 +1,5 @@
+execute if score #cw_state qt matches 1..6 run return 0
+execute if score #cp_state qt matches 1..15 run return run tellraw @s {text:"Clear the campaign survey before using the legacy installer.",color:"yellow"}
 execute if score #install_started qt matches 1.. run return 0
 scoreboard players set #install_started qt 1
 scoreboard players set #fresh_init qt 1

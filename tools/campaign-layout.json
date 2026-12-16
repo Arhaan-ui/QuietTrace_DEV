@@ -1,0 +1,685 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "stage": 4,
+      "builder": "cabin",
+      "mode": "surface",
+      "dx": 1280,
+      "dz": 768,
+      "bounds": {
+        "minX": -14,
+        "maxX": 14,
+        "minZ": -42,
+        "maxZ": 19
+      },
+      "port": {
+        "dx": 0,
+        "dz": 18
+      },
+      "access": [
+        0,
+        12,
+        18
+      ]
+    },
+    {
+      "stage": 5,
+      "builder": "cairn",
+      "mode": "surface",
+      "dx": 1568,
+      "dz": 784,
+      "bounds": {
+        "minX": -14,
+        "maxX": 14,
+        "minZ": -14,
+        "maxZ": 19
+      },
+      "port": {
+        "dx": 0,
+        "dz": 18
+      },
+      "access": [
+        0,
+        12,
+        18
+      ]
+    },
+    {
+      "stage": 6,
+      "builder": "station",
+      "mode": "surface",
+      "dx": 1904,
+      "dz": 752,
+      "bounds": {
+        "minX": -21,
+        "maxX": 14,
+        "minZ": -19,
+        "maxZ": 14
+      },
+      "port": {
+        "dx": -5,
+        "dz": -18
+      },
+      "access": [
+        -5,
+        -18,
+        -12
+      ]
+    },
+    {
+      "stage": 7,
+      "builder": "tower",
+      "mode": "surface",
+      "dx": 2224,
+      "dz": 800,
+      "bounds": {
+        "minX": -14,
+        "maxX": 14,
+        "minZ": -14,
+        "maxZ": 19
+      },
+      "port": {
+        "dx": 0,
+        "dz": 18
+      },
+      "access": [
+        0,
+        12,
+        18
+      ]
+    },
+    {
+      "stage": 8,
+      "builder": "quarry",
+      "mode": "underground",
+      "dx": 3184,
+      "dz": 768,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 9,
+      "builder": "pump",
+      "mode": "underground",
+      "dx": 2864,
+      "dz": 784,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 10,
+      "builder": "settlement",
+      "mode": "underground",
+      "dx": 2544,
+      "dz": 1088,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 11,
+      "builder": "camp",
+      "mode": "underground",
+      "dx": 2224,
+      "dz": 1136,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 12,
+      "builder": "archive",
+      "mode": "surface",
+      "dx": 2544,
+      "dz": 752,
+      "bounds": {
+        "minX": -36,
+        "maxX": 30,
+        "minZ": -17,
+        "maxZ": 29
+      },
+      "port": {
+        "dx": 0,
+        "dz": 28
+      },
+      "access": [
+        0,
+        22,
+        28
+      ]
+    },
+    {
+      "stage": 13,
+      "builder": "listening",
+      "mode": "surface",
+      "dx": 1904,
+      "dz": 1088,
+      "bounds": {
+        "minX": -14,
+        "maxX": 14,
+        "minZ": -14,
+        "maxZ": 31
+      },
+      "port": {
+        "dx": 0,
+        "dz": 30
+      },
+      "access": [
+        0,
+        24,
+        30
+      ]
+    },
+    {
+      "stage": 14,
+      "builder": "crossroads",
+      "railPorts": [
+        {
+          "dx": 49,
+          "dy": -39,
+          "dz": 0,
+          "face": "east"
+        }
+      ],
+      "mode": "underground",
+      "dx": 1568,
+      "dz": 1120,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 15,
+      "builder": "dormitory",
+      "mode": "underground",
+      "dx": 1280,
+      "dz": 1104,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 16,
+      "builder": "relay_exchange",
+      "mode": "underground",
+      "dx": 2864,
+      "dz": 1120,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 17,
+      "builder": "pressure_works",
+      "mode": "underground",
+      "dx": 3184,
+      "dz": 1104,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 18,
+      "builder": "copy_vault",
+      "mode": "underground",
+      "dx": 1280,
+      "dz": 1456,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 19,
+      "builder": "switchyard",
+      "mode": "underground",
+      "dx": 2224,
+      "dz": 1488,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 20,
+      "builder": "carriage_hall",
+      "mode": "underground",
+      "dx": 1904,
+      "dz": 1440,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 21,
+      "builder": "freight_lift",
+      "mode": "underground",
+      "dx": 1568,
+      "dz": 1472,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 22,
+      "builder": "signal_lab",
+      "mode": "underground",
+      "dx": 2544,
+      "dz": 1440,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 23,
+      "builder": "surveyor_infirmary",
+      "mode": "underground",
+      "dx": 2864,
+      "dz": 1472,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 24,
+      "builder": "false_platform",
+      "mode": "underground",
+      "dx": 3184,
+      "dz": 1456,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 25,
+      "builder": "flood_gauge_hall",
+      "mode": "underground",
+      "dx": 3184,
+      "dz": 1808,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 26,
+      "builder": "fifth_ledger",
+      "mode": "underground",
+      "dx": 2864,
+      "dz": 1824,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -55,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 0,
+        "dz": -54
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 27,
+      "builder": "last_underground_terminus",
+      "mode": "underground",
+      "dx": 2544,
+      "dz": 1792,
+      "bounds": {
+        "minX": -62,
+        "maxX": 62,
+        "minZ": -50,
+        "maxZ": 40
+      },
+      "port": {
+        "dx": 48,
+        "dz": 0
+      },
+      "access": [
+        0,
+        -54,
+        -39
+      ]
+    },
+    {
+      "stage": 28,
+      "builder": "return_beacon",
+      "railPorts": [
+        {
+          "dx": -49,
+          "dy": 0,
+          "dz": 0,
+          "face": "west"
+        },
+        {
+          "dx": 49,
+          "dy": 0,
+          "dz": 0,
+          "face": "east"
+        }
+      ],
+      "mode": "surface",
+      "dx": 2224,
+      "dz": 1840,
+      "bounds": {
+        "minX": -50,
+        "maxX": 50,
+        "minZ": -34,
+        "maxZ": 39
+      },
+      "port": {
+        "dx": 0,
+        "dz": 38
+      },
+      "access": [
+        0,
+        32,
+        38
+      ]
+    },
+    {
+      "stage": 29,
+      "builder": "relay_hamlet",
+      "railPorts": [
+        {
+          "dx": -49,
+          "dy": 0,
+          "dz": 0,
+          "face": "west"
+        },
+        {
+          "dx": 49,
+          "dy": 0,
+          "dz": 0,
+          "face": "east"
+        }
+      ],
+      "mode": "surface",
+      "dx": 1904,
+      "dz": 1792,
+      "bounds": {
+        "minX": -50,
+        "maxX": 50,
+        "minZ": -34,
+        "maxZ": 39
+      },
+      "port": {
+        "dx": 0,
+        "dz": 38
+      },
+      "access": [
+        0,
+        32,
+        38
+      ]
+    },
+    {
+      "stage": 30,
+      "builder": "mirror_observatory",
+      "railPorts": [
+        {
+          "dx": -49,
+          "dy": 0,
+          "dz": 0,
+          "face": "west"
+        },
+        {
+          "dx": 49,
+          "dy": 0,
+          "dz": 0,
+          "face": "east"
+        }
+      ],
+      "mode": "surface",
+      "dx": 1568,
+      "dz": 1824,
+      "bounds": {
+        "minX": -50,
+        "maxX": 50,
+        "minZ": -34,
+        "maxZ": 39
+      },
+      "port": {
+        "dx": 0,
+        "dz": 38
+      },
+      "access": [
+        0,
+        32,
+        38
+      ]
+    },
+    {
+      "stage": 31,
+      "builder": "last_survey_gate",
+      "railPorts": [
+        {
+          "dx": -49,
+          "dy": 0,
+          "dz": 0,
+          "face": "west"
+        },
+        {
+          "dx": 49,
+          "dy": 0,
+          "dz": 0,
+          "face": "east"
+        }
+      ],
+      "mode": "surface",
+      "dx": 1280,
+      "dz": 1808,
+      "bounds": {
+        "minX": -50,
+        "maxX": 50,
+        "minZ": -34,
+        "maxZ": 39
+      },
+      "port": {
+        "dx": 0,
+        "dz": 38
+      },
+      "access": [
+        0,
+        32,
+        38
+      ]
+    }
+  ]
+}

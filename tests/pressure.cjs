@@ -36,6 +36,7 @@ function place(line,o=[0,0,0]) {
 function build(name,o=[0,0,0]) {
   for(const line of read(name)) {
     const t=line.split(' ')
+    if(t[0]==='scoreboard'||line.startsWith('execute as '))continue
     if(line.startsWith('execute positioned ')) build(t[7].split(':')[1],coords(t.slice(2,5),o))
     else if(t[0]==='function')build(t[1].split(':')[1],o)
     else if(t[0]==='item')books.push(coords(t.slice(3,6),o))
