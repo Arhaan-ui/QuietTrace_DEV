@@ -1,0 +1,124 @@
+{
+  "revision": 4,
+  "dimensions": [
+    29,
+    20,
+    32
+  ],
+  "sourceBlocks": 4526,
+  "nonAir": 4526,
+  "schematicStateMismatches": 0,
+  "functionSetblocks": 4526,
+  "functionStateMismatches": 0,
+  "changedFromR3": [
+    [
+      "20,19,5",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "20,19,6",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "20,19,7",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "21,19,5",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "21,19,7",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "22,19,5",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "22,19,6",
+      "stone_brick_slab[type=bottom]"
+    ],
+    [
+      "22,19,7",
+      "stone_brick_slab[type=bottom]"
+    ]
+  ],
+  "files": {
+    "json": {
+      "name": "field-cabin-review-r4.json",
+      "bytes": 180050,
+      "sha256": "e6f72e6fb5f71e0e1ff57d1cda8d8852b6c4c2bb105949616ed3283fd6c48787"
+    },
+    "mcfunction": {
+      "name": "field-cabin-review-r4.mcfunction",
+      "bytes": 218533,
+      "sha256": "8d76d9f68d0bd5ae222552e4c0fef73f3da580e6d4279096a367691c73d9960f"
+    },
+    "schem": {
+      "name": "field-cabin-review-r4.schem",
+      "bytes": 3053,
+      "sha256": "4fa13096ed40b035e1f8e52464df4f42467d8b0e6d4985544b2365f994ed644a"
+    }
+  },
+  "blockPalette": {
+    "dirt": 844,
+    "spruce_planks": 564,
+    "deepslate_tiles": 464,
+    "deepslate_tile_stairs": 342,
+    "cobblestone": 250,
+    "oak_planks": 244,
+    "stone_bricks": 204,
+    "grass_block": 202,
+    "andesite": 184,
+    "spruce_log": 171,
+    "dark_oak_log": 157,
+    "podzol": 118,
+    "cobbled_deepslate_stairs": 100,
+    "glass_pane": 92,
+    "stripped_spruce_log": 79,
+    "stripped_oak_log": 61,
+    "spruce_trapdoor": 57,
+    "mossy_cobblestone": 51,
+    "deepslate_tile_slab": 42,
+    "coarse_dirt": 29,
+    "gravel": 26,
+    "deepslate_brick_stairs": 25,
+    "spruce_slab": 23,
+    "stone_brick_stairs": 22,
+    "dark_oak_stairs": 18,
+    "spruce_stairs": 16,
+    "lantern": 15,
+    "spruce_fence": 13,
+    "green_carpet": 11,
+    "barrel": 10,
+    "stone_brick_slab": 10,
+    "brown_carpet": 9,
+    "fern": 8,
+    "mossy_cobblestone_slab": 7,
+    "cracked_stone_bricks": 6,
+    "chiseled_bookshelf": 5,
+    "oak_slab": 5,
+    "dirt_path": 4,
+    "spruce_door": 4,
+    "oak_stairs": 4,
+    "polished_deepslate": 3,
+    "gray_carpet": 3,
+    "potted_fern": 3,
+    "iron_bars": 2,
+    "oxidized_copper_bulb": 2,
+    "iron_chain": 2,
+    "white_carpet": 2,
+    "gray_bed": 2,
+    "oak_trapdoor": 2,
+    "campfire": 1,
+    "chiseled_deepslate": 1,
+    "stone_button": 1,
+    "dark_oak_sign": 1,
+    "cauldron": 1,
+    "cartography_table": 1,
+    "crafting_table": 1,
+    "flower_pot": 1,
+    "chest": 1
+  }
+}

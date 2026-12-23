@@ -1,0 +1,21 @@
+[20:32:42] [Server thread/INFO]: This server is running Paper version 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) (Implementing API version 26.3.build.277-stable)
+[20:32:44] [Server thread/INFO]: Done (11.154s)! For help, type "help"
+[20:34:35] [Server thread/INFO]: System chat: #tower_fit has 1 [qt]
+[20:34:35] [Server thread/INFO]: System chat: #cp_part_done has 1 [qt]
+[20:34:44] [Server thread/INFO]: System chat: #tower_mismatch has 0 [qt]
+[20:34:44] [Server thread/INFO]: System chat: #cp_verified has 1 [qt]
+[20:34:44] [Server thread/INFO]: System chat: #tower_fit has 1 [qt]
+[20:34:44] [Server thread/INFO]: System chat: #cp_part_done has 1 [qt]
+[20:34:55] [Server thread/INFO]: System chat: #tower_mismatch has 0 [qt]
+[20:34:55] [Server thread/INFO]: System chat: #cp_verified has 1 [qt]
+[20:34:55] [Server thread/INFO]: System chat: 83, 71, 0 has the following block data: [{Slot: 13b, id: "minecraft:written_book", count: 1, components: {"minecraft:written_book_content": {pages: [{raw: "I can see the station from the top. Its light moves between windows, but no one carries it. The light flashes four times and stops. Then it flashes once below the tower."}, {raw: "The fifth flash comes from a place with no lamp. The bell at the station follows the same pattern. I marked the direction on the map. At the summit, press the small relay key beside the aerial. The two lights should answer together. The fifth direction must stay dark."}], author: "Ilyan Rook", title: {raw: "Tower Watch"}}}}]
+[20:34:55] [Server thread/INFO]: System chat: 77, 71, 0 has the following block data: [{Slot: 13b, id: "minecraft:written_book", count: 1, components: {"minecraft:written_book_content": {pages: [{raw: "Test 1. Cover the lamp. The far light stays on. Test 2. Cut a strip from the cover. The far light shows a strip."}, {raw: "I made the second cut with the lamp off. No change until Rook drew it in the log. Look for the quarry to the southeast."}], author: "Mara Bell", title: {raw: "Weather Notes"}}}}]
+[20:34:55] [Server thread/INFO]: System chat: #v4 has 1 [qt]
+[20:34:55] [Server thread/INFO]: [Not Secure] [Server] PASS surrounding sentinel
+[20:34:55] [Server thread/INFO]: [Not Secure] [Server] PASS depression seated
+[20:34:55] [Server thread/INFO]: [Not Secure] [Server] PASS obstruction cleared
+[20:34:55] [Server thread/INFO]: [Not Secure] [Server] PASS relay lamps
+[20:35:41] [Server thread/INFO]: System chat: #tower_mismatch has 0 [qt]
+[20:35:41] [Server thread/INFO]: System chat: #tower_mismatch has 0 [qt]
+[20:35:41] [Server thread/INFO]: [Not Secure] [Server] PASS raised terrain seated
+[20:35:41] [Server thread/INFO]: [Not Secure] [Server] PASS outside sentinel retained
