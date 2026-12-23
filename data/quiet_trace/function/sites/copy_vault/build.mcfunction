@@ -2,7 +2,10 @@
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_copy_vault"]}
 fill ~-20 ~-2 ~-15 ~20 ~-1 ~15 minecraft:cobbled_deepslate
 fill ~-19 ~0 ~-14 ~19 ~0 ~14 minecraft:polished_deepslate
-fill ~-19 ~1 ~-14 ~19 ~8 ~14 minecraft:deepslate_bricks hollow
+function quiet_trace:sites/copy_vault/shell_0
+function quiet_trace:sites/copy_vault/shell_1
+function quiet_trace:sites/copy_vault/shell_2
+function quiet_trace:sites/copy_vault/shell_seams
 fill ~-18 ~8 ~-13 ~18 ~8 ~13 minecraft:deepslate_tiles
 # Uneven old repairs break up the long shelf walls without forming a repeated pattern.
 fill ~-19 ~1 ~-10 ~-19 ~3 ~-8 minecraft:mossy_stone_bricks
@@ -97,3 +100,4 @@ setblock ~7 ~7 ~10 minecraft:iron_chain[axis=y]
 setblock ~7 ~6 ~10 minecraft:lantern[hanging=true]
 function quiet_trace:sites/copy_vault/inspection_gallery
 function quiet_trace:sites/copy_vault/duplicate_wall
+function quiet_trace:sites/copy_vault/wayfinding

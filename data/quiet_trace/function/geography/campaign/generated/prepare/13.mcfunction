@@ -28,3 +28,7 @@ execute if score #cp_batch qt matches 25 run return run function quiet_trace:geo
 execute if score #cp_batch qt matches 26 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_26
 execute if score #cp_batch qt matches 27 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_27
 execute if score #cp_batch qt matches 28 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_28
+execute if score #cp_batch qt matches 29 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_29
+execute if score #cp_batch qt matches 30 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_30
+execute if score #cp_batch qt matches 31 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_31
+execute if score #cp_batch qt matches 32 run return run function quiet_trace:geography/campaign/generated/prepare_part/13_32

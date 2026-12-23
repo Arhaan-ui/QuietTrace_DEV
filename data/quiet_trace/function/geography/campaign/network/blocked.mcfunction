@@ -1,8 +1,16 @@
+execute if score #cn_preflight qt matches 1 if score #cn_preflight_done qt matches 0 if data storage quiet_trace:campaign walk run data modify storage quiet_trace:campaign walk.status set value "rejected"
+execute if score #cn_preflight qt matches 1 if score #cn_preflight_done qt matches 0 if data storage quiet_trace:campaign walk run scoreboard players set #cw_state qt 0
 execute if data storage quiet_trace:campaign walk{status:"rejected"} run function quiet_trace:geography/campaign/network/record_attempt
 execute if data storage quiet_trace:campaign walk{status:"rejected"} if score #cw_variant qt matches ..39 run return run function quiet_trace:geography/campaign/network/retry_rejected
 execute if data storage quiet_trace:campaign walk{status:"rejected"} if score #cw_variant qt matches 41..49 run return run function quiet_trace:geography/campaign/network/retry_rejected
 scoreboard players set #cn_state qt 2
 data modify storage quiet_trace:campaign network.status set value "blocked_requires_inspection"
+data modify storage quiet_trace:campaign network.candidateReservation set value []
+scoreboard players set #cn_probe_phase qt 0
+scoreboard players set #cn_rail_phase qt 0
+scoreboard players set #cn_rail_index qt 0
+execute if data storage quiet_trace:campaign network.conflictCell unless data storage quiet_trace:campaign network.conflictCell{reason:"missing_site_connector"} run tellraw @a [{text:"Route conflict: edge ",color:"red"},{nbt:"network.conflictCell.candidateEdge",storage:"quiet_trace:campaign",color:"yellow"},{text:" against edge ",color:"red"},{nbt:"network.conflictCell.conflictWithEdge",storage:"quiet_trace:campaign",color:"yellow"},{text:" at ",color:"red"},{nbt:"network.conflictCell.x",storage:"quiet_trace:campaign",color:"yellow"},{text:", ",color:"red"},{nbt:"network.conflictCell.y",storage:"quiet_trace:campaign",color:"yellow"},{text:", ",color:"red"},{nbt:"network.conflictCell.z",storage:"quiet_trace:campaign",color:"yellow"},{text:". Candidate reservation discarded.",color:"red"}]
+execute if data storage quiet_trace:campaign network.conflictCell{reason:"missing_site_connector"} run tellraw @a [{text:"Route edge ",color:"red"},{nbt:"network.conflictCell.candidateEdge",storage:"quiet_trace:campaign",color:"yellow"},{text:" has no verified approach connector for site ",color:"red"},{nbt:"network.conflictCell.connectorId",storage:"quiet_trace:campaign",color:"yellow"},{text:" at ",color:"red"},{nbt:"network.conflictCell.x",storage:"quiet_trace:campaign",color:"yellow"},{text:", ",color:"red"},{nbt:"network.conflictCell.y",storage:"quiet_trace:campaign",color:"yellow"},{text:", ",color:"red"},{nbt:"network.conflictCell.z",storage:"quiet_trace:campaign",color:"yellow"},{text:". Candidate reservation discarded.",color:"red"}]
 execute if score #cp_install qt matches 1 run scoreboard players set #install_pending qt 0
 execute if score #cp_install qt matches 1 run scoreboard players set #install_paused qt 1
 tellraw @a[tag=qt_installer] [{text:"Campaign route edge ",color:"red"},{score:{name:"#cn_edge",objective:"qt"},color:"yellow"},{text:" could not be surveyed or completed safely. Installation is paused; no route or campaign success was recorded. Inspect the route status before recovery.",color:"red"}]

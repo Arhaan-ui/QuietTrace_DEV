@@ -5,6 +5,7 @@ execute if score #cp_try qt >= #cp_limit qt run return run function quiet_trace:
 scoreboard players set #cp_reason qt 0
 scoreboard players set #cp_wet qt 0
 scoreboard players set #cp_deep qt 0
+data remove storage quiet_trace:campaign work.firstFailure
 function quiet_trace:geography/campaign/generated/select_site
 scoreboard players operation #cp_index qt = #cp_try qt
 execute store result storage quiet_trace:campaign work.index int 1 run scoreboard players get #cp_index qt

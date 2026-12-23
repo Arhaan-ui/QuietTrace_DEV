@@ -53,7 +53,7 @@ fill ~4 ~1 ~-9 ~16 ~1 ~-3 minecraft:polished_andesite
 fill ~4 ~1 ~-9 ~4 ~4 ~-3 minecraft:deepslate_bricks
 fill ~16 ~1 ~-9 ~16 ~4 ~-3 minecraft:deepslate_bricks
 fill ~4 ~4 ~-9 ~16 ~4 ~-9 minecraft:dark_oak_log[axis=x]
-setblock ~4 ~1 ~-4 minecraft:stone_pressure_plate[powered=false]
+setblock ~4 ~2 ~-4 minecraft:stone_pressure_plate[powered=false]
 setblock ~17 ~1 ~-6 minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]
 setblock ~17 ~2 ~-6 minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]
 setblock ~15 ~4 ~-6 minecraft:polished_blackstone_bricks
@@ -182,3 +182,5 @@ function quiet_trace:sites/crossroads/signal_gallery
 function quiet_trace:sites/crossroads/return_gallery
 function quiet_trace:sites/crossroads/seal_return
 function quiet_trace:sites/crossroads/left_exit
+function quiet_trace:sites/crossroads/wayfinding
+function quiet_trace:sites/crossroads/rail_clearance

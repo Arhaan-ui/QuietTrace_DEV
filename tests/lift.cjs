@@ -28,10 +28,29 @@ function build(name, dy=0){
           world.set(pos.join(),interior&&parts.at(-1)==='hollow'?'air':id)
         }
   }
+  if(name==='sites/freight_lift/hall_shell_seams_1')
+    for(const y of [4,7,9])assert.equal(block(0,y,0),'air',`lift hall shell seam stays open before detail at y=${y}`)
 }
 build('sites/underground/entry',40)
 build('sites/underground/cavern')
 build('sites/freight_lift/build')
+assert(maxFill<=8192,`unbounded Freight Lift fill: ${maxFill}`)
+const liftBuild=read('sites/freight_lift/build').split(/\r?\n/).filter(Boolean)
+const stagedCalls=liftBuild.filter(line=>/^function quiet_trace:sites\/freight_lift\/hall_shell_(?:[0-3]|seams_[01])$/.test(line))
+const expectedCalls=[
+  ...[0,1,2,3].map(i=>`function quiet_trace:sites/freight_lift/hall_shell_${i}`),
+  'function quiet_trace:sites/freight_lift/hall_shell_seams_0',
+  'function quiet_trace:sites/freight_lift/hall_shell_seams_1'
+]
+assert.deepEqual(stagedCalls,expectedCalls,'Freight Lift shell batches run in order before the hall detail pass')
+const generatedPartsDir='geography/campaign/generated/construct_part'
+const generatedShellParts=fs.readdirSync('data/quiet_trace/function/'+generatedPartsDir).sort((a,b)=>
+  Number(a.match(/_(\d+)\.mcfunction$/)?.[1]||0)-Number(b.match(/_(\d+)\.mcfunction$/)?.[1]||0))
+  .map(file=>[file,read(generatedPartsDir+'/'+file.replace(/\.mcfunction$/,'')).split(/\r?\n/)])
+  .filter(([,lines])=>lines.some(line=>/^function quiet_trace:sites\/freight_lift\/hall_shell_(?:[0-3]|seams_[01])$/.test(line)))
+assert.deepEqual(generatedShellParts.map(([,lines])=>lines.find(line=>/^function quiet_trace:sites\/freight_lift\/hall_shell_(?:[0-3]|seams_[01])$/.test(line))),
+  stagedCalls,'each Freight Lift shell batch gets a generated construction part in order')
+assert.equal(new Set(generatedShellParts.map(([file])=>file)).size,6,'Freight Lift shell batches advance in separate campaign parts')
 assert.equal(controls.length,4)
 assert.equal(books.length,3)
 for(let z=-33;z<=5;z++) {

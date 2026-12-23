@@ -1,11 +1,22 @@
 # Last Underground Terminus. Origin is the underground rail floor, incoming rail from the west.
 # Envelope X -58..58, Y -3..40, Z -23..23. Rail interface X=-48, Z=0, Y=1.
 # Central hall has a progressively narrower vault above the platform canopies.
-fill ~-48 ~-3 ~-22 ~48 ~-1 ~22 minecraft:cobbled_deepslate
+function quiet_trace:sites/last_underground_terminus/foundation_0
+function quiet_trace:sites/last_underground_terminus/foundation_1
+function quiet_trace:sites/last_underground_terminus/foundation_2
+function quiet_trace:sites/last_underground_terminus/foundation_3
 fill ~-48 ~ ~-22 ~48 ~ ~22 minecraft:polished_andesite
-fill ~-48 ~1 ~-22 ~48 ~6 ~22 minecraft:tuff_bricks hollow
-fill ~-48 ~6 ~-18 ~48 ~12 ~18 minecraft:stone_bricks hollow
-fill ~-48 ~12 ~-13 ~48 ~16 ~13 minecraft:deepslate_tiles hollow
+function quiet_trace:sites/last_underground_terminus/shell_lower_0
+function quiet_trace:sites/last_underground_terminus/shell_lower_1
+function quiet_trace:sites/last_underground_terminus/shell_lower_2
+function quiet_trace:sites/last_underground_terminus/shell_lower_3
+function quiet_trace:sites/last_underground_terminus/shell_middle_0
+function quiet_trace:sites/last_underground_terminus/shell_middle_1
+function quiet_trace:sites/last_underground_terminus/shell_middle_2
+function quiet_trace:sites/last_underground_terminus/shell_middle_3
+function quiet_trace:sites/last_underground_terminus/shell_upper_0
+function quiet_trace:sites/last_underground_terminus/shell_upper_1
+function quiet_trace:sites/last_underground_terminus/shell_seams
 fill ~-47 ~1 ~-21 ~47 ~1 ~21 minecraft:air
 fill ~-47 ~6 ~-17 ~47 ~6 ~17 minecraft:air
 fill ~-47 ~12 ~-12 ~47 ~12 ~12 minecraft:air
@@ -22,7 +33,8 @@ setblock ~47 ~1 ~ minecraft:polished_blackstone_bricks
 setblock ~47 ~2 ~ minecraft:spruce_fence
 fill ~47 ~1 ~-2 ~47 ~3 ~-1 minecraft:stone_bricks
 fill ~47 ~1 ~1 ~47 ~3 ~2 minecraft:stone_bricks
-fill ~18 ~1 ~-2 ~18 ~3 ~2 minecraft:iron_bars
+fill ~18 ~1 ~-2 ~18 ~3 ~-2 minecraft:iron_bars
+fill ~18 ~1 ~2 ~18 ~3 ~2 minecraft:iron_bars
 fill ~18 ~1 ~-3 ~18 ~4 ~-3 minecraft:polished_blackstone_bricks
 fill ~18 ~1 ~3 ~18 ~4 ~3 minecraft:polished_blackstone_bricks
 fill ~18 ~4 ~-3 ~18 ~4 ~3 minecraft:deepslate_tiles

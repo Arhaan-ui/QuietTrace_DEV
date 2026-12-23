@@ -7,6 +7,7 @@ execute unless data storage quiet_trace:campaign walk_input.a.port.x run return 
 execute unless data storage quiet_trace:campaign walk_input.b.port.x run return run function quiet_trace:geography/campaign/walk/fail
 data modify storage quiet_trace:campaign walk.a set from storage quiet_trace:campaign walk_input.a.port
 data modify storage quiet_trace:campaign walk.b set from storage quiet_trace:campaign walk_input.b.port
+execute if score #cn_preflight qt matches 1 run function quiet_trace:geography/campaign/network/conflict/prepare_walk_connectors
 execute store result score #cw_ax qt run data get storage quiet_trace:campaign walk.a.x
 execute store result score #cw_az qt run data get storage quiet_trace:campaign walk.a.z
 execute store result score #cw_ay qt run data get storage quiet_trace:campaign walk.a.y
@@ -50,6 +51,12 @@ execute if score #cw_variant qt matches 25..32 store result score #cw_b_sitez qt
 scoreboard players set #cw_order qt 0
 execute if score #cw_variant qt matches 17..32 run scoreboard players set #cw_order qt 1
 execute if score #cw_variant qt matches 41..49 run scoreboard players set #cw_order qt 2
+execute if score #cw_variant qt matches 17..24 if data storage quiet_trace:campaign network.detourSite.bounds run scoreboard players set #cw_order qt 4
+execute if score #cw_variant qt matches 45..49 if data storage quiet_trace:campaign network.terrainObstacle.bounds run scoreboard players set #cw_order qt 4
+execute if score #cw_variant qt matches 49 if data storage quiet_trace:campaign network.detourSite.bounds run scoreboard players set #cw_order qt 4
+execute if score #cw_order qt matches 4 if score #cw_variant qt matches 17..24 if data storage quiet_trace:campaign network.detourSite.bounds run data modify storage quiet_trace:campaign walk.detour.bounds set from storage quiet_trace:campaign network.detourSite.bounds
+execute if score #cw_order qt matches 4 if score #cw_variant qt matches 45..48 if data storage quiet_trace:campaign network.terrainObstacle.bounds run data modify storage quiet_trace:campaign walk.detour.bounds set from storage quiet_trace:campaign network.terrainObstacle.bounds
+execute if score #cw_order qt matches 4 if score #cw_variant qt matches 49 run function quiet_trace:geography/campaign/network/prepare_detour_bounds
 scoreboard players set #cw_as qt -1
 scoreboard players set #cw_bs qt -1
 execute if score #cw_az qt > #cw_a_sitez qt run scoreboard players set #cw_as qt 1
@@ -63,6 +70,7 @@ scoreboard players operation #cw_boutz qt *= #cw_two qt
 scoreboard players operation #cw_boutz qt += #cw_bz qt
 execute if score #cw_order qt matches 1 run return run function quiet_trace:geography/campaign/walk/start_x
 execute if score #cw_order qt matches 2 run return run function quiet_trace:geography/campaign/walk/start_early
+execute if score #cw_order qt matches 4 run return run function quiet_trace:geography/campaign/walk/start_detour
 
 # Same-column links are valid: the planner routes out to a bounded offset and
 # returns along the shared geographic axis instead of rejecting the edge.
@@ -120,7 +128,7 @@ scoreboard players operation #cw_dist qt = #cw_via qt
 scoreboard players operation #cw_dist qt -= #cw_endz qt
 scoreboard players operation #cw_dist qt *= #cw_as qt
 scoreboard players operation #cw_length qt += #cw_dist qt
-execute unless score #cw_length qt matches 1..6144 run return run function quiet_trace:geography/campaign/walk/fail
+execute unless score #cw_length qt matches 1..1280 run return run function quiet_trace:geography/campaign/walk/fail
 scoreboard players operation #cw_prev qt = #cw_ay qt
 scoreboard players set #cw_leg qt 0
 scoreboard players set #cw_owned qt 0

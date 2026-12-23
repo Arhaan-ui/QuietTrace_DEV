@@ -14,10 +14,12 @@ execute if score #finaltimer qt matches 4 run function quiet_trace:audio/play {c
 execute if score #finaltimer qt matches 4 run setblock ~6 ~-2 ~6 minecraft:oxidized_copper_bulb[lit=true,powered=false]
 execute if score #finaltimer qt matches 5 run function quiet_trace:audio/stop_owned
 execute if score #finaltimer qt matches 5 run tellraw @a[gamemode=survival,distance=..36] {text:"Four notes. The fifth space stays empty.",color:"dark_gray"}
-# The figure appears across the observation side, not in the players' path.
-execute if score #finaltimer qt matches 7 run function quiet_trace:audio/play {cue:"minecraft:block.sculk_sensor.clicking voice @a[gamemode=survival,distance=..36] ~ ~-2 ~-11 0.28 0.48",key:"27",targets:"@a[gamemode=survival,distance=..36]"}
-# The empty fifth beat collapses the copy. The watcher goes away without moving toward anyone.
+execute if score #finaltimer qt matches 5 run scoreboard players set #audio_silence qt 1
+# The finale timer advances once per second. Tick 6 is the complete silent
+# fifth beat; the separate response starts at tick 7.
+execute if score #finaltimer qt matches 7 run scoreboard players set #audio_silence qt 0
 execute if score #finaltimer qt matches 7 run function quiet_trace:events/watcher/finale
+execute if score #finaltimer qt matches 7 run function quiet_trace:audio/play {cue:"minecraft:block.sculk_sensor.clicking voice @a[gamemode=survival,distance=..36] ~ ~-2 ~-11 0.28 0.48",key:"27",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 10 run function quiet_trace:audio/play {cue:"minecraft:block.respawn_anchor.deplete voice @a[gamemode=survival,distance=..36] ~ ~-1 ~0 0.48 0.62",key:"26",targets:"@a[gamemode=survival,distance=..36]"}
 execute if score #finaltimer qt matches 10 run particle minecraft:reverse_portal ~ ~-1 ~0 0.7 0.7 0.7 0.03 45 force @a[gamemode=survival,distance=..36]
 execute if score #finaltimer qt matches 10 as @e[type=minecraft:armor_stand,tag=qt_final_watcher] at @s run kill @e[tag=qt_watcher_part,distance=..3]

@@ -2,7 +2,7 @@
 // Unspecified terrain stays unknown. No neighbor updates, fluid or entity simulation.
 const fs = require('node:fs'), assert = require('node:assert/strict')
 const read = name => fs.readFileSync('data/quiet_trace/function/' + name + '.mcfunction','utf8')
-function model(site) {
+function model(site, before = []) {
   const cells = new Map(), books = [], skipped = [], bounds = [[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]]
   const get = (...p) => cells.get(p.join(',')) || '?'
   function build(name, offset=[0,0,0]) {
@@ -21,7 +21,8 @@ function model(site) {
       const lo=a.map((v,i)=>Math.min(v,b[i])), hi=a.map((v,i)=>Math.max(v,b[i]))
       assert(hi.reduce((v,n,i)=>v*(n-lo[i]+1),1)<=32768,name+' '+line)
       lo.forEach((v,i)=>{bounds[0][i]=Math.min(bounds[0][i],v); bounds[1][i]=Math.max(bounds[1][i],hi[i])})
-      const [block,mode,filter]=args.map(x=>x.replace(/^minecraft:/,''))
+      const block=(op==='setblock'?args.join(' '):args[0]).replace(/^minecraft:/,'')
+      const mode=args[1], filter=args[2]
       for(let x=lo[0];x<=hi[0];x++) for(let y=lo[1];y<=hi[1];y++) for(let z=lo[2];z<=hi[2];z++){
         const p=[x,y,z], inside=p.every((v,i)=>v>lo[i]&&v<hi[i])
         if(mode==='outline'&&inside || mode==='replace'&&filter&&!get(...p).startsWith(filter) || mode==='keep'&&!['?','air'].includes(get(...p))) continue
@@ -29,9 +30,10 @@ function model(site) {
       }
     }
   }
+  for (const name of before) build(name)
   build('sites/'+site+'/build')
   function reachable(start) {
-    const open=(x,y,z)=>/^(air$|.*_door\[.*open=true|.*rail\[|.*button\[|.*pressure_plate\[|redstone_wire|lever|ladder|.*sign(?:\[|\{)|light\[|wall_torch)/.test(get(x,y,z))
+    const open=(x,y,z)=>/^(air$|.*_carpet$|.*_door\[.*open=true|.*rail\[|.*button\[|.*pressure_plate\[|redstone_wire|lever|ladder|.*sign(?:\[|\{)|light\[|wall_torch)/.test(get(x,y,z))
     const seen=new Set(), q=[start]
     for (const p of q) {
       if(seen.has(String(p)))continue

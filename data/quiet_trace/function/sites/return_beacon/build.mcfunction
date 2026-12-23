@@ -1,6 +1,9 @@
 # SURFACE STRUCTURE FOUNDATION — six-block-deep full-block platform fills natural 1–2 block terrain changes without floating sections.
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_return_beacon"]}
-fill ~-36 ~-6 ~-24 ~36 ~-1 ~24 minecraft:cobbled_deepslate
+function quiet_trace:sites/shared/monument_foundation_0
+function quiet_trace:sites/shared/monument_foundation_1
+function quiet_trace:sites/shared/monument_foundation_2
+function quiet_trace:sites/shared/monument_foundation_3
 fill ~-35 ~0 ~-23 ~35 ~0 ~23 minecraft:polished_deepslate
 # Open, supported surface railway causeway crosses the site; the rail gate replaces the centre rail until solved.
 fill ~-48 ~0 ~-2 ~48 ~3 ~2 minecraft:air
@@ -77,3 +80,4 @@ setblock ~17 ~1 ~18 minecraft:polished_blackstone_bricks
 
 function quiet_trace:sites/return_beacon/approach
 function quiet_trace:sites/return_beacon/service_apron
+function quiet_trace:sites/return_beacon/wayfinding

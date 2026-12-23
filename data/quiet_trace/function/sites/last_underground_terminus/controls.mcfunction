@@ -24,7 +24,7 @@ setblock ~ ~2 ~14 minecraft:stone_button[face=floor,facing=north,powered=false]
 fill ~ ~2 ~13 ~ ~3 ~13 minecraft:tuff_bricks
 setblock ~ ~3 ~14 minecraft:dark_oak_wall_sign[facing=south]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["OPEN RETURN","Pull 4 levers","Press button","Follow exit sign"]}}
 setblock ~ ~4 ~13 minecraft:lantern
-setblock ~ ~3 ~ minecraft:oxidized_copper_bulb[lit=false,powered=false]
+setblock ~ ~3 ~-2 minecraft:oxidized_copper_bulb[lit=false,powered=false]
 setblock ~8 ~3 ~-13 minecraft:dark_oak_wall_sign[facing=south]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["SURFACE EXIT","Use ladder","",""]}}
 setblock ~-23 ~1 ~-16 minecraft:barrel[facing=up]
 item replace block ~-23 ~1 ~-16 container.13 with minecraft:written_book[written_book_content={"title":"Last Underground Timetable","author":"Ilyan Rook","generation":0,"pages":["Pull the four marked levers. Press OPEN RETURN. Follow the signs to the ladder.","I wanted the last contact closed so we could trace a way home. I see now what happens when the machine has to choose who gets the ticket.","I took the bridge out myself. I made Vale watch me do it. I am writing this down because he remembers doing it for me."]}] 1

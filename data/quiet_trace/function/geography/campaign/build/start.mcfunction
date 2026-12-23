@@ -1,6 +1,11 @@
 scoreboard players set #cp_layout_ok qt 0
 function quiet_trace:geography/campaign/generated/check_layout
 execute unless score #cp_layout_ok qt matches 1 run return run tellraw @a {text:"Campaign layout changed. Construction is blocked.",color:"red"}
+execute unless score #cn_preflight_done qt matches 1 run return run tellraw @a {text:"Complete the full route preflight before building campaign sites. No blocks were changed.",color:"red"}
+execute unless score #cn_state qt matches 4 run return run tellraw @a {text:"Campaign routes are not fully preflighted. No blocks were changed.",color:"red"}
+execute unless data storage quiet_trace:campaign network{status:"preflight_complete",conflictValidation:"clear"} run return run tellraw @a {text:"Campaign route validation is not clear. No blocks were changed.",color:"red"}
+execute if score #cp_install qt matches 1 unless data storage quiet_trace:campaign network.plannedEdges[31] run return run tellraw @a {text:"The complete 32-link installer graph is not planned. No blocks were changed.",color:"red"}
+execute unless score #cp_install qt matches 1 unless data storage quiet_trace:campaign network.plannedEdges[30] run return run tellraw @a {text:"The complete 31-link site graph is not planned. No blocks were changed.",color:"red"}
 scoreboard players set #cp_conflict qt 0
 function quiet_trace:geography/campaign/generated/already_placed
 execute if score #cp_conflict qt matches 1 run return run tellraw @a {text:"Site already placed. No blocks changed.",color:"yellow"}

@@ -42,10 +42,34 @@ function build(name,o=[0,0,0]) {
     else if(t[0]==='item')books.push(coords(t.slice(3,6),o))
     else if(!line.includes('summon ')&&!line.includes('return 0'))place(line,o)
   }
+  if(name==='sites/pressure_works/vault_shell_seams')
+    for(const y of [3,6,9,12])for(let x=-24;x<=24;x++)for(let z=-18;z<=18;z++)
+      assert.equal(type(x,y,z),'air',`vault slice seam remains open before detailing at ${x},${y},${z}`)
 }
 build('sites/underground/entry',[0,40,0])
 build('sites/underground/cavern')
 build('sites/pressure_works/build')
+assert(largest<=8192,`unbounded Pressure Works fill: ${largest}`)
+const pressureBuild=read('sites/pressure_works/build')
+const shellCalls=pressureBuild.filter(line=>/^function quiet_trace:sites\/pressure_works\/vault_shell_[0-4]$/.test(line))
+assert.equal(shellCalls.length,5,'all bounded vault shell slices are called')
+assert(shellCalls.every((line,index)=>pressureBuild.indexOf(line)<pressureBuild.indexOf('function quiet_trace:sites/pressure_works/vault')),
+  'all vault shell slices run before vault detailing')
+const generatedPartsDir='geography/campaign/generated/construct_part'
+const generatedShellParts=fs.readdirSync(root+generatedPartsDir).sort((a,b)=>
+  Number(a.match(/_(\d+)\.mcfunction$/)?.[1]||0)-Number(b.match(/_(\d+)\.mcfunction$/)?.[1]||0))
+  .map(file=>[file,read(generatedPartsDir+'/'+file.replace(/\.mcfunction$/,''))])
+  .filter(([,lines])=>lines.some(line=>/^function quiet_trace:sites\/pressure_works\/vault_shell_[0-4]$/.test(line)))
+assert.deepEqual(generatedShellParts.map(([,lines])=>lines.find(line=>/^function quiet_trace:sites\/pressure_works\/vault_shell_[0-4]$/.test(line))),
+  shellCalls,'each bounded shell slice has a generated campaign construction part in order')
+assert.equal(new Set(generatedShellParts.map(([file])=>file)).size,5,'shell slices advance in separate campaign parts')
+for(let x=-23;x<=23;x++) for(let z=-17;z<=-13;z++) {
+  const pad=x>=-3&&x<=3&&z>=-17&&z<=-14
+  const cue=z===-15&&[-20,-15,-4,4,15,20].includes(x)
+  const threshold=z===-13&&(x<=-20||x>=20)
+  const expected=pad?'lime_wool':cue?'verdant_froglight':threshold?'waxed_exposed_cut_copper':'polished_deepslate'
+  assert.equal(type(x,6,z),expected,`vibration bridge deck at ${x},6,${z}`)
+}
 for(let z=-33;z<=6;z++)for(let x=-1;x<=1;x++) {
   assert.match(get(x,6-z,z),/stairs\[facing=north/,'descent '+[x,z])
   for(let h=1;h<=3;h++)assert.equal(type(x,6-z+h,z),'air','descent clearance '+[x,z])

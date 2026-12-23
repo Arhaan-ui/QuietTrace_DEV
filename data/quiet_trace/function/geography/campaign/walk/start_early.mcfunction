@@ -33,7 +33,7 @@ scoreboard players operation #cw_dist qt = #cw_bx qt
 scoreboard players operation #cw_dist qt -= #cw_via qt
 execute if score #cw_dist qt matches ..-1 run scoreboard players operation #cw_dist qt *= #cw_neg qt
 scoreboard players operation #cw_length qt += #cw_dist qt
-execute unless score #cw_length qt matches 1..6144 run return run function quiet_trace:geography/campaign/walk/fail
+execute unless score #cw_length qt matches 1..1280 run return run function quiet_trace:geography/campaign/walk/fail
 scoreboard players operation #cw_prev qt = #cw_ay qt
 scoreboard players set #cw_leg qt 0
 scoreboard players set #cw_owned qt 0

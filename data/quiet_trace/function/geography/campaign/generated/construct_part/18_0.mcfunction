@@ -3,8 +3,3 @@ scoreboard players set #cp_part_done qt 0
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_copy_vault"]}
 fill ~-20 ~-2 ~-15 ~20 ~-1 ~15 minecraft:cobbled_deepslate
 fill ~-19 ~0 ~-14 ~19 ~0 ~14 minecraft:polished_deepslate
-fill ~-19 ~1 ~-14 ~19 ~8 ~14 minecraft:deepslate_bricks hollow
-fill ~-18 ~8 ~-13 ~18 ~8 ~13 minecraft:deepslate_tiles
-fill ~-19 ~1 ~-10 ~-19 ~3 ~-8 minecraft:mossy_stone_bricks
-fill ~19 ~2 ~8 ~19 ~4 ~10 minecraft:cracked_deepslate_bricks
-fill ~-4 ~1 ~-14 ~-1 ~2 ~-14 minecraft:cracked_deepslate_bricks

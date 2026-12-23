@@ -1,5 +1,14 @@
 # Stage 25. The stair crosses above the line and lands on the recorder gallery.
 execute if entity @e[type=minecraft:marker,tag=qt_flood_gauge_hall,distance=..2] run return 0
+function quiet_trace:sites/flood_gauge_hall/vault_foundation_0
+function quiet_trace:sites/flood_gauge_hall/vault_foundation_1
+function quiet_trace:sites/flood_gauge_hall/vault_shell_0
+function quiet_trace:sites/flood_gauge_hall/vault_shell_1
+function quiet_trace:sites/flood_gauge_hall/vault_shell_2
+function quiet_trace:sites/flood_gauge_hall/vault_shell_3
+function quiet_trace:sites/flood_gauge_hall/vault_shell_4
+function quiet_trace:sites/flood_gauge_hall/vault_shell_seams_0
+function quiet_trace:sites/flood_gauge_hall/vault_shell_seams_1
 function quiet_trace:sites/flood_gauge_hall/vault
 function quiet_trace:sites/flood_gauge_hall/rail
 function quiet_trace:sites/flood_gauge_hall/flumes

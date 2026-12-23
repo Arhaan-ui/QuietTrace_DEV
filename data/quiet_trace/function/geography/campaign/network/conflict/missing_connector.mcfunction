@@ -1,0 +1,12 @@
+data modify storage quiet_trace:campaign network.conflictValidation set value "conflict"
+data modify storage quiet_trace:campaign network.conflictCell set value {candidateEdge:0,conflictWithEdge:-1,x:0,y:0,z:0,connectorId:0,reason:"missing_site_connector"}
+execute store result storage quiet_trace:campaign network.conflictCell.candidateEdge int 1 run scoreboard players get #cn_edge qt
+execute if score #cn_walk_from qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[0].approach store result storage quiet_trace:campaign network.conflictCell.connectorId int 1 run scoreboard players get #cn_walk_from qt
+execute if score #cn_walk_from qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[0].approach run data modify storage quiet_trace:campaign network.conflictCell.x set from storage quiet_trace:campaign walk.a.x
+execute if score #cn_walk_from qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[0].approach run data modify storage quiet_trace:campaign network.conflictCell.y set from storage quiet_trace:campaign walk.a.y
+execute if score #cn_walk_from qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[0].approach run data modify storage quiet_trace:campaign network.conflictCell.z set from storage quiet_trace:campaign walk.a.z
+execute if score #cn_walk_to qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[1].approach store result storage quiet_trace:campaign network.conflictCell.connectorId int 1 run scoreboard players get #cn_walk_to qt
+execute if score #cn_walk_to qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[1].approach run data modify storage quiet_trace:campaign network.conflictCell.x set from storage quiet_trace:campaign walk.b.x
+execute if score #cn_walk_to qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[1].approach run data modify storage quiet_trace:campaign network.conflictCell.y set from storage quiet_trace:campaign walk.b.y
+execute if score #cn_walk_to qt matches 4..31 unless data storage quiet_trace:campaign network.preflightEdge.connectors[1].approach run data modify storage quiet_trace:campaign network.conflictCell.z set from storage quiet_trace:campaign walk.b.z
+return run function quiet_trace:geography/campaign/network/blocked

@@ -37,3 +37,5 @@ execute if score #cp_batch qt matches 34 run return run function quiet_trace:geo
 execute if score #cp_batch qt matches 35 run return run function quiet_trace:geography/campaign/generated/prepare_part/21_35
 execute if score #cp_batch qt matches 36 run return run function quiet_trace:geography/campaign/generated/prepare_part/21_36
 execute if score #cp_batch qt matches 37 run return run function quiet_trace:geography/campaign/generated/prepare_part/21_37
+execute if score #cp_batch qt matches 38 run return run function quiet_trace:geography/campaign/generated/prepare_part/21_38
+execute if score #cp_batch qt matches 39 run return run function quiet_trace:geography/campaign/generated/prepare_part/21_39

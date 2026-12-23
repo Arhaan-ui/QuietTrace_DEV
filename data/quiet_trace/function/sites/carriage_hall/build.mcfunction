@@ -7,7 +7,12 @@ fill ~-26 ~-2 ~-18 ~26 ~-1 ~18 minecraft:cobbled_deepslate
 fill ~-25 ~0 ~-17 ~25 ~0 ~17 minecraft:polished_deepslate
 
 # Monumental masonry shell, hollow interior and complete full-block roof.
-fill ~-25 ~1 ~-17 ~25 ~11 ~17 minecraft:deepslate_bricks hollow
+function quiet_trace:sites/carriage_hall/shell_0
+function quiet_trace:sites/carriage_hall/shell_1
+function quiet_trace:sites/carriage_hall/shell_2
+function quiet_trace:sites/carriage_hall/shell_3
+function quiet_trace:sites/carriage_hall/shell_4
+function quiet_trace:sites/carriage_hall/shell_seams
 fill ~-24 ~11 ~-16 ~24 ~11 ~16 minecraft:deepslate_tiles
 
 # Four large timber portal frames tie into the floor and roof.
@@ -111,3 +116,4 @@ setblock ~20 ~1 ~-13 minecraft:barrel[facing=up]
 item replace block ~20 ~1 ~-13 container.13 with minecraft:written_book[written_book_content={title:'Passenger Receipt',author:'Mara Bell',generation:0,pages:['The counter on the receipt shows four passengers. The paper is warm where the fifth ticket should be punched. There is no fifth ticket in the drawer.','The book recorded the return before the train left. The train left this hall with four passengers and returned with four passengers, but the ledger lists a fifth arrival time.','The route onward leads to the Freight Lift. Its brake register is stamped with tomorrow’s date.']}] 1
 function quiet_trace:sites/carriage_hall/roof
 function quiet_trace:sites/carriage_hall/timetable_wall
+function quiet_trace:sites/carriage_hall/wayfinding

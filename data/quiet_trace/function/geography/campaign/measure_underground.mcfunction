@@ -14,4 +14,5 @@ execute store result storage quiet_trace:campaign work.roof_low int 1 run scoreb
 scoreboard players add #cp_roof qt 4
 execute store result storage quiet_trace:campaign work.roof_high int 1 run scoreboard players get #cp_roof qt
 execute if score #cp_dz qt matches -50.. at @s run function quiet_trace:geography/campaign/check_rock with storage quiet_trace:campaign work
+execute if score #cp_stage qt matches 9 run function quiet_trace:sites/pump/survey_sample
 execute unless score #cp_reason qt matches 0 run scoreboard players set #cp_bad qt 1

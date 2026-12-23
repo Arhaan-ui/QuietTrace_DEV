@@ -5,3 +5,4 @@ execute if score #cp_batch qt matches 2 run return run function quiet_trace:geog
 execute if score #cp_batch qt matches 3 run return run function quiet_trace:geography/campaign/generated/prepare_part/6_3
 execute if score #cp_batch qt matches 4 run return run function quiet_trace:geography/campaign/generated/prepare_part/6_4
 execute if score #cp_batch qt matches 5 run return run function quiet_trace:geography/campaign/generated/prepare_part/6_5
+execute if score #cp_batch qt matches 6 run return run function quiet_trace:geography/campaign/generated/prepare_part/6_6

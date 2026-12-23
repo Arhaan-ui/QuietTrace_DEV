@@ -45,3 +45,7 @@ setblock ~99 ~41 ~-31 minecraft:air
 setblock ~98 ~41 ~-31 minecraft:air
 setblock ~99 ~42 ~-31 minecraft:air
 setblock ~98 ~42 ~-31 minecraft:air
+# Step up from the ladder landing through the north-facing portal. This block
+# is the exact surface port saved for the campaign's left-continuation trail.
+setblock ~98 ~39 ~-32 minecraft:polished_deepslate
+setblock ~99 ~39 ~-32 minecraft:polished_deepslate

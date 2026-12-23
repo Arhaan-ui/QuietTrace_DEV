@@ -1,6 +1,6 @@
 # Three stepped vaults. The deep sill carries both sealed end departments.
+# The main hall shell is built in bounded campaign construction slices before this detail pass.
 fill ~-25 ~-2 ~-19 ~25 ~-1 ~19 minecraft:tuff_bricks
-fill ~-25 ~0 ~-19 ~25 ~14 ~19 minecraft:deepslate_bricks hollow
 fill ~-25 ~0 ~-19 ~25 ~0 ~19 minecraft:polished_deepslate
 fill ~-21 ~14 ~-16 ~21 ~18 ~16 minecraft:deepslate_tiles hollow
 fill ~-20 ~14 ~-15 ~20 ~14 ~15 minecraft:air

@@ -24,6 +24,8 @@ setblock ~2 ~0 ~-1 minecraft:dead_bush
 
 # The survey key is a pressure plate on the cairn shoulder. The three keys must be pressed in order.
 setblock ~1 ~1 ~0 minecraft:stone_pressure_plate[powered=false]
+setblock ~2 ~0 ~0 minecraft:polished_andesite
+setblock ~2 ~1 ~0 minecraft:spruce_sign[rotation=4,waterlogged=false]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["FIRST MARK","STEP ON PLATE","FOLLOW THE","SAME BEARING"]},back_text:{has_glowing_text:1b,color:"yellow",messages:["FIRST MARK","STEP ON PLATE","FOLLOW THE","SAME BEARING"]}}
 
 # FUNCTIONAL WAYFINDING BEACON: a complete 3x3 iron base and a real beacon block.
 fill ~3 ~-1 ~-1 ~5 ~-1 ~1 minecraft:iron_block

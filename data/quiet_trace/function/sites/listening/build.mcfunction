@@ -104,3 +104,4 @@ setblock ~-2 ~1 ~6 minecraft:stone_bricks
 setblock ~2 ~1 ~6 minecraft:stone_bricks
 setblock ~-2 ~2 ~6 minecraft:lantern[hanging=false]
 setblock ~2 ~2 ~6 minecraft:lantern[hanging=false]
+function quiet_trace:sites/listening/wayfinding

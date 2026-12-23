@@ -9,3 +9,4 @@ execute if score #cp_batch qt matches 6 run return run execute positioned ~ ~-40
 execute if score #cp_batch qt matches 7 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/15_7
 execute if score #cp_batch qt matches 8 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/15_8
 execute if score #cp_batch qt matches 9 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/15_9
+execute if score #cp_batch qt matches 10 run return run execute positioned ~ ~-40 ~ run function quiet_trace:geography/campaign/generated/construct_part/15_10

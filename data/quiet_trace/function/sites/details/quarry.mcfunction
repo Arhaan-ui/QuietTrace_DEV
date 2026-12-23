@@ -2,7 +2,6 @@
 fill ~-26 ~-6 ~-17 ~26 ~-4 ~17 minecraft:deepslate
 fill ~-26 ~-3 ~-17 ~26 ~-1 ~17 minecraft:tuff
 fill ~-26 ~0 ~-17 ~26 ~0 ~17 minecraft:andesite
-fill ~-24 ~1 ~-15 ~24 ~6 ~15 minecraft:air
 fill ~-11 ~-2 ~-7 ~11 ~0 ~5 minecraft:air
 fill ~-12 ~-3 ~-8 ~12 ~-3 ~6 minecraft:polished_deepslate
 fill ~-10 ~-3 ~-6 ~9 ~-3 ~4 minecraft:stone

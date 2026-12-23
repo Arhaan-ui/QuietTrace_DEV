@@ -1,7 +1,7 @@
 # Bonded raft and stepped vault. The gallery on the north side continues into the winding house.
 fill ~-25 ~-2 ~-18 ~29 ~-1 ~18 minecraft:cobbled_deepslate
 fill ~-24 ~0 ~-17 ~28 ~0 ~17 minecraft:polished_deepslate
-fill ~-24 ~1 ~-17 ~28 ~11 ~17 minecraft:deepslate_bricks hollow
+# The main hall shell is built in bounded campaign slices before this detail pass.
 fill ~-23 ~11 ~-16 ~27 ~11 ~16 minecraft:deepslate_tiles
 fill ~-22 ~12 ~-9 ~21 ~12 ~9 minecraft:deepslate_tiles
 fill ~-21 ~11 ~-8 ~20 ~11 ~8 minecraft:air

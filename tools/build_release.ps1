@@ -1,4 +1,7 @@
-param([switch]$WriteArchive)
+param(
+    [switch]$WriteArchive,
+    [string]$OutputPath = "QuietTrace-development.zip"
+)
 $ErrorActionPreference = "Stop"
 $project = Split-Path -Parent $PSScriptRoot
 $pack = Get-Content -Raw -LiteralPath (Join-Path $project "pack.mcmeta") | ConvertFrom-Json
@@ -36,7 +39,14 @@ try {
     $hash = [System.Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($stream.ToArray())).ToLowerInvariant()
     Write-Output "SHA-256 $hash"
     if ($WriteArchive) {
-        $dest = Join-Path $project "QuietTrace-development.zip"
+        if ([string]::IsNullOrWhiteSpace($OutputPath)) { throw "OutputPath must name a new archive file." }
+        if ([System.IO.Path]::IsPathRooted($OutputPath)) {
+            $dest = [System.IO.Path]::GetFullPath($OutputPath)
+        } else {
+            $dest = Join-Path $project $OutputPath
+        }
+        $destDirectory = [System.IO.Path]::GetDirectoryName($dest)
+        if (![System.IO.Directory]::Exists($destDirectory)) { throw "Output directory does not exist: $destDirectory" }
         $outStream = [System.IO.File]::Open($dest, [System.IO.FileMode]::CreateNew)
         try { $stream.Position = 0; $stream.CopyTo($outStream) } finally { $outStream.Dispose() }
         Write-Output $dest

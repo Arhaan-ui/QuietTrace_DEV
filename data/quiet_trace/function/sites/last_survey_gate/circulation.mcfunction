@@ -41,12 +41,12 @@ fill ~7 ~-6 ~18 ~7 ~-3 ~24 minecraft:chiseled_bookshelf[facing=west]
 fill ~-7 ~-2 ~22 ~7 ~-2 ~22 minecraft:dark_oak_log[axis=x]
 setblock ~-5 ~-3 ~22 minecraft:lantern[hanging=true]
 setblock ~5 ~-3 ~22 minecraft:lantern[hanging=true]
-setblock ~-21 ~1 ~-15 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["Vale","","",""]}}
-setblock ~21 ~1 ~-15 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["Bell","","",""]}}
-setblock ~-21 ~1 ~19 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["Rook","","",""]}}
-setblock ~21 ~1 ~19 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["Dyer","","",""]}}
+setblock ~-21 ~1 ~-15 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["E. VALE","SET MARK","",""]}}
+setblock ~21 ~1 ~-15 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["MARA BELL","SET MARK","",""]}}
+setblock ~-21 ~1 ~19 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["ILYAN ROOK","SET MARK","",""]}}
+setblock ~21 ~1 ~19 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["ADA DYER","SET MARK","",""]}}
 setblock ~16 ~1 ~17 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["Receiver below","","",""]}}
-setblock ~0 ~1 ~26 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["Record court","","",""]}}
+setblock ~0 ~1 ~26 minecraft:dark_oak_sign[rotation=8]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["SET FOUR MARKS","PRESS KEY AFTER","ALL FOUR",""]}}
 
 # Two pedestrian exits from the covered through-line. The roof remains supported by the solid flanks.
 fill ~-13 ~0 ~-3 ~-10 ~2 ~-3 minecraft:air

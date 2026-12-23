@@ -1,4 +1,4 @@
-# Glazed assay office, inset east instrument bench and observation return.
+# Glazed assay office, timber-framed roof, inset east instrument bench and observation return.
 fill ~6 ~0 ~-14 ~17 ~0 ~-6 minecraft:polished_deepslate
 fill ~6 ~1 ~-14 ~17 ~4 ~-6 minecraft:deepslate_bricks
 fill ~7 ~1 ~-13 ~16 ~4 ~-7 minecraft:air
@@ -21,14 +21,14 @@ fill ~6 ~5 ~-14 ~6 ~5 ~-6 minecraft:dark_oak_log[axis=z]
 fill ~11 ~5 ~-14 ~11 ~5 ~-6 minecraft:dark_oak_log[axis=z]
 fill ~17 ~5 ~-14 ~17 ~5 ~-6 minecraft:dark_oak_log[axis=z]
 fill ~7 ~1 ~-6 ~9 ~3 ~-6 minecraft:air
-fill ~7 ~4 ~-6 ~9 ~4 ~-6 minecraft:waxed_weathered_cut_copper
+fill ~7 ~4 ~-6 ~9 ~4 ~-6 minecraft:dark_oak_log[axis=x]
 fill ~6 ~0 ~-5 ~13 ~0 ~-4 minecraft:spruce_planks
 fill ~6 ~-3 ~-5 ~6 ~-1 ~-4 minecraft:stripped_spruce_log
 fill ~10 ~-3 ~-5 ~10 ~-1 ~-4 minecraft:stripped_spruce_log
 fill ~6 ~1 ~-4 ~10 ~1 ~-4 minecraft:dark_oak_fence
 setblock ~6 ~1 ~-5 minecraft:dark_oak_fence
 fill ~6 ~1 ~-7 ~6 ~1 ~-6 minecraft:stripped_spruce_log
-fill ~5 ~6 ~-15 ~18 ~6 ~-15 minecraft:waxed_weathered_cut_copper
+fill ~5 ~6 ~-15 ~18 ~6 ~-15 minecraft:dark_oak_log[axis=x]
 fill ~5 ~6 ~-14 ~18 ~6 ~-14 minecraft:deepslate_tiles
 fill ~5 ~7 ~-13 ~18 ~7 ~-13 minecraft:deepslate_tiles
 fill ~6 ~6 ~-13 ~6 ~6 ~-13 minecraft:dark_oak_planks
@@ -52,8 +52,8 @@ fill ~5 ~7 ~-7 ~18 ~7 ~-7 minecraft:deepslate_tiles
 fill ~6 ~6 ~-7 ~6 ~6 ~-7 minecraft:dark_oak_planks
 fill ~17 ~6 ~-7 ~17 ~6 ~-7 minecraft:dark_oak_planks
 fill ~5 ~6 ~-6 ~18 ~6 ~-6 minecraft:deepslate_tiles
-fill ~5 ~6 ~-5 ~18 ~6 ~-5 minecraft:waxed_weathered_cut_copper
-fill ~5 ~8 ~-10 ~18 ~8 ~-10 minecraft:waxed_exposed_cut_copper_slab
+fill ~5 ~6 ~-5 ~18 ~6 ~-5 minecraft:dark_oak_log[axis=x]
+fill ~5 ~8 ~-10 ~18 ~8 ~-10 minecraft:deepslate_tile_slab[type=bottom]
 fill ~7 ~5 ~-13 ~10 ~5 ~-7 minecraft:spruce_planks
 fill ~12 ~5 ~-13 ~16 ~5 ~-7 minecraft:spruce_planks
 setblock ~11 ~4 ~-10 minecraft:lantern[hanging=true]

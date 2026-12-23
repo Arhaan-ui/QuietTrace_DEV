@@ -1,5 +1,11 @@
 # Freight Lift, stage 21. Rail datum is forty blocks below the surface.
 execute if entity @e[type=minecraft:marker,tag=qt_freight_lift,distance=..2] run return 0
+function quiet_trace:sites/freight_lift/hall_shell_0
+function quiet_trace:sites/freight_lift/hall_shell_1
+function quiet_trace:sites/freight_lift/hall_shell_2
+function quiet_trace:sites/freight_lift/hall_shell_3
+function quiet_trace:sites/freight_lift/hall_shell_seams_0
+function quiet_trace:sites/freight_lift/hall_shell_seams_1
 function quiet_trace:sites/freight_lift/hall
 function quiet_trace:sites/freight_lift/winding_house
 function quiet_trace:sites/freight_lift/approach

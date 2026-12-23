@@ -1,7 +1,7 @@
 # Double bent headframe. A braced drum stage carries a two-chain skip above the exposed seam.
 fill ~-11 ~-3 ~-6 ~-11 ~0 ~-6 minecraft:deepslate_bricks
 fill ~-11 ~1 ~-6 ~-11 ~13 ~-6 minecraft:stripped_spruce_log
-setblock ~-11 ~1 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~-11 ~1 ~-6 minecraft:deepslate_bricks
 setblock ~-11 ~7 ~-6 minecraft:waxed_weathered_cut_copper
 setblock ~-11 ~12 ~-6 minecraft:waxed_weathered_cut_copper
 setblock ~-10 ~10 ~-6 minecraft:stripped_dark_oak_log[axis=x]
@@ -10,7 +10,7 @@ setblock ~-9 ~11 ~-6 minecraft:stripped_dark_oak_log[axis=x]
 setblock ~-11 ~11 ~-4 minecraft:stripped_dark_oak_log[axis=z]
 fill ~-11 ~-3 ~3 ~-11 ~0 ~3 minecraft:deepslate_bricks
 fill ~-11 ~1 ~3 ~-11 ~13 ~3 minecraft:stripped_spruce_log
-setblock ~-11 ~1 ~3 minecraft:waxed_weathered_cut_copper
+setblock ~-11 ~1 ~3 minecraft:deepslate_bricks
 setblock ~-11 ~7 ~3 minecraft:waxed_weathered_cut_copper
 setblock ~-11 ~12 ~3 minecraft:waxed_weathered_cut_copper
 setblock ~-10 ~10 ~3 minecraft:stripped_dark_oak_log[axis=x]
@@ -19,7 +19,7 @@ setblock ~-9 ~11 ~3 minecraft:stripped_dark_oak_log[axis=x]
 setblock ~-11 ~11 ~1 minecraft:stripped_dark_oak_log[axis=z]
 fill ~-4 ~-3 ~-6 ~-4 ~0 ~-6 minecraft:deepslate_bricks
 fill ~-4 ~1 ~-6 ~-4 ~13 ~-6 minecraft:stripped_spruce_log
-setblock ~-4 ~1 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~-4 ~1 ~-6 minecraft:deepslate_bricks
 setblock ~-4 ~7 ~-6 minecraft:waxed_weathered_cut_copper
 setblock ~-4 ~12 ~-6 minecraft:waxed_weathered_cut_copper
 setblock ~-5 ~10 ~-6 minecraft:stripped_dark_oak_log[axis=x]
@@ -28,7 +28,7 @@ setblock ~-6 ~11 ~-6 minecraft:stripped_dark_oak_log[axis=x]
 setblock ~-4 ~11 ~-4 minecraft:stripped_dark_oak_log[axis=z]
 fill ~-4 ~-3 ~3 ~-4 ~0 ~3 minecraft:deepslate_bricks
 fill ~-4 ~1 ~3 ~-4 ~13 ~3 minecraft:stripped_spruce_log
-setblock ~-4 ~1 ~3 minecraft:waxed_weathered_cut_copper
+setblock ~-4 ~1 ~3 minecraft:deepslate_bricks
 setblock ~-4 ~7 ~3 minecraft:waxed_weathered_cut_copper
 setblock ~-4 ~12 ~3 minecraft:waxed_weathered_cut_copper
 setblock ~-5 ~10 ~3 minecraft:stripped_dark_oak_log[axis=x]

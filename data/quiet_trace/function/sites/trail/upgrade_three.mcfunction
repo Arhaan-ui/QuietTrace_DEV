@@ -9,6 +9,8 @@ setblock ~1 ~8 ~0 minecraft:spruce_log[axis=x]
 setblock ~1 ~7 ~0 minecraft:iron_chain[axis=y]
 setblock ~1 ~6 ~0 minecraft:lantern[hanging=true]
 setblock ~-1 ~7 ~0 minecraft:cracked_deepslate_bricks
+setblock ~2 ~0 ~0 minecraft:polished_andesite
+setblock ~2 ~1 ~0 minecraft:spruce_sign[rotation=4,waterlogged=false]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["THIRD MARK","STEP ON PLATE","LOOK FOR THE","MARKED ENTRY"]},back_text:{has_glowing_text:1b,color:"yellow",messages:["THIRD MARK","STEP ON PLATE","LOOK FOR THE","MARKED ENTRY"]}}
 
 # FUNCTIONAL WAYFINDING BEACON: a complete 3x3 iron base and a real beacon block.
 fill ~3 ~-1 ~-1 ~5 ~-1 ~1 minecraft:iron_block

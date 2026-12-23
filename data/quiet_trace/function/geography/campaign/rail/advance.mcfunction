@@ -1,4 +1,7 @@
 execute if score #cr_bad qt matches 1 run return run function quiet_trace:geography/campaign/rail/fail
+execute if score #cr_dispatch qt matches 2 if score #cn_preflight qt matches 1 run data modify storage quiet_trace:campaign rail_point.support set value []
+execute if score #cr_dispatch qt matches 2 if score #cn_preflight qt matches 1 run function quiet_trace:geography/campaign/rail/capture_support with storage quiet_trace:campaign rail_point
+execute if score #cr_dispatch qt matches 2 if score #cn_preflight qt matches 1 run data modify storage quiet_trace:campaign rail_link.path append from storage quiet_trace:campaign rail_point
 execute if score #cr_state qt matches 5 run scoreboard players set #cr_state qt 6
 execute if score #cr_state qt matches 6 run function quiet_trace:geography/campaign/rail/place with storage quiet_trace:campaign rail_point
 function quiet_trace:geography/campaign/rail/release with storage quiet_trace:campaign rail_point

@@ -3,14 +3,14 @@ fill ~14 ~0 ~5 ~23 ~0 ~14 minecraft:polished_deepslate
 fill ~15 ~1 ~6 ~22 ~1 ~13 minecraft:spruce_planks
 fill ~14 ~1 ~8 ~14 ~1 ~11 minecraft:spruce_stairs[facing=east]
 fill ~16 ~2 ~7 ~16 ~7 ~7 minecraft:stripped_spruce_log
-setblock ~16 ~2 ~7 minecraft:waxed_weathered_cut_copper
+setblock ~16 ~2 ~7 minecraft:waxed_exposed_cut_copper
 fill ~16 ~2 ~12 ~16 ~7 ~12 minecraft:stripped_spruce_log
-setblock ~16 ~2 ~12 minecraft:waxed_weathered_cut_copper
+setblock ~16 ~2 ~12 minecraft:waxed_exposed_cut_copper
 fill ~16 ~7 ~7 ~16 ~7 ~12 minecraft:dark_oak_log[axis=z]
 fill ~22 ~2 ~7 ~22 ~7 ~7 minecraft:stripped_spruce_log
-setblock ~22 ~2 ~7 minecraft:waxed_weathered_cut_copper
+setblock ~22 ~2 ~7 minecraft:waxed_exposed_cut_copper
 fill ~22 ~2 ~12 ~22 ~7 ~12 minecraft:stripped_spruce_log
-setblock ~22 ~2 ~12 minecraft:waxed_weathered_cut_copper
+setblock ~22 ~2 ~12 minecraft:waxed_exposed_cut_copper
 fill ~22 ~7 ~7 ~22 ~7 ~12 minecraft:dark_oak_log[axis=z]
 fill ~16 ~7 ~7 ~22 ~7 ~7 minecraft:dark_oak_log[axis=x]
 fill ~16 ~7 ~12 ~22 ~7 ~12 minecraft:dark_oak_log[axis=x]

@@ -95,3 +95,5 @@ item replace block ~-5 ~1 ~5 container.13 with minecraft:written_book[written_bo
 setblock ~5 ~1 ~3 minecraft:barrel[facing=up]
 item replace block ~5 ~1 ~3 container.13 with minecraft:written_book[written_book_content={"title":"Loose Pages - Worktable","author":"Ada Dyer","generation":0,"pages":["Mara puts a cup upside down when she has washed it. I put mine on its side so it dries.","Two cups on the shelf. Both upside down. She says I have done that for years."]}] 1
 function quiet_trace:sites/details/interaction_cabin
+function quiet_trace:sites/cabin/wayfinding
+function quiet_trace:sites/cabin/entry_rack

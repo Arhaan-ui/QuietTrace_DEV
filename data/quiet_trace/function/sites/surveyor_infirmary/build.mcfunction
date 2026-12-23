@@ -1,8 +1,15 @@
 # Monumental underground hall: broad stepped foundation, continuous floor, masonry shell, ribs and a protected rail spine.
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_surveyor_infirmary"]}
-fill ~-30 ~-3 ~-22 ~30 ~-1 ~22 minecraft:cobbled_deepslate
+function quiet_trace:sites/shared/monument_hall_foundation_0
+function quiet_trace:sites/shared/monument_hall_foundation_1
+function quiet_trace:sites/shared/monument_hall_foundation_2
 fill ~-29 ~0 ~-21 ~29 ~0 ~21 minecraft:polished_deepslate
-fill ~-28 ~1 ~-20 ~28 ~11 ~20 minecraft:deepslate_bricks hollow
+function quiet_trace:sites/shared/monument_shell_0
+function quiet_trace:sites/shared/monument_shell_1
+function quiet_trace:sites/shared/monument_shell_2
+function quiet_trace:sites/shared/monument_shell_3
+function quiet_trace:sites/shared/monument_shell_4
+function quiet_trace:sites/shared/monument_shell_seams
 fill ~-28 ~11 ~-20 ~28 ~11 ~20 minecraft:deepslate_tiles
 # Full-height piers and roof ties carry the long ceiling; no slab spans are used as roof structure.
 fill ~-24 ~1 ~-16 ~-24 ~10 ~-16 minecraft:dark_oak_log[axis=y]
@@ -92,3 +99,4 @@ setblock ~-12 ~10 ~14 minecraft:lantern[hanging=true]
 setblock ~12 ~10 ~-14 minecraft:lantern[hanging=true]
 function quiet_trace:sites/surveyor_infirmary/roof
 function quiet_trace:sites/surveyor_infirmary/ward_wall
+function quiet_trace:sites/surveyor_infirmary/wayfinding

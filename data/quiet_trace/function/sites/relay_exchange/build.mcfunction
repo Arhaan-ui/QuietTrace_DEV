@@ -59,3 +59,4 @@ fill ~18 ~1 ~3 ~18 ~4 ~3 minecraft:polished_blackstone_bricks
 fill ~18 ~4 ~-3 ~18 ~4 ~3 minecraft:deepslate_tiles
 function quiet_trace:sites/relay_exchange/roof
 function quiet_trace:sites/relay_exchange/bus_wall
+function quiet_trace:sites/relay_exchange/wayfinding

@@ -5,6 +5,3 @@ execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~50 ~-48
 execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~-49 ~-48 ~-34 ~49 ~10 ~-34 minecraft:cobbled_deepslate replace minecraft:water
 execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~-49 ~-48 ~39 ~49 ~10 ~39 minecraft:cobbled_deepslate replace minecraft:water
 execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~-50 ~-48 ~-34 ~-35 ~-1 ~-19 minecraft:cobbled_deepslate replace minecraft:air
-execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~-50 ~-48 ~-34 ~-35 ~-1 ~-19 minecraft:cobbled_deepslate replace minecraft:cave_air
-execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~-50 ~-48 ~-34 ~-35 ~-1 ~-19 minecraft:cobbled_deepslate replace minecraft:water
-execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~-50 ~-48 ~-34 ~-35 ~-1 ~-19 minecraft:cobbled_deepslate replace minecraft:sand

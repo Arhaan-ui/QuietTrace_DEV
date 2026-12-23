@@ -5,6 +5,8 @@ scoreboard players set #cp_auto qt 0
 scoreboard players set #cp_build_stage qt 0
 scoreboard players set #cn_state qt 0
 scoreboard players set #cn_edge qt 0
+scoreboard players set #cn_preflight qt 0
+scoreboard players set #cn_preflight_done qt 0
 data remove storage quiet_trace:campaign walk
 data remove storage quiet_trace:campaign walk_input
 data remove storage quiet_trace:campaign walk_links

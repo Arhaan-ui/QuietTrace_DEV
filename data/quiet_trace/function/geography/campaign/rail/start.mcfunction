@@ -38,7 +38,7 @@ scoreboard players operation #cr_turnlo qt = #cr_turnx qt
 scoreboard players remove #cr_turnlo qt 2
 scoreboard players operation #cr_turnhi qt = #cr_turnx qt
 scoreboard players add #cr_turnhi qt 2
-data modify storage quiet_trace:campaign rail_link set value {status:"checking"}
+data modify storage quiet_trace:campaign rail_link set value {status:"checking",path:[]}
 execute store result storage quiet_trace:campaign rail_link.cut int 1 run scoreboard players get #cr_cut qt
 data modify storage quiet_trace:campaign rail_link.from set from storage quiet_trace:campaign rail_input.from
 data modify storage quiet_trace:campaign rail_link.to set from storage quiet_trace:campaign rail_input.to

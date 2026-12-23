@@ -36,10 +36,33 @@ function build(path,dy=0){
     if(line.startsWith('item ')){books.push(coords(line.split(' ').slice(3,6)));continue}
     write(line,dy)
   }
+  if(path==='sites/flood_gauge_hall/vault_shell_seams_1')
+    for(const y of [3,5,7,9])assert.equal(id(0,y,0),'air',`gauge hall shell seam remains clear before vault detailing at y=${y}`)
 }
 build('sites/underground/entry',40)
 build('sites/underground/cavern')
 build('sites/flood_gauge_hall/build')
+assert(largest<=8192,`unbounded Flood Gauge Hall fill: ${largest}`)
+const floodBuild=read('sites/flood_gauge_hall/build').split(/\r?\n/).filter(Boolean)
+const stagedCalls=floodBuild.filter(line=>/^function quiet_trace:sites\/flood_gauge_hall\/(?:vault_foundation_[01]|vault_shell_[0-4]|vault_shell_seams_[01])$/.test(line))
+const expectedCalls=[
+  'function quiet_trace:sites/flood_gauge_hall/vault_foundation_0',
+  'function quiet_trace:sites/flood_gauge_hall/vault_foundation_1',
+  ...[0,1,2,3,4].map(i=>`function quiet_trace:sites/flood_gauge_hall/vault_shell_${i}`),
+  'function quiet_trace:sites/flood_gauge_hall/vault_shell_seams_0',
+  'function quiet_trace:sites/flood_gauge_hall/vault_shell_seams_1'
+]
+assert.deepEqual(stagedCalls,expectedCalls,'foundation, shell, and seam batches run in safe order')
+assert(stagedCalls.every(line=>floodBuild.indexOf(line)<floodBuild.indexOf('function quiet_trace:sites/flood_gauge_hall/vault')),
+  'all bounded gauge-hall shell batches run before vault detailing')
+const generatedPartsDir='geography/campaign/generated/construct_part'
+const generatedShellParts=fs.readdirSync('data/quiet_trace/function/'+generatedPartsDir).sort((a,b)=>
+  Number(a.match(/_(\d+)\.mcfunction$/)?.[1]||0)-Number(b.match(/_(\d+)\.mcfunction$/)?.[1]||0))
+  .map(file=>[file,read(generatedPartsDir+'/'+file.replace(/\.mcfunction$/,'')).split(/\r?\n/)])
+  .filter(([,lines])=>lines.some(line=>/^function quiet_trace:sites\/flood_gauge_hall\/(?:vault_foundation_[01]|vault_shell_[0-4]|vault_shell_seams_[01])$/.test(line)))
+assert.deepEqual(generatedShellParts.map(([,lines])=>lines.find(line=>/^function quiet_trace:sites\/flood_gauge_hall\/(?:vault_foundation_[01]|vault_shell_[0-4]|vault_shell_seams_[01])$/.test(line))),
+  stagedCalls,'each gauge-hall foundation/shell batch has its own generated construction part in order')
+assert.equal(new Set(generatedShellParts.map(([file])=>file)).size,9,'gauge-hall build advances through nine dedicated campaign parts')
 for(let z=-33;z<=2;z++)for(let x=-1;x<=1;x++){
   assert(get(x,6-z,z).includes('stairs[facing=north'),'tread '+[x,z])
   for(let h=1;h<=3;h++)assert.equal(id(x,6-z+h,z),'air','clearance '+[x,z,h])

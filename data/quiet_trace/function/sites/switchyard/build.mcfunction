@@ -2,7 +2,11 @@
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_switchyard"]}
 fill ~-23 ~-2 ~-18 ~23 ~-1 ~18 minecraft:cobbled_deepslate
 fill ~-22 ~0 ~-17 ~22 ~0 ~17 minecraft:polished_deepslate
-fill ~-22 ~1 ~-17 ~22 ~9 ~17 minecraft:deepslate_bricks hollow
+function quiet_trace:sites/switchyard/shell_0
+function quiet_trace:sites/switchyard/shell_1
+function quiet_trace:sites/switchyard/shell_2
+function quiet_trace:sites/switchyard/shell_3
+function quiet_trace:sites/switchyard/shell_seams
 fill ~-21 ~9 ~-16 ~21 ~9 ~16 minecraft:deepslate_tiles
 # Long-used corners show irregular repairs and water staining from the upper access shaft.
 fill ~-22 ~1 ~-14 ~-22 ~3 ~-11 minecraft:mossy_stone_bricks
@@ -101,3 +105,4 @@ setblock ~-4 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
 setblock ~0 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
 setblock ~4 ~2 ~3 minecraft:oxidized_copper_bulb[lit=false]
 function quiet_trace:sites/switchyard/roof
+function quiet_trace:sites/switchyard/wayfinding

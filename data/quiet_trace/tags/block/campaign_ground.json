@@ -3,11 +3,11 @@
   "values": [
     "minecraft:grass_block", "minecraft:dirt", "minecraft:coarse_dirt",
     "minecraft:rooted_dirt", "minecraft:podzol", "minecraft:mycelium",
-    "minecraft:mud", "minecraft:packed_mud", "minecraft:stone",
+    "minecraft:mud", "minecraft:packed_mud", "minecraft:muddy_mangrove_roots", "minecraft:stone",
     "minecraft:granite", "minecraft:diorite", "minecraft:andesite",
     "minecraft:deepslate", "minecraft:tuff", "minecraft:calcite",
     "minecraft:sandstone", "minecraft:red_sandstone", "minecraft:terracotta",
     "minecraft:sand", "minecraft:red_sand", "minecraft:gravel",
-    "minecraft:snow", "minecraft:snow_block"
+    "minecraft:snow", "minecraft:snow_block", "minecraft:packed_ice"
   ]
 }

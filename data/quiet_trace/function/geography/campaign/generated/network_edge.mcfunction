@@ -96,8 +96,8 @@ execute if score #cn_edge qt matches 23 run scoreboard players set #cw_from qt 2
 execute if score #cn_edge qt matches 23 run scoreboard players set #cw_to qt 25
 execute if score #cn_edge qt matches 23 run scoreboard players set #cn_mode qt 0
 execute if score #cn_edge qt matches 23 run scoreboard players set #cn_valid qt 1
-execute if score #cn_edge qt matches 24 run scoreboard players set #cw_from qt 8
-execute if score #cn_edge qt matches 24 run scoreboard players set #cw_to qt 17
+execute if score #cn_edge qt matches 24 run scoreboard players set #cw_from qt 6
+execute if score #cn_edge qt matches 24 run scoreboard players set #cw_to qt 13
 execute if score #cn_edge qt matches 24 run scoreboard players set #cn_mode qt 0
 execute if score #cn_edge qt matches 24 run scoreboard players set #cn_valid qt 1
 execute if score #cn_edge qt matches 25 run scoreboard players set #cw_from qt 17
@@ -124,3 +124,7 @@ execute if score #cn_edge qt matches 30 run scoreboard players set #cw_from qt 3
 execute if score #cn_edge qt matches 30 run scoreboard players set #cw_to qt 29
 execute if score #cn_edge qt matches 30 run scoreboard players set #cn_mode qt 0
 execute if score #cn_edge qt matches 30 run scoreboard players set #cn_valid qt 1
+execute if score #cn_edge qt matches 31 run scoreboard players set #cw_from qt 3
+execute if score #cn_edge qt matches 31 run scoreboard players set #cw_to qt 4
+execute if score #cn_edge qt matches 31 run scoreboard players set #cn_mode qt 0
+execute if score #cn_edge qt matches 31 run scoreboard players set #cn_valid qt 1

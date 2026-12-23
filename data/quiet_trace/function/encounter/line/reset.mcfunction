@@ -7,6 +7,7 @@ execute if score #audio_owner qt matches 1 run scoreboard players set #audio_own
 scoreboard players add #line_id qt 1
 scoreboard players set #line_phase qt 0
 scoreboard players set #line_timer qt 0
+scoreboard players set #audio_silence qt 0
 scoreboard players set #line_lease qt 0
 scoreboard players set #railstep qt 0
 scoreboard players set #lz_active qt 0

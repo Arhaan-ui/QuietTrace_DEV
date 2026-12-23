@@ -6,5 +6,3 @@ fill ~-1 ~0 ~24 ~1 ~4 ~30 minecraft:air replace #quiet_trace:campaign_ground
 fill ~-14 ~-12 ~-14 ~1 ~-1 ~31 minecraft:cobbled_deepslate replace minecraft:air
 fill ~-14 ~-12 ~-14 ~1 ~-1 ~31 minecraft:cobbled_deepslate replace minecraft:cave_air
 fill ~-14 ~-12 ~-14 ~1 ~-1 ~31 minecraft:cobbled_deepslate replace minecraft:water
-fill ~-14 ~0 ~-14 ~1 ~9 ~31 minecraft:air replace #quiet_trace:campaign_ground
-fill ~-14 ~0 ~-14 ~1 ~8 ~31 minecraft:air replace #minecraft:logs

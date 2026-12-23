@@ -9,6 +9,9 @@ data remove storage quiet_trace:campaign walk
 data remove storage quiet_trace:campaign walk_input
 scoreboard players set #cw_variant qt 0
 data modify storage quiet_trace:campaign network.attempts set value []
+data remove storage quiet_trace:campaign network.detourSite
+data remove storage quiet_trace:campaign network.detour_input
+data remove storage quiet_trace:campaign network.terrainObstacle
 scoreboard players set #cn_state qt 1
 data modify storage quiet_trace:campaign network.status set value "building"
 execute if score #cp_install qt matches 1 run scoreboard players set #install_pending qt 1

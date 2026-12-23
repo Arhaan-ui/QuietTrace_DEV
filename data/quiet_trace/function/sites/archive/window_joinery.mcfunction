@@ -1,0 +1,195 @@
+# Final exterior window pass. Keep two repeated openings centered in each bay.
+# Close the former third bay on both elevations at all three window heights.
+fill ~25 ~2 ~-16 ~27 ~3 ~-16 minecraft:spruce_planks
+fill ~25 ~6 ~-16 ~27 ~7 ~-16 minecraft:spruce_planks
+fill ~25 ~11 ~-16 ~27 ~13 ~-16 minecraft:spruce_planks
+fill ~25 ~2 ~1 ~27 ~3 ~1 minecraft:spruce_planks
+fill ~25 ~6 ~1 ~27 ~7 ~1 minecraft:spruce_planks
+fill ~25 ~11 ~1 ~27 ~13 ~1 minecraft:spruce_planks
+
+# Full timber surrounds on the two broad bays of both long elevations.
+fill ~12 ~2 ~-16 ~12 ~3 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~15 ~2 ~-16 ~15 ~3 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~13 ~1 ~-16 ~14 ~1 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~13 ~4 ~-16 ~14 ~4 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~19 ~2 ~-16 ~19 ~3 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~22 ~2 ~-16 ~22 ~3 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~20 ~1 ~-16 ~21 ~1 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~20 ~4 ~-16 ~21 ~4 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~12 ~6 ~-16 ~12 ~7 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~15 ~6 ~-16 ~15 ~7 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~13 ~5 ~-16 ~14 ~5 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~13 ~8 ~-16 ~14 ~8 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~19 ~6 ~-16 ~19 ~7 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~22 ~6 ~-16 ~22 ~7 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~20 ~5 ~-16 ~21 ~5 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~20 ~8 ~-16 ~21 ~8 ~-16 minecraft:stripped_spruce_log[axis=x]
+
+fill ~12 ~2 ~1 ~12 ~3 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~15 ~2 ~1 ~15 ~3 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~13 ~1 ~1 ~14 ~1 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~13 ~4 ~1 ~14 ~4 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~19 ~2 ~1 ~19 ~3 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~22 ~2 ~1 ~22 ~3 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~20 ~1 ~1 ~21 ~1 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~20 ~4 ~1 ~21 ~4 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~12 ~6 ~1 ~12 ~7 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~15 ~6 ~1 ~15 ~7 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~13 ~5 ~1 ~14 ~5 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~13 ~8 ~1 ~14 ~8 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~19 ~6 ~1 ~19 ~7 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~22 ~6 ~1 ~22 ~7 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~20 ~5 ~1 ~21 ~5 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~20 ~8 ~1 ~21 ~8 ~1 minecraft:stripped_spruce_log[axis=x]
+
+# The clerestory panes use the same two-bay rhythm and full log surrounds.
+fill ~12 ~11 ~-16 ~12 ~13 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~15 ~11 ~-16 ~15 ~13 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~13 ~10 ~-16 ~14 ~10 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~13 ~14 ~-16 ~14 ~14 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~19 ~11 ~-16 ~19 ~13 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~22 ~11 ~-16 ~22 ~13 ~-16 minecraft:stripped_spruce_log[axis=y]
+fill ~20 ~10 ~-16 ~21 ~10 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~20 ~14 ~-16 ~21 ~14 ~-16 minecraft:stripped_spruce_log[axis=x]
+fill ~12 ~11 ~1 ~12 ~13 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~15 ~11 ~1 ~15 ~13 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~13 ~10 ~1 ~14 ~10 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~13 ~14 ~1 ~14 ~14 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~19 ~11 ~1 ~19 ~13 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~22 ~11 ~1 ~22 ~13 ~1 minecraft:stripped_spruce_log[axis=y]
+fill ~20 ~10 ~1 ~21 ~10 ~1 minecraft:stripped_spruce_log[axis=x]
+fill ~20 ~14 ~1 ~21 ~14 ~1 minecraft:stripped_spruce_log[axis=x]
+
+# Recenter the east end's two windows inside the masonry bays, then frame them.
+fill ~29 ~3 ~-13 ~29 ~4 ~-11 minecraft:spruce_planks
+fill ~29 ~3 ~-12 ~29 ~4 ~-11 minecraft:glass_pane
+fill ~29 ~3 ~-6 ~29 ~4 ~-4 minecraft:spruce_planks
+fill ~29 ~3 ~-5 ~29 ~4 ~-4 minecraft:glass_pane
+fill ~29 ~11 ~-13 ~29 ~13 ~-11 minecraft:spruce_planks
+fill ~29 ~11 ~-12 ~29 ~13 ~-11 minecraft:glass_pane
+fill ~29 ~11 ~-6 ~29 ~13 ~-4 minecraft:spruce_planks
+fill ~29 ~11 ~-5 ~29 ~13 ~-4 minecraft:glass_pane
+fill ~29 ~3 ~-13 ~29 ~4 ~-13 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~3 ~-10 ~29 ~4 ~-10 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~2 ~-12 ~29 ~2 ~-11 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~5 ~-12 ~29 ~5 ~-11 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~3 ~-6 ~29 ~4 ~-6 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~3 ~-3 ~29 ~4 ~-3 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~2 ~-5 ~29 ~2 ~-4 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~5 ~-5 ~29 ~5 ~-4 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~11 ~-13 ~29 ~13 ~-13 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~11 ~-10 ~29 ~13 ~-10 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~10 ~-12 ~29 ~10 ~-11 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~14 ~-12 ~29 ~14 ~-11 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~11 ~-6 ~29 ~13 ~-6 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~11 ~-3 ~29 ~13 ~-3 minecraft:stripped_spruce_log[axis=y]
+fill ~29 ~10 ~-5 ~29 ~10 ~-4 minecraft:stripped_spruce_log[axis=z]
+fill ~29 ~14 ~-5 ~29 ~14 ~-4 minecraft:stripped_spruce_log[axis=z]
+
+# Frame the reading wing's paired slit windows with their dark-oak structure.
+fill ~-22 ~2 ~-11 ~-22 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-20 ~2 ~-11 ~-20 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-18 ~2 ~-11 ~-18 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~2 ~-11 ~-16 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-21 ~1 ~-11 ~-17 ~1 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-21 ~5 ~-11 ~-17 ~5 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-14 ~2 ~-11 ~-14 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-12 ~2 ~-11 ~-12 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-10 ~2 ~-11 ~-10 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-8 ~2 ~-11 ~-8 ~4 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-13 ~1 ~-11 ~-9 ~1 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-13 ~5 ~-11 ~-9 ~5 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-22 ~2 ~9 ~-22 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-20 ~2 ~9 ~-20 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-18 ~2 ~9 ~-18 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~2 ~9 ~-16 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-21 ~1 ~9 ~-17 ~1 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-21 ~5 ~9 ~-17 ~5 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-14 ~2 ~9 ~-14 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-12 ~2 ~9 ~-12 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-10 ~2 ~9 ~-10 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-8 ~2 ~9 ~-8 ~4 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-13 ~1 ~9 ~-9 ~1 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-13 ~5 ~9 ~-9 ~5 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-22 ~7 ~-11 ~-22 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-20 ~7 ~-11 ~-20 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-18 ~7 ~-11 ~-18 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~7 ~-11 ~-16 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-21 ~6 ~-11 ~-17 ~6 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-21 ~9 ~-11 ~-17 ~9 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-14 ~7 ~-11 ~-14 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-12 ~7 ~-11 ~-12 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-10 ~7 ~-11 ~-10 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-8 ~7 ~-11 ~-8 ~8 ~-11 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-13 ~6 ~-11 ~-9 ~6 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-13 ~9 ~-11 ~-9 ~9 ~-11 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-22 ~7 ~9 ~-22 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-20 ~7 ~9 ~-20 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-18 ~7 ~9 ~-18 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~7 ~9 ~-16 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-21 ~6 ~9 ~-17 ~6 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-21 ~9 ~9 ~-17 ~9 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-14 ~7 ~9 ~-14 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-12 ~7 ~9 ~-12 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-10 ~7 ~9 ~-10 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-8 ~7 ~9 ~-8 ~8 ~9 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-13 ~6 ~9 ~-9 ~6 ~9 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-13 ~9 ~9 ~-9 ~9 ~9 minecraft:stripped_dark_oak_log[axis=x]
+
+# The conservation-room panes receive the same restrained timber surround.
+fill ~-35 ~2 ~-8 ~-35 ~3 ~-8 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-35 ~2 ~-3 ~-35 ~3 ~-3 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-35 ~1 ~-7 ~-35 ~1 ~-4 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-35 ~4 ~-7 ~-35 ~4 ~-4 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-35 ~2 ~1 ~-35 ~3 ~1 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-35 ~2 ~6 ~-35 ~3 ~6 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-35 ~1 ~2 ~-35 ~1 ~5 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-35 ~4 ~2 ~-35 ~4 ~5 minecraft:stripped_dark_oak_log[axis=z]
+
+# Carry the same dark-oak joinery around the four index-tower windows.
+# The frames follow the masonry faces and stay outside each glazed opening.
+fill ~-16 ~17 ~-5 ~-16 ~18 ~-5 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~17 ~-1 ~-16 ~18 ~-1 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~16 ~-4 ~-16 ~16 ~-2 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-16 ~19 ~-4 ~-16 ~19 ~-2 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-16 ~21 ~-5 ~-16 ~22 ~-5 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~21 ~-1 ~-16 ~22 ~-1 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-16 ~20 ~-4 ~-16 ~20 ~-2 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-16 ~23 ~-4 ~-16 ~23 ~-2 minecraft:stripped_dark_oak_log[axis=z]
+fill ~-21 ~17 ~-7 ~-21 ~18 ~-7 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-17 ~17 ~-7 ~-17 ~18 ~-7 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-20 ~16 ~-7 ~-18 ~16 ~-7 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-20 ~19 ~-7 ~-18 ~19 ~-7 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-21 ~21 ~2 ~-21 ~22 ~2 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-17 ~21 ~2 ~-17 ~22 ~2 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-20 ~20 ~2 ~-18 ~20 ~2 minecraft:stripped_dark_oak_log[axis=x]
+fill ~-20 ~23 ~2 ~-18 ~23 ~2 minecraft:stripped_dark_oak_log[axis=x]
+
+# The entry sidelights are framed, and the right side of the porch is enclosed.
+fill ~-6 ~1 ~5 ~-6 ~3 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~-2 ~1 ~5 ~-2 ~3 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~2 ~1 ~5 ~2 ~3 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~6 ~1 ~5 ~6 ~3 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~-5 ~1 ~5 ~-3 ~1 ~5 minecraft:stripped_spruce_log[axis=x]
+fill ~-5 ~3 ~5 ~-3 ~3 ~5 minecraft:stripped_spruce_log[axis=x]
+fill ~3 ~1 ~5 ~5 ~1 ~5 minecraft:stripped_spruce_log[axis=x]
+fill ~3 ~3 ~5 ~5 ~3 ~5 minecraft:stripped_spruce_log[axis=x]
+fill ~2 ~1 ~6 ~2 ~3 ~6 minecraft:stripped_spruce_log[axis=y]
+fill ~2 ~1 ~7 ~2 ~3 ~7 minecraft:spruce_planks
+
+# The raised transfer lantern has centered observation windows on all three
+# exposed faces. Frame them without narrowing the hanging file-hoist shaft.
+fill ~24 ~12 ~-4 ~26 ~15 ~-4 minecraft:glass_pane
+fill ~24 ~12 ~0 ~26 ~15 ~0 minecraft:glass_pane
+fill ~23 ~12 ~-4 ~23 ~15 ~-4 minecraft:stripped_spruce_log[axis=y]
+fill ~27 ~12 ~-4 ~27 ~15 ~-4 minecraft:stripped_spruce_log[axis=y]
+fill ~23 ~12 ~0 ~23 ~15 ~0 minecraft:stripped_spruce_log[axis=y]
+fill ~27 ~12 ~0 ~27 ~15 ~0 minecraft:stripped_spruce_log[axis=y]
+fill ~24 ~11 ~-4 ~26 ~11 ~-4 minecraft:stripped_spruce_log[axis=x]
+fill ~24 ~16 ~-4 ~26 ~16 ~-4 minecraft:stripped_spruce_log[axis=x]
+fill ~24 ~11 ~0 ~26 ~11 ~0 minecraft:stripped_spruce_log[axis=x]
+fill ~24 ~16 ~0 ~26 ~16 ~0 minecraft:stripped_spruce_log[axis=x]
+fill ~28 ~12 ~-4 ~28 ~15 ~-4 minecraft:stripped_spruce_log[axis=y]
+fill ~28 ~12 ~0 ~28 ~15 ~0 minecraft:stripped_spruce_log[axis=y]
+fill ~28 ~11 ~-3 ~28 ~11 ~-1 minecraft:stripped_spruce_log[axis=z]
+fill ~28 ~16 ~-3 ~28 ~16 ~-1 minecraft:stripped_spruce_log[axis=z]

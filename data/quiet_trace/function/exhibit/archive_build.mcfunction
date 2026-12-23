@@ -8,3 +8,6 @@ setblock ~-34 ~3 ~-6 minecraft:waxed_weathered_cut_copper
 setblock ~-34 ~3 ~-3 minecraft:waxed_weathered_cut_copper
 setblock ~-34 ~3 ~3 minecraft:waxed_weathered_cut_copper
 setblock ~-34 ~3 ~6 minecraft:waxed_weathered_cut_copper
+# Reapply the Records House finish after the late staged structural writes.
+function quiet_trace:sites/archive/window_joinery
+function quiet_trace:sites/archive/interior_joinery

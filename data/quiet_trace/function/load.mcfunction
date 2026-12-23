@@ -10,6 +10,11 @@ data modify storage quiet_trace:state echo_objective set value 1b
 execute unless score #installed qt matches 0.. run scoreboard players set #installed qt 0
 execute unless score #active qt matches 0.. run scoreboard players set #active qt 0
 execute unless score #tick qt matches 0.. run scoreboard players set #tick qt 0
+# Route-cell validation is synchronous and these mode flags are transient.
+# Clear them on reload; persisted walk settings restore bridge permission when needed.
+scoreboard players set #cw_survey qt 0
+scoreboard players set #cw_allow_bridge qt 0
+scoreboard players set #cw_bridge qt 0
 execute unless score #seconds qt matches 0.. run scoreboard players set #seconds qt 0
 execute unless score #fieldclock qt matches 0.. run scoreboard players set #fieldclock qt 0
 execute unless score #fieldcd qt matches 0.. run scoreboard players set #fieldcd qt 0

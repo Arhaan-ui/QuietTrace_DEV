@@ -1,6 +1,7 @@
 execute if score #installed qt matches 1 run scoreboard players add #tick qt 1
 # Short physical pulses are scanned every game tick, but only around nearby players.
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_site] at @s if entity @a[gamemode=survival,distance=..32] run function quiet_trace:sites/interact_scan
+execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_tower] at @s positioned ~ ~41 ~ if entity @a[gamemode=survival,distance=..8] at @s unless score #v4 qt matches 1.. if block ~0 ~41 ~1 minecraft:stone_button[powered=true] positioned ~ ~24 ~ run function quiet_trace:story/interaction/tower
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_trail] at @s if entity @a[gamemode=survival,distance=..8] run function quiet_trace:events/trail/interact_scan
 execute if score #installed qt matches 1 as @e[type=minecraft:marker,tag=qt_origin,limit=1] at @s if block ~0 ~0 ~-1 minecraft:oak_pressure_plate[powered=true] run function quiet_trace:story/opening/activate
 

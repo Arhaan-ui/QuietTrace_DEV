@@ -22,7 +22,12 @@ for(const {id,plate,sign,facing,lamps} of exhibits) {
     `setblock ${pos(sign)} minecraft:oak_wall_sign[facing=${facing}]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["STEP ON","GOLD TILE","WATCH","THE WALL"]}}`,
     `scoreboard players set ${t} qt 0`,
     `scoreboard players set ${l} qt 0`,
-    ...lamps.map(p=>`setblock ${pos(p)} minecraft:waxed_weathered_cut_copper`)
+    ...lamps.map(p=>`setblock ${pos(p)} minecraft:waxed_weathered_cut_copper`),
+    ...(id==='archive' ? [
+      '# Reapply the Records House finish after the late staged structural writes.',
+      'function quiet_trace:sites/archive/window_joinery',
+      'function quiet_trace:sites/archive/interior_joinery'
+    ] : [])
   ]);
   const tick=[
     `execute unless score ${t} qt matches 0.. run scoreboard players set ${t} qt 0`,

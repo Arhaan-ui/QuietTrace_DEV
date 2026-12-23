@@ -5,7 +5,11 @@ summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_signal_lab"]}
 # Broad double foundation and full-block floor.
 fill ~-24 ~-2 ~-18 ~24 ~-1 ~18 minecraft:cobbled_deepslate
 fill ~-23 ~0 ~-17 ~23 ~0 ~17 minecraft:polished_deepslate
-fill ~-23 ~1 ~-16 ~23 ~10 ~16 minecraft:deepslate_bricks hollow
+function quiet_trace:sites/signal_lab/shell_0
+function quiet_trace:sites/signal_lab/shell_1
+function quiet_trace:sites/signal_lab/shell_2
+function quiet_trace:sites/signal_lab/shell_3
+function quiet_trace:sites/signal_lab/shell_seams
 fill ~-22 ~10 ~-15 ~22 ~10 ~15 minecraft:deepslate_tiles
 
 # Main structural posts and roof ties.
@@ -81,3 +85,4 @@ setblock ~-32 ~1 ~0 minecraft:powered_rail[shape=east_west,powered=true,waterlog
 fill ~18 ~1 ~-2 ~18 ~3 ~2 minecraft:iron_bars
 function quiet_trace:sites/signal_lab/roof
 function quiet_trace:sites/signal_lab/receiver_wall
+function quiet_trace:sites/signal_lab/wayfinding

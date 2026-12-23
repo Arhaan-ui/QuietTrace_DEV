@@ -67,3 +67,4 @@ fill ~18 ~4 ~-3 ~18 ~4 ~3 minecraft:deepslate_tiles
 
 function quiet_trace:sites/dormitory/night_rooms
 function quiet_trace:sites/dormitory/roof
+function quiet_trace:sites/dormitory/wayfinding

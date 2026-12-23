@@ -3,8 +3,8 @@ scoreboard players set #cp_part_done qt 0
 execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~10 ~-44 ~-31 ~10 ~-1 ~-27 minecraft:cobbled_deepslate replace minecraft:water
 execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~10 ~-44 ~-31 ~10 ~-1 ~-27 minecraft:cobbled_deepslate replace minecraft:air
 execute if data storage quiet_trace:campaign build.site{wet:1} run fill ~10 ~-44 ~-31 ~10 ~-1 ~-27 minecraft:cobbled_deepslate replace minecraft:cave_air
-fill ~-1 ~-6 ~-54 ~1 ~-2 ~-39 minecraft:cobbled_deepslate replace minecraft:air
-fill ~-1 ~-6 ~-54 ~1 ~-2 ~-39 minecraft:cobbled_deepslate replace minecraft:cave_air
-fill ~-1 ~-6 ~-54 ~1 ~-2 ~-39 minecraft:cobbled_deepslate replace minecraft:water
-fill ~-1 ~-1 ~-54 ~1 ~-1 ~-39 minecraft:gravel
-fill ~-1 ~0 ~-54 ~1 ~4 ~-39 minecraft:air replace #quiet_trace:campaign_ground
+fill ~-1 ~-6 ~-39 ~1 ~-2 ~-39 minecraft:cobbled_deepslate replace minecraft:air
+fill ~-1 ~-6 ~-39 ~1 ~-2 ~-39 minecraft:cobbled_deepslate replace minecraft:cave_air
+fill ~-1 ~-6 ~-39 ~1 ~-2 ~-39 minecraft:cobbled_deepslate replace minecraft:water
+fill ~-1 ~-1 ~-39 ~1 ~-1 ~-39 minecraft:gravel
+fill ~-1 ~0 ~-39 ~1 ~4 ~-39 minecraft:air replace #quiet_trace:campaign_ground

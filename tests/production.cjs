@@ -23,9 +23,11 @@ console.log('Local scanner isolation, sluice indicators, platform clearance and 
 const terminus = model('last_underground_terminus')
 assert.deepEqual(terminus.bounds, [[-58, -3, -23], [58, 42, 22]])
 for (let x = -48; x <= 46; x++) {
-  assert.match(terminus.get(x, 1, 0), x === 18 ? /^iron_bars/ : /^(powered_)?rail\[/, 'Terminus track ' + x)
-  assert.equal(terminus.get(x, 2, 0), x === 18 ? 'iron_bars' : 'air', 'Terminus track headroom ' + x)
+  assert.match(terminus.get(x, 1, 0), /^(powered_)?rail\[/, 'Terminus track ' + x)
+  for (const y of [2, 3]) assert.match(terminus.get(x, y, 0), /^(air|light\[)/, 'Terminus track headroom ' + [x, y])
 }
+for (const z of [-2, 2]) for (const y of [1, 2, 3])
+  assert.equal(terminus.get(18, y, z), 'iron_bars', 'Terminus screen flanks the through-rail ' + [y, z])
 for (let y = 1; y <= 39; y++) {
   assert.match(terminus.get(11, y, -18), /^ladder\[facing=south\]/, 'Terminus climb ' + y)
   assert.equal(terminus.get(11, y, -19), 'stone_bricks', 'Terminus ladder backing ' + y)
@@ -49,6 +51,24 @@ for (const site of ["return_beacon", "relay_hamlet", "mirror_observatory", "last
     assert.match(build.get(x,0,0), x===18 ? /^iron_bars/ : /^rail/, site+" rail "+x)
     for(let y of [1,2]) assert.equal(build.get(x,y,0),x===18?"iron_bars":"air",site+" rail clearance "+x)
   }
+}
+const gateRelease = [
+  {site:'return_beacon',flag:25,inputs:['beacon_nw','beacon_ne','beacon_sw','beacon_se'],button:'~0 ~1 ~20'},
+  {site:'relay_hamlet',flag:26,inputs:['hamlet_house_a','hamlet_house_b','hamlet_house_c'],button:'~0 ~1 ~5'},
+  {site:'mirror_observatory',flag:27,inputs:['mirror_west','mirror_east','mirror_north'],button:'~0 ~1 ~-12'},
+  {site:'last_survey_gate',flag:28,inputs:['last_gate_nw','last_gate_ne','last_gate_sw','last_gate_se'],button:'~0 ~1 ~24'}
+]
+const scanner = read('sites/interact_scan')
+for (const gate of gateRelease) {
+  const interaction = read('story/interaction/'+gate.site)
+  const visit = interaction.indexOf('function quiet_trace:story/visit/'+gate.site)
+  const clear = interaction.indexOf('fill ~18 ~0 ~-2 ~18 ~2 ~2 minecraft:air')
+  const rail = interaction.indexOf('setblock ~18 ~0 ~0 minecraft:rail[shape=east_west]')
+  assert(visit >= 0 && clear > visit && rail > clear, gate.site+' release is ordered after its completion handler')
+  const trigger = scanner.split(/\r?\n/).find(line => line.includes('function quiet_trace:story/interaction/'+gate.site)) || ''
+  assert(trigger.includes('unless score #v'+gate.flag+' qt matches 1..'), gate.site+' release is once-only')
+  assert(trigger.includes('if block '+gate.button+' minecraft:stone_button[powered=true]'), gate.site+' requires its authored button')
+  for (const input of gate.inputs) assert(trigger.includes('if score #'+input+' qt matches 1'), gate.site+' requires '+input)
 }
 const receiver = model("last_survey_gate")
 const chamber = receiver.reachable([15,1,15])

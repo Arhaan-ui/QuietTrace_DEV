@@ -1,7 +1,5 @@
 # A stepped barrel vault over twin raceways. The low springings carry pipe runs.
-fill ~-30 ~-4 ~-22 ~30 ~-1 ~22 minecraft:cobbled_deepslate
 fill ~-29 ~0 ~-21 ~29 ~0 ~21 minecraft:polished_deepslate
-fill ~-28 ~1 ~-20 ~28 ~10 ~20 minecraft:deepslate_bricks hollow
 fill ~-28 ~10 ~-20 ~28 ~10 ~20 minecraft:deepslate_tiles
 fill ~-28 ~10 ~-17 ~28 ~12 ~17 minecraft:deepslate_tiles
 fill ~-27 ~10 ~-16 ~27 ~11 ~16 minecraft:air

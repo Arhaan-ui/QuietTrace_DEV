@@ -1,4 +1,5 @@
 execute as @a[tag=qt_audio_listener] unless score @s qt_audio_epoch = #listener_epoch qt run function quiet_trace:audio/forget_listener
+execute unless score #audio_owner qt matches 1..2 run scoreboard players set #audio_silence qt 0
 scoreboard players add #audio_clock qt 1
 scoreboard players add #queue_tick qt 1
 execute if score #queue_tick qt matches 20.. run function quiet_trace:audio/queue_tick

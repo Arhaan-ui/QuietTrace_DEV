@@ -1,5 +1,5 @@
 # Two independent flights. Both discharge onto the vibration bridge.
-fill ~-23 ~6 ~-17 ~23 ~6 ~-13 minecraft:waxed_weathered_cut_copper
+fill ~-23 ~6 ~-17 ~23 ~6 ~-13 minecraft:polished_deepslate
 fill ~-23 ~7 ~-13 ~23 ~7 ~-13 minecraft:iron_bars
 fill ~-23 ~7 ~-17 ~23 ~7 ~-17 minecraft:iron_bars
 fill ~-3 ~6 ~-17 ~3 ~6 ~-14 minecraft:lime_wool

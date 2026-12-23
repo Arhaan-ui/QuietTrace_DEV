@@ -9,10 +9,9 @@ fill ~9 ~-12 ~-5 ~9 ~-9 ~5 minecraft:bookshelf
 fill ~-5 ~-12 ~-9 ~5 ~-12 ~-9 minecraft:chiseled_bookshelf[facing=south,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false]
 fill ~-5 ~-12 ~9 ~5 ~-12 ~9 minecraft:chiseled_bookshelf[facing=north,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false]
 fill ~-3 ~-12 ~-5 ~3 ~-12 ~-5 minecraft:dark_oak_planks
-fill ~-3 ~-11 ~-5 ~3 ~-11 ~-5 minecraft:dark_oak_planks
-setblock ~-2 ~-10 ~-5 minecraft:lectern[facing=south,has_book=false]
-setblock ~2 ~-10 ~-5 minecraft:cartography_table
-setblock ~0 ~-10 ~-5 minecraft:candle[lit=true,candles=2,waterlogged=false]
+setblock ~-2 ~-11 ~-5 minecraft:lectern[facing=south,has_book=false]
+setblock ~2 ~-11 ~-5 minecraft:cartography_table
+setblock ~0 ~-11 ~-5 minecraft:candle[lit=true,candles=2,waterlogged=false]
 setblock ~-7 ~-12 ~-6 minecraft:dark_oak_planks
 setblock ~7 ~-12 ~-6 minecraft:dark_oak_planks
 setblock ~-7 ~-11 ~-6 minecraft:barrel[facing=up]

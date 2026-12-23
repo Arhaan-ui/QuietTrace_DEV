@@ -18,3 +18,4 @@ execute if score #cp_batch qt matches 15 run return run function quiet_trace:geo
 execute if score #cp_batch qt matches 16 run return run function quiet_trace:geography/campaign/generated/construct_part/13_16
 execute if score #cp_batch qt matches 17 run return run function quiet_trace:geography/campaign/generated/construct_part/13_17
 execute if score #cp_batch qt matches 18 run return run function quiet_trace:geography/campaign/generated/construct_part/13_18
+execute if score #cp_batch qt matches 19 run return run function quiet_trace:geography/campaign/generated/construct_part/13_19

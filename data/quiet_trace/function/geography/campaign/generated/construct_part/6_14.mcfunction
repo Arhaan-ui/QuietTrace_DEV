@@ -4,4 +4,3 @@ item replace block ~-7 ~1 ~-5 container.13 with minecraft:written_book[written_b
 item replace block ~-7 ~1 ~-5 container.1 with minecraft:minecart 1
 setblock ~4 ~1 ~2 minecraft:barrel[facing=up]
 item replace block ~4 ~1 ~2 container.13 with minecraft:written_book[written_book_content={title:'Signal Log',author:'Ada Dyer',generation:0,pages:['I took the lamp out of its socket. It went dark in my hands. The empty socket still shone. I left the lamp on the desk and went outside.','The next morning, the lamp was back. A note said YOU ARE EARLY. I did not write it. The note was dated tomorrow.','From the tower, the light appears in a different window. I want to see whether its flashes match the bell.']}] 1
-scoreboard players set #cp_part_done qt 1

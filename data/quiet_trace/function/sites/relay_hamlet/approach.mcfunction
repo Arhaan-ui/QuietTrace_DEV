@@ -5,18 +5,28 @@ fill ~19 ~0 ~0 ~36 ~2 ~0 minecraft:air
 fill ~-36 ~0 ~0 ~17 ~0 ~0 minecraft:rail[shape=east_west]
 fill ~19 ~0 ~0 ~36 ~0 ~0 minecraft:rail[shape=east_west]
 fill ~18 ~0 ~-2 ~18 ~2 ~2 minecraft:iron_bars
-fill ~-8 ~0 ~-4 ~-6 ~2 ~-2 minecraft:air
-fill ~6 ~0 ~2 ~8 ~2 ~4 minecraft:air
-fill ~-8 ~-1 ~-4 ~-6 ~-1 ~-2 minecraft:polished_deepslate
+# A single perpendicular pedestrian crossing keeps the time inside the rail
+# corridor short. Both side-wall openings align at the east edge of the village.
+fill ~6 ~0 ~-4 ~8 ~3 ~-2 minecraft:air
+fill ~6 ~0 ~2 ~8 ~3 ~4 minecraft:air
+# Fit half-block shelves along both sides of the rail corridor. They smooth the
+# one-block track trench without occupying the central three-wide cart sweep.
+fill ~6 ~0 ~-3 ~8 ~0 ~-2 minecraft:polished_deepslate_slab[type=bottom]
+fill ~6 ~0 ~2 ~8 ~0 ~3 minecraft:polished_deepslate_slab[type=bottom]
+fill ~6 ~0 ~-4 ~8 ~0 ~-4 minecraft:yellow_terracotta
+fill ~6 ~0 ~4 ~8 ~0 ~4 minecraft:yellow_terracotta
+# Short diegetic warnings face each approach without narrowing the three-wide path.
+setblock ~5 ~2 ~-4 minecraft:dark_oak_wall_sign[facing=north]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["RAIL CROSSING","Watch for carts","Cross straight","Keep track clear"]}}
+setblock ~9 ~2 ~4 minecraft:dark_oak_wall_sign[facing=south]{is_waxed:1b,front_text:{has_glowing_text:1b,color:"yellow",messages:["RAIL CROSSING","Watch for carts","Follow gravel","Keep track clear"]}}
 fill ~6 ~-1 ~2 ~8 ~-1 ~4 minecraft:polished_deepslate
 fill ~-30 ~5 ~-20 ~-10 ~5 ~-18 minecraft:dark_oak_stairs[facing=south]
 fill ~-30 ~6 ~-17 ~-10 ~6 ~-16 minecraft:dark_oak_planks
 fill ~-29 ~7 ~-15 ~-11 ~7 ~-12 minecraft:dark_oak_planks
 fill ~-30 ~6 ~-11 ~-10 ~6 ~-10 minecraft:dark_oak_planks
 fill ~-30 ~5 ~-9 ~-10 ~5 ~-7 minecraft:dark_oak_stairs[facing=north]
-fill ~11 ~6 ~-19 ~29 ~6 ~-8 minecraft:waxed_oxidized_cut_copper
-fill ~13 ~7 ~-17 ~27 ~7 ~-10 minecraft:waxed_weathered_cut_copper
-fill ~15 ~8 ~-16 ~25 ~8 ~-11 minecraft:waxed_exposed_cut_copper
+fill ~11 ~6 ~-19 ~29 ~6 ~-8 minecraft:deepslate_tiles
+fill ~13 ~7 ~-17 ~27 ~7 ~-10 minecraft:polished_deepslate
+fill ~15 ~8 ~-16 ~25 ~8 ~-11 minecraft:dark_oak_planks
 fill ~-8 ~6 ~10 ~8 ~6 ~19 minecraft:stone_brick_slab[type=top]
 fill ~-7 ~7 ~11 ~7 ~7 ~18 minecraft:stone_bricks
 fill ~-2 ~2 ~14 ~2 ~2 ~14 minecraft:spruce_fence

@@ -1,8 +1,12 @@
 # SURFACE STRUCTURE FOUNDATION — six-block-deep full-block platform fills natural 1–2 block terrain changes without floating sections.
 # Keep one canonical receiver when this builder is retried or invoked again.
 kill @e[type=minecraft:marker,tag=qt_final_receiver]
+kill @e[type=minecraft:marker,tag=qt_last_survey_gate]
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_last_survey_gate"]}
-fill ~-36 ~-6 ~-24 ~36 ~-1 ~24 minecraft:cobbled_deepslate
+function quiet_trace:sites/shared/monument_foundation_0
+function quiet_trace:sites/shared/monument_foundation_1
+function quiet_trace:sites/shared/monument_foundation_2
+function quiet_trace:sites/shared/monument_foundation_3
 fill ~-35 ~0 ~-23 ~35 ~0 ~23 minecraft:polished_deepslate
 # Open, supported surface railway causeway crosses the site; the rail gate replaces the centre rail until solved.
 fill ~-48 ~0 ~-2 ~48 ~3 ~2 minecraft:air
@@ -71,7 +75,9 @@ setblock ~21 ~1 ~18 minecraft:lever[face=floor,facing=north,powered=false]
 fill ~-3 ~0 ~22 ~3 ~0 ~26 minecraft:polished_blackstone_bricks
 setblock ~0 ~1 ~24 minecraft:stone_button[face=floor,facing=north,powered=false]
 # A sunken receiving chamber is carved below the gate. The shell and stair route are fully lined.
-fill ~-17 ~-12 ~-14 ~17 ~-2 ~30 minecraft:air
+function quiet_trace:sites/last_survey_gate/chamber_clear_0
+function quiet_trace:sites/last_survey_gate/chamber_clear_1
+function quiet_trace:sites/last_survey_gate/chamber_clear_2
 fill ~-20 ~-8 ~-16 ~20 ~-7 ~32 minecraft:cobbled_deepslate
 fill ~-17 ~-7 ~-14 ~17 ~-7 ~30 minecraft:polished_deepslate
 fill ~-18 ~-6 ~-14 ~-18 ~-2 ~30 minecraft:deepslate_bricks
@@ -111,3 +117,4 @@ function quiet_trace:sites/last_survey_gate/circulation
 function quiet_trace:sites/last_survey_gate/tower_interiors
 function quiet_trace:sites/last_survey_gate/witness_arcade
 function quiet_trace:sites/last_survey_gate/service_annex
+function quiet_trace:sites/last_survey_gate/arch_supports

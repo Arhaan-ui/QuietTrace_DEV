@@ -13,57 +13,57 @@ fill ~19 ~-13 ~2 ~19 ~-13 ~11 minecraft:yellow_terracotta
 
 # Ribs sit outside the running gauge. The return walk stays clear at z=-4.
 fill ~-24 ~-12 ~-6 ~-24 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~-24 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~-24 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~-24 ~-12 ~4 ~-24 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~-24 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~-24 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~-24 ~-8 ~-6 ~-24 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~-24 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~-24 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]
 setblock ~-24 ~-9 ~-3 minecraft:lantern[hanging=true]
 fill ~-17 ~-12 ~-6 ~-17 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~-17 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~-17 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~-17 ~-12 ~4 ~-17 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~-17 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~-17 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~-17 ~-8 ~-6 ~-17 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~-17 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~-17 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]
 setblock ~-17 ~-9 ~-3 minecraft:lantern[hanging=true]
 fill ~-9 ~-12 ~-6 ~-9 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~-9 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~-9 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~-9 ~-12 ~4 ~-9 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~-9 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~-9 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~-9 ~-8 ~-6 ~-9 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~-9 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~-9 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]
 setblock ~-9 ~-9 ~-3 minecraft:soul_lantern[hanging=true]
 fill ~-1 ~-12 ~-6 ~-1 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~-1 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~-1 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~-1 ~-12 ~4 ~-1 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~-1 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~-1 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~-1 ~-8 ~-6 ~-1 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~-1 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~-1 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]
 setblock ~-1 ~-9 ~-3 minecraft:lantern[hanging=true]
 fill ~8 ~-12 ~-6 ~8 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~8 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~8 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~8 ~-12 ~4 ~8 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~8 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~8 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~8 ~-8 ~-6 ~8 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~8 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~8 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]
 setblock ~8 ~-9 ~-3 minecraft:lantern[hanging=true]
 fill ~13 ~-12 ~-6 ~13 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~13 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~13 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~13 ~-12 ~4 ~13 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~13 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~13 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~13 ~-8 ~-6 ~13 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~13 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~13 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]
 setblock ~13 ~-9 ~-3 minecraft:soul_lantern[hanging=true]
 fill ~24 ~-12 ~-6 ~24 ~-8 ~-6 minecraft:stripped_spruce_log
-setblock ~24 ~-12 ~-6 minecraft:waxed_weathered_cut_copper
+setblock ~24 ~-12 ~-6 minecraft:waxed_exposed_cut_copper
 fill ~24 ~-12 ~4 ~24 ~-8 ~4 minecraft:stripped_spruce_log
-setblock ~24 ~-12 ~4 minecraft:waxed_weathered_cut_copper
+setblock ~24 ~-12 ~4 minecraft:waxed_exposed_cut_copper
 fill ~24 ~-8 ~-6 ~24 ~-8 ~4 minecraft:dark_oak_log[axis=z]
 setblock ~24 ~-9 ~-5 minecraft:spruce_stairs[facing=north,half=top]
 setblock ~24 ~-9 ~3 minecraft:spruce_stairs[facing=south,half=top]

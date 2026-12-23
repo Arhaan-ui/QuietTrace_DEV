@@ -1,14 +1,16 @@
 # Records House. Keep the old desk, hatch, and index bay as the building core.
 fill ~-24 ~-4 ~-12 ~-7 ~-2 ~10 minecraft:cobbled_deepslate
 fill ~-23 ~-1 ~-11 ~-7 ~-1 ~9 minecraft:polished_deepslate
-fill ~-23 ~0 ~-11 ~-7 ~10 ~9 minecraft:stone_bricks hollow
+fill ~-23 ~0 ~-11 ~-7 ~10 ~9 minecraft:spruce_planks hollow
+fill ~-23 ~0 ~-11 ~-7 ~0 ~9 minecraft:stone_bricks
 fill ~-22 ~0 ~-10 ~-8 ~8 ~8 minecraft:air
 fill ~-24 ~9 ~-12 ~-6 ~9 ~10 minecraft:deepslate_tile_slab[type=bottom]
 fill ~-23 ~10 ~-11 ~-7 ~10 ~9 minecraft:deepslate_tiles
 fill ~-22 ~11 ~-10 ~-8 ~11 ~8 minecraft:deepslate_tiles
-fill ~-21 ~12 ~-8 ~-9 ~12 ~6 minecraft:waxed_weathered_cut_copper
+# Timber framing holds the archive's glazed roof without turning the whole cap green.
+fill ~-21 ~12 ~-8 ~-9 ~12 ~6 minecraft:dark_oak_planks
 fill ~-20 ~13 ~-7 ~-10 ~13 ~5 minecraft:glass
-fill ~-19 ~14 ~-6 ~-11 ~14 ~4 minecraft:waxed_weathered_cut_copper
+fill ~-19 ~14 ~-6 ~-11 ~14 ~4 minecraft:deepslate_tiles
 fill ~-21 ~0 ~-9 ~-10 ~0 ~7 minecraft:spruce_planks
 fill ~-23 ~0 ~-4 ~-23 ~2 ~0 minecraft:air
 fill ~-7 ~1 ~-3 ~-6 ~3 ~1 minecraft:air
@@ -17,6 +19,17 @@ fill ~-22 ~5 ~-9 ~-19 ~5 ~7 minecraft:dark_oak_planks
 fill ~-22 ~5 ~-9 ~-9 ~5 ~-7 minecraft:dark_oak_planks
 fill ~-22 ~5 ~4 ~-9 ~5 ~7 minecraft:dark_oak_planks
 fill ~-10 ~5 ~-9 ~-9 ~5 ~7 minecraft:dark_oak_planks
+# Exterior bearing posts sit beneath the existing projecting roof course.
+fill ~-22 ~1 ~10 ~-22 ~8 ~10 minecraft:stripped_spruce_log[axis=y]
+fill ~-15 ~1 ~10 ~-15 ~8 ~10 minecraft:stripped_spruce_log[axis=y]
+fill ~-8 ~1 ~10 ~-8 ~8 ~10 minecraft:stripped_spruce_log[axis=y]
+setblock ~-21 ~1 ~10 minecraft:spruce_slab[type=top]
+setblock ~-16 ~1 ~10 minecraft:spruce_slab[type=top]
+setblock ~-14 ~1 ~10 minecraft:spruce_slab[type=top]
+setblock ~-9 ~1 ~10 minecraft:spruce_slab[type=top]
+setblock ~-22 ~7 ~10 minecraft:spruce_stairs[facing=south,half=top]
+setblock ~-15 ~7 ~10 minecraft:spruce_stairs[facing=south,half=top]
+setblock ~-8 ~7 ~10 minecraft:spruce_stairs[facing=south,half=top]
 fill ~-18 ~6 ~-6 ~-18 ~6 ~3 minecraft:dark_oak_fence
 fill ~-18 ~6 ~-6 ~-11 ~6 ~-6 minecraft:dark_oak_fence
 fill ~-18 ~6 ~3 ~-11 ~6 ~3 minecraft:dark_oak_fence
@@ -96,3 +109,10 @@ setblock ~-20 ~1 ~3 minecraft:barrel
 setblock ~-20 ~1 ~-3 minecraft:barrel
 item replace block ~-20 ~1 ~3 container.13 with minecraft:written_book[written_book_content={"title":"Dispatch Slip","author":"E. Vale","generation":0,"pages":["Received here from the west desk. Enter as copy of east desk."]}] 1
 item replace block ~-20 ~1 ~-3 container.13 with minecraft:written_book[written_book_content={"title":"Dispatch Slip","author":"E. Vale","generation":0,"pages":["Received here from the east desk. Enter as copy of west desk."]}] 1
+# A quiet visitor bay sits off the desk aisle: a short archive of card drawers,
+# a soft floor inset and two seats facing back toward the working counter.
+fill ~-21 ~1 ~-6 ~-21 ~3 ~-4 minecraft:chiseled_bookshelf[facing=east,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false]
+fill ~-21 ~4 ~-6 ~-21 ~4 ~-4 minecraft:spruce_slab[type=bottom]
+fill ~-20 ~0 ~-2 ~-20 ~0 ~0 minecraft:dark_oak_planks
+fill ~-20 ~1 ~-2 ~-20 ~1 ~0 minecraft:brown_carpet
+fill ~-19 ~1 ~-2 ~-19 ~1 ~-1 minecraft:spruce_stairs[facing=east]

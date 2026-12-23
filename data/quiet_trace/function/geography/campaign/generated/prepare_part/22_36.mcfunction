@@ -7,4 +7,3 @@ fill ~-9 ~0 ~-54 ~9 ~10 ~-28 minecraft:air replace minecraft:water
 fill ~-10 ~-12 ~-55 ~10 ~-1 ~-27 minecraft:cobbled_deepslate replace minecraft:air
 fill ~-10 ~-12 ~-55 ~10 ~-1 ~-27 minecraft:cobbled_deepslate replace minecraft:cave_air
 fill ~-10 ~-12 ~-55 ~10 ~-1 ~-27 minecraft:cobbled_deepslate replace minecraft:water
-fill ~-10 ~0 ~-55 ~10 ~9 ~-27 minecraft:air replace #quiet_trace:campaign_ground

@@ -9,12 +9,26 @@ execute unless score #cp_oz qt matches -29990000..29990000 run return 0
 scoreboard players set #ci_ok qt 1
 execute if data storage quiet_trace:campaign options.import run function quiet_trace:geography/campaign/import/validate
 execute unless score #ci_ok qt matches 1 run return run tellraw @a {text:"Imported plan is invalid or its origin differs. Check campaign import settings.",color:"red"}
+scoreboard players set #cn_state qt 0
+scoreboard players set #cn_edge qt 0
+scoreboard players set #cn_preflight qt 0
+scoreboard players set #cn_preflight_done qt 0
+scoreboard players set #cn_probe_phase qt 0
+scoreboard players set #cn_rail_phase qt 0
+scoreboard players set #cn_rail_index qt 0
+scoreboard players set #cw_state qt 0
+scoreboard players set #cw_variant qt 0
+data remove storage quiet_trace:campaign network
+data remove storage quiet_trace:campaign walk
+data remove storage quiet_trace:campaign walk_input
+data remove storage quiet_trace:campaign walk_links
 data modify storage quiet_trace:campaign plan set value {version:1,origin:{},shift:{x:0,z:0},sites:[],reserves:[]}
 data modify storage quiet_trace:campaign survey_owned set value []
 execute if data storage quiet_trace:campaign options.import run data modify storage quiet_trace:campaign plan.import set from storage quiet_trace:campaign options.import
 function quiet_trace:geography/campaign/generated/initialize
 execute store result storage quiet_trace:campaign plan.origin.x int 1 run scoreboard players get #cp_ox qt
 execute store result storage quiet_trace:campaign plan.origin.z int 1 run scoreboard players get #cp_oz qt
+function quiet_trace:geography/campaign/save_opening_port
 scoreboard players set #cp_seed qt 0
 execute if data storage quiet_trace:campaign options.seed store result score #cp_seed qt run data get storage quiet_trace:campaign options.seed
 execute store result storage quiet_trace:campaign plan.seed int 1 run scoreboard players get #cp_seed qt

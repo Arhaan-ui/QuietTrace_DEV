@@ -1,8 +1,16 @@
 # SITE 09 - THE RECORDS HOUSE AND SUBLEVEL ARCHIVE
 summon minecraft:marker ~ ~ ~ {Tags:["qt_site","qt_archive"]}
 fill ~-7 ~-1 ~-6 ~7 ~-1 ~6 minecraft:stone_bricks
-fill ~-6 ~0 ~-5 ~6 ~3 ~5 minecraft:stone_bricks hollow
+fill ~-6 ~0 ~-5 ~6 ~3 ~5 minecraft:spruce_planks hollow
 fill ~-6 ~0 ~-5 ~6 ~0 ~5 minecraft:polished_deepslate
+# The public room is timber framed above its masonry foot. Continuous corner
+# posts and lintels keep the spruce wall field readable around the doorway.
+fill ~-6 ~1 ~-5 ~-6 ~3 ~-5 minecraft:stripped_spruce_log[axis=y]
+fill ~6 ~1 ~-5 ~6 ~3 ~-5 minecraft:stripped_spruce_log[axis=y]
+fill ~-6 ~1 ~5 ~-6 ~3 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~6 ~1 ~5 ~6 ~3 ~5 minecraft:stripped_spruce_log[axis=y]
+fill ~-5 ~3 ~-5 ~5 ~3 ~-5 minecraft:stripped_spruce_log[axis=x]
+fill ~-5 ~3 ~5 ~5 ~3 ~5 minecraft:stripped_spruce_log[axis=x]
 fill ~-7 ~4 ~-6 ~7 ~4 ~6 minecraft:deepslate_bricks
 fill ~-5 ~5 ~-4 ~5 ~5 ~4 minecraft:dark_oak_slab[type=bottom]
 setblock ~-5 ~2 ~-5 minecraft:iron_bars
@@ -46,7 +54,7 @@ fill ~4 ~-12 ~-4 ~4 ~-8 ~-4 minecraft:polished_blackstone_bricks
 setblock ~4 ~-8 ~-4 minecraft:lantern[hanging=false]
 fill ~4 ~-12 ~4 ~4 ~-8 ~4 minecraft:polished_blackstone_bricks
 setblock ~4 ~-8 ~4 minecraft:lantern[hanging=false]
-fill ~-2 ~-12 ~-2 ~2 ~-12 ~2 minecraft:dark_oak_planks
+fill ~-2 ~-12 ~-1 ~2 ~-12 ~1 minecraft:dark_oak_planks
 setblock ~0 ~-11 ~0 minecraft:lectern[facing=north,has_book=false]
 fill ~-1 ~-12 ~9 ~1 ~-9 ~16 minecraft:deepslate_bricks
 fill ~0 ~-11 ~9 ~0 ~-10 ~16 minecraft:air
@@ -63,6 +71,7 @@ fill ~2 ~-12 ~0 ~2 ~1 ~0 minecraft:deepslate_bricks
 fill ~1 ~-12 ~0 ~1 ~1 ~0 minecraft:ladder[facing=west]
 setblock ~-3 ~1 ~-3 minecraft:barrel[facing=up]
 function quiet_trace:sites/details/ultra_archive
+function quiet_trace:sites/archive/wayfinding
 function quiet_trace:sites/details/interaction_archive
 item replace block ~-3 ~1 ~-3 container.13 with minecraft:written_book[written_book_content={"title":"Arrival Book","author":"Ada Dyer","generation":0,"pages":["Someone has mended the corner of each book with the same blue thread. Even the one I brought to mend on the train.","Use the ladder in the reading room. There are two files below, one on each side of the desk. Try to find which arrived first."]}] 1
 setblock ~4 ~-12 ~-6 minecraft:barrel[facing=up]
@@ -76,6 +85,8 @@ item replace block ~0 ~-12 ~-2 container.13 with minecraft:written_book[written_
 
 function quiet_trace:sites/archive/dispatch_hall
 function quiet_trace:sites/archive/processing_wing
+function quiet_trace:sites/archive/sorting_gallery
+function quiet_trace:sites/archive/file_transfer
 function quiet_trace:sites/archive/index_tower
 # Public threshold: supported plates open the iron door from either side.
 fill ~-2 ~0 ~6 ~2 ~0 ~8 minecraft:polished_deepslate
@@ -92,5 +103,8 @@ setblock ~-2 ~2 ~6 minecraft:lantern[hanging=false]
 setblock ~2 ~2 ~6 minecraft:lantern[hanging=false]
 function quiet_trace:sites/archive/conservation_room
 function quiet_trace:exhibit/archive_build
+function quiet_trace:sites/archive/finish_interiors
 execute as @e[type=minecraft:marker,tag=qt_archive,distance=..2,limit=1] run tag @s add qt_exhibit_archive
 execute as @e[type=minecraft:marker,tag=qt_archive,distance=..2,limit=1] run tag @s add qt_exhibit
+function quiet_trace:sites/archive/window_joinery
+function quiet_trace:sites/archive/interior_joinery

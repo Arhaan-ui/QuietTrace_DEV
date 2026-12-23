@@ -1,4 +1,6 @@
-execute if score #cn_edge qt matches 31.. run return run function quiet_trace:geography/campaign/network/complete
+execute if score #cp_install qt matches 1 if score #cn_edge qt matches 32.. run return run function quiet_trace:geography/campaign/network/complete
+execute unless score #cp_install qt matches 1 if score #cn_edge qt matches 31.. run return run function quiet_trace:geography/campaign/network/complete
+execute if score #cn_preflight_done qt matches 1 run return run function quiet_trace:geography/campaign/network/dispatch_planned
 function quiet_trace:geography/campaign/generated/network_edge
 execute unless score #cn_valid qt matches 1 run return run function quiet_trace:geography/campaign/network/blocked
 execute if score #cn_mode qt matches 1 run return run function quiet_trace:geography/campaign/network/rail/start

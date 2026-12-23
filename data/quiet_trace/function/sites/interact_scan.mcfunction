@@ -39,7 +39,7 @@ execute if entity @s[tag=qt_listening] if score #listen_n qt matches 1 if score 
 execute if entity @s[tag=qt_listening] if block ~1 ~0 ~6 minecraft:stone_pressure_plate[powered=true] unless block ~0 ~1 ~5 minecraft:iron_door[open=true] run function quiet_trace:story/interaction/listening_entry
 
 # 11 — The left branch is the only real continuation. The right branch is a convincing return.
-execute if entity @s[tag=qt_crossroads] unless score #v11 qt matches 1.. if block ~4 ~1 ~-4 minecraft:stone_pressure_plate[powered=true] run function quiet_trace:story/interaction/crossroads
+execute if entity @s[tag=qt_crossroads] unless score #v11 qt matches 1.. if block ~4 ~2 ~-4 minecraft:stone_pressure_plate[powered=true] run function quiet_trace:story/interaction/crossroads
 # 12 — Press the low roster key; the empty fifth bunk is never filled.
 execute if entity @s[tag=qt_dormitory] unless score #v12 qt matches 1.. if block ~0 ~1 ~9 minecraft:stone_button[powered=true] run function quiet_trace:story/interaction/dormitory
 # 13 — Record the relay's single return pulse.

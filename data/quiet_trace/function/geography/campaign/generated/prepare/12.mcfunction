@@ -8,3 +8,12 @@ execute if score #cp_batch qt matches 5 run return run function quiet_trace:geog
 execute if score #cp_batch qt matches 6 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_6
 execute if score #cp_batch qt matches 7 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_7
 execute if score #cp_batch qt matches 8 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_8
+execute if score #cp_batch qt matches 9 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_9
+execute if score #cp_batch qt matches 10 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_10
+execute if score #cp_batch qt matches 11 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_11
+execute if score #cp_batch qt matches 12 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_12
+execute if score #cp_batch qt matches 13 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_13
+execute if score #cp_batch qt matches 14 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_14
+execute if score #cp_batch qt matches 15 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_15
+execute if score #cp_batch qt matches 16 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_16
+execute if score #cp_batch qt matches 17 run return run function quiet_trace:geography/campaign/generated/prepare_part/12_17
